@@ -110,7 +110,7 @@ Não use "o melhor", "imperdível" ou promessas de efeito na pele.</code></pre>
 
     <p>No Natal, boa parte dos pedidos de kit chega por mensagem, e o risco é perder encomenda no meio da conversa. Cadastre os três kits no catálogo do WhatsApp Business, com foto, itens e preço, e use uma etiqueta para cada etapa: pedido, pago, montado, entregue. O guia de <a href="/artigos/whatsapp-business-para-pequeno-negocio-catalogo-etiquetas-e-respostas">WhatsApp Business para pequeno negócio</a> mostra como montar catálogo e respostas rápidas.</p>
 
-    <p>Defina e divulgue uma data limite de encomenda que caiba na sua capacidade de montar e entregar. Num exemplo hipotético, uma loja que monta 15 kits por dia e recebe 90 encomendas precisa de seis dias só de montagem, sem contar o atendimento no balcão. A IA ajuda a escrever o aviso:</p>
+    <p>Defina e divulgue uma data limite de encomenda que caiba na sua capacidade de montar e entregar. Num exemplo hipotético, uma loja que monta 15 kits por dia e recebe 90 encomendas precisa de seis dias só de montagem, sem contar o atendimento no balcão. Quem vende comida segue um raciocínio parecido, descrito no guia de <a href="/artigos/encomendas-de-natal-feitas-em-casa-cardapio-preco-prazo-e-pedido-com-ia">encomendas de Natal feitas em casa</a>. A IA ajuda a escrever o aviso:</p>
 
     <pre><code>Escreva uma mensagem curta de WhatsApp para clientes da loja [nome], avisando que as encomendas de kits de Natal vão até [data] e que a retirada na loja vai até [data e horário]. Liste os 3 kits com o preço de cada um: [kit e preço]. Tom simpático, sem pressão, até 70 palavras.</code></pre>
 
