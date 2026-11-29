@@ -11,7 +11,8 @@ export const article: Article = {
   category: "negocios",
   articleSubcategory: "atendimento",
   date: "2026-11-13",
-  readTime: 8,
+  updated: "2026-11-29",
+  readTime: 10,
   imageQuery: "cardboard box return package",
   seed: 1192,
   kind: "guia",
@@ -24,7 +25,7 @@ export const article: Article = {
   content: `
     <p>A devolução por arrependimento na compra online é o direito que o cliente tem de desistir do pedido em até 7 dias depois de receber o produto, sem precisar explicar por quê. Vale para venda pelo site, WhatsApp, Instagram, marketplace ou telefone, e a loja devolve o valor pago, frete incluído.</p>
 
-    <p>Com a Black Friday marcada para 27 de novembro e o Natal logo depois, os pedidos de desistência vão aumentar nas pequenas lojas virtuais. Este guia mostra como contar o prazo, o que precisa ser devolvido, como fazer o estorno e como usar a IA para responder rápido sem errar na regra.</p>
+    <p>Depois da Black Friday de 27 de novembro, e com o Natal logo à frente, dezembro é mês de acompanhar prazos nas pequenas lojas virtuais. Este guia mostra como contar os dias, o que precisa ser devolvido, como fazer o estorno e como usar a IA para responder rápido sem errar na regra.</p>
 
     <h2>O que é o direito de arrependimento e quando ele vale?</h2>
 
@@ -42,6 +43,28 @@ export const article: Article = {
     <p>Pedido feito na Black Friday, sexta, 27 de novembro. A transportadora entrega na quarta, 2 de dezembro. O cliente pode desistir até 9 de dezembro. Se ele mandar mensagem no dia 8, a loja não pode alegar que "já passou uma semana da compra".</p>
 
     <p>Para não depender da memória, guarde a data de entrega que aparece no rastreio ou no comprovante do motoboy. Ela é a sua prova se houver discussão. Também vale registrar o dia e o canal em que o cliente avisou que desistiu: o que conta é a manifestação dentro do prazo, mesmo que o produto volte alguns dias depois.</p>
+
+    <h2>Prazos de dezembro: entregas da Black Friday e presentes de Natal</h2>
+
+    <p>Cada pedido tem o seu último dia, porque a data que manda é a da entrega. A tabela abaixo conta 7 dias corridos depois do recebimento, com exemplos de dezembro de 2026:</p>
+
+    <table>
+      <thead>
+        <tr><th>Produto recebido em</th><th>Sétimo dia</th><th>Atenção</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>30/11 (segunda)</td><td>7/12 (segunda)</td><td>Primeiras entregas da Black Friday</td></tr>
+        <tr><td>4/12 (sexta)</td><td>11/12 (sexta)</td><td>Conferir a data no rastreio</td></tr>
+        <tr><td>10/12 (quinta)</td><td>17/12 (quinta)</td><td>Pedidos que demoraram a chegar</td></tr>
+        <tr><td>18/12 (sexta)</td><td>25/12 (sexta, feriado)</td><td>Aceitar o aviso até 28/12</td></tr>
+      </tbody>
+    </table>
+
+    <p>O último caso pede cuidado. O parágrafo 1 do <a href="https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm" target="_blank" rel="noopener noreferrer">artigo 132 do Código Civil</a> prorroga para o dia útil seguinte o prazo que vence em feriado, salvo regra diferente. Aplicar a mesma lógica ao arrependimento, aceitando o aviso de quem escrever até segunda, 28 de dezembro, é o caminho mais seguro.</p>
+
+    <p>Presente de Natal merece um aviso à parte. Se o pacote chegou até 17 de dezembro, os 7 dias terminam antes do dia 25, mesmo que ninguém o tenha aberto. A loja pode oferecer um prazo maior de troca para presentes, por escolha própria, e depois precisa cumprir o que anunciou.</p>
+
+    <p>Para não perder nenhuma data, deixe a planilha calcular. Com a data de entrega na coluna B, a fórmula <code>=SE(B2="";"";B2+7)</code> mostra o sétimo dia no Google Planilhas configurado para o Brasil. Uma formatação condicional pode destacar os pedidos cujo prazo termina nos próximos dois dias.</p>
 
     <h2>O que a loja precisa devolver: valor, frete e estorno</h2>
 
@@ -130,9 +153,14 @@ export const article: Article = {
 
     <p>Anote os motivos numa coluna da mesma planilha de controle e, uma vez por mês, peça para a IA agrupar as respostas. Se "tamanho" aparece em metade dos casos, a tabela de medidas está ruim. O guia sobre <a href="/artigos/cliente-da-black-friday-como-fazer-voltar-depois-da-promocao-com-ia">como fazer o cliente da Black Friday voltar</a> traz ideias para esse contato depois da promoção. Só lembre que os dados do cliente seguem a LGPD: se ele pedir para não receber mais mensagens ou para apagar o cadastro, o passo a passo está no texto sobre <a href="/artigos/cliente-pediu-para-apagar-seus-dados-como-responder-pela-lgpd-no-pequeno-negocio">pedido de exclusão de dados</a>.</p>
 
-    <p>Antes da Black Friday, separe uma hora para publicar a política, salvar as duas mensagens padrão e criar a planilha. Quem vende pela primeira vez no digital pode começar pelo guia de <a href="/artigos/como-montar-uma-loja-virtual-em-um-fim-de-semana-usando-ia">como montar uma loja virtual em um fim de semana</a> e depois explorar a categoria <a href="/categoria/negocios">Negócios</a>, com outros roteiros de atendimento para o fim de ano.</p>
+    <p>Nesta semana, separe uma hora para publicar a política, salvar as duas mensagens padrão e criar a planilha. Quem vende pela primeira vez no digital pode começar pelo guia de <a href="/artigos/como-montar-uma-loja-virtual-em-um-fim-de-semana-usando-ia">como montar uma loja virtual em um fim de semana</a> e depois explorar a categoria <a href="/categoria/negocios">Negócios</a>, com outros roteiros de atendimento para o fim de ano.</p>
   `,
   faq: [
+    {
+      question: "Presente de Natal comprado pela internet pode ser devolvido depois do Natal?",
+      answer:
+        "Pelo arrependimento, só se os 7 dias contados do recebimento ainda estiverem correndo. Um pacote entregue até 17 de dezembro de 2026 tem o prazo encerrado antes do dia 25. Depois disso, valem a garantia por defeito e a política de troca que a loja tiver anunciado.",
+    },
     {
       question: "Quem comprou pelo WhatsApp tem direito de arrependimento?",
       answer:
