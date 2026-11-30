@@ -11,8 +11,8 @@ export const article: Article = {
   category: "negocios",
   articleSubcategory: "gestao-e-operacao",
   date: "2026-11-07",
-  updated: "2026-11-13",
-  readTime: 8,
+  updated: "2026-11-30",
+  readTime: 10,
   imageQuery: "closed shop door holiday sign",
   seed: 1148,
   kind: "guia",
@@ -20,12 +20,12 @@ export const article: Article = {
   keyPoints: [
     "Férias coletivas podem ser dadas em até dois períodos por ano, nenhum com menos de 10 dias corridos, e precisam ser avisadas com pelo menos 15 dias de antecedência.",
     "Microempresas e empresas de pequeno porte estão dispensadas de comunicar o Ministério do Trabalho, mas continuam tendo de avisar o sindicato da categoria e afixar o aviso para a equipe.",
-    "Para parar de 21/12/2026 a 03/01/2027, o aviso deve sair até 06/12 e o pagamento das férias com 1/3 precisa estar na conta do funcionário dois dias antes do início.",
+    "Para parar a partir de 21/12/2026, o aviso deve sair até 06/12; entre 08/12 e 13/12, o primeiro início possível passa a ser 28/12, com folga no domingo e sem feriado local.",
   ],
   content: `
     <p>Férias coletivas no Natal são a forma legal de fechar a loja ou o escritório no fim do ano e mandar toda a equipe descansar ao mesmo tempo. A regra exige aviso com pelo menos 15 dias de antecedência, comunicação ao sindicato e pagamento das férias com o adicional de um terço antes de o descanso começar.</p>
 
-    <p>Novembro é o mês de decidir, porque o prazo aperta rápido. Este guia mostra as regras que valem para o pequeno negócio, um calendário pronto para o recesso de 2026, a conta do pagamento com exemplo em reais e como usar a IA para montar os avisos e a planilha sem esquecer ninguém. Confira tudo com o seu contador antes de comunicar a equipe.</p>
+    <p>Para parar já em 21/12/2026, o aviso precisa sair até 06/12, um domingo, então a decisão fica para a primeira semana de dezembro. Este guia mostra as regras que valem para o pequeno negócio, um calendário para o recesso de 2026, as datas possíveis para quem perder esse prazo, a conta do pagamento em reais e como usar a IA nos avisos e na planilha. Confira tudo com o seu contador antes de comunicar a equipe.</p>
 
     <h2>O que são férias coletivas e quando valem a pena</h2>
 
@@ -37,7 +37,7 @@ export const article: Article = {
 
     <h2>As regras básicas das férias coletivas</h2>
 
-    <p>As regras estão nos artigos 139 a 141 da CLT e são as mesmas para empresa grande ou pequena, com uma exceção importante para microempresa e empresa de pequeno porte, explicada na próxima seção. O resumo cabe numa tabela:</p>
+    <p>As regras principais estão nos artigos 139 a 141 da <a href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm" target="_blank" rel="noopener noreferrer">CLT, no site do Planalto</a>, com o prazo de início no artigo 134 e o de pagamento no artigo 145. Elas são as mesmas para empresa grande ou pequena, com uma exceção importante para microempresa e empresa de pequeno porte, explicada na próxima seção. O resumo cabe numa tabela:</p>
 
     <table>
       <thead>
@@ -80,13 +80,32 @@ export const article: Article = {
 
     <p>Se a empresa preferir parar só de 24/12 a 02/01, atenção: o início numa quinta, véspera de feriado, esbarra na regra dos dois dias antes do feriado. Ajuste a data de início com o contador antes de publicar o aviso.</p>
 
+    <h3>Perdeu o prazo de 06/12? Veja a primeira data possível</h3>
+
+    <p>O aviso atrasado não impede as férias coletivas, mas empurra o início. A tabela soma os 15 dias de antecedência e pula as datas barradas pelo artigo 134, que proíbe começar nos dois dias antes de feriado ou do descanso semanal. Ela considera folga no domingo e só os feriados nacionais de 25/12 e 01/01.</p>
+
+    <table>
+      <thead>
+        <tr><th>Aviso enviado em</th><th>Primeiro início possível</th><th>Mínimo de 10 dias vai até</th><th>Programe o pagamento para</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Até 06/12</td><td>21/12 (segunda)</td><td>30/12/2026</td><td>18/12</td></tr>
+        <tr><td>07/12</td><td>22/12 (terça)</td><td>31/12/2026</td><td>18/12</td></tr>
+        <tr><td>08 a 13/12</td><td>28/12 (segunda)</td><td>06/01/2027</td><td>23/12</td></tr>
+        <tr><td>14/12</td><td>29/12 (terça)</td><td>07/01/2027</td><td>23/12</td></tr>
+        <tr><td>15 a 20/12</td><td>04/01/2027 (segunda)</td><td>13/01/2027</td><td>30/12</td></tr>
+      </tbody>
+    </table>
+
+    <p>A última coluna é uma sugestão de dia útil que respeita o limite de dois dias antes do início. Feriado municipal ou estadual, folga semanal em outro dia e regra da convenção coletiva mudam o resultado. Refaça a conta com o contador quando um desses casos valer para a sua empresa.</p>
+
     <p>Lembre de avisar também os clientes. O guia sobre <a href="/artigos/horario-especial-de-fim-de-ano-no-google-feriados-aviso-aos-clientes-e-mensagens-com-ia">horário especial de fim de ano no Google</a> mostra como marcar a loja fechada no perfil e mandar a mensagem certa no WhatsApp.</p>
 
     <h2>Quanto custa: exemplo de uma loja com 6 funcionários</h2>
 
     <p>Pense numa loja de utilidades em Campinas com 6 funcionários, todos com mais de um ano de casa e salário de R$ 2.000. Para 14 dias de férias coletivas, a conta de cada um fica assim: R$ 2.000 divididos por 30 dias dão R$ 66,67 por dia; vezes 14 dias, R$ 933,33; mais um terço, R$ 311,11. Total por pessoa: R$ 1.244,44, sem contar descontos de INSS e imposto de renda, que o contador aplica.</p>
 
-    <p>Para os 6 funcionários, a loja precisa ter cerca de R$ 7.470 disponíveis até 18/12, no mesmo mês em que paga a segunda parcela do 13º. Junte as duas contas no planejamento do caixa: o guia do <a href="/artigos/13o-salario-no-pequeno-negocio-prazos-calculo-e-caixa-com-ia">13º salário no pequeno negócio</a> e o de <a href="/artigos/fluxo-de-caixa-com-ia-guia-pequenos-negocios">fluxo de caixa com IA</a> ajudam a enxergar se o dinheiro fecha. Se não fechar, o texto sobre <a href="/artigos/capital-de-giro-do-pequeno-negocio-como-calcular-com-ia-e-quando-pedir-credito">capital de giro</a> mostra quando faz sentido buscar crédito.</p>
+    <p>Para os 6 funcionários, a loja precisa ter cerca de R$ 7.470 disponíveis até 18/12, no mesmo dia em que, na prática, vence a segunda parcela do 13º (o limite legal é 20/12, que em 2026 cai num domingo). Junte as duas contas no planejamento do caixa: o guia do <a href="/artigos/13o-salario-no-pequeno-negocio-prazos-calculo-e-caixa-com-ia">13º salário no pequeno negócio</a> e o de <a href="/artigos/fluxo-de-caixa-com-ia-guia-pequenos-negocios">fluxo de caixa com IA</a> ajudam a enxergar se o dinheiro fecha. Se não fechar, o texto sobre <a href="/artigos/capital-de-giro-do-pequeno-negocio-como-calcular-com-ia-e-quando-pedir-credito">capital de giro</a> mostra quando faz sentido buscar crédito.</p>
 
     <h3>E quem tem menos de um ano de empresa?</h3>
 
@@ -122,7 +141,7 @@ export const article: Article = {
       <li><strong>Não reservar o caixa.</strong> Férias, 13º e fornecedores de dezembro chegam juntos. Organize os vencimentos com a <a href="/artigos/contas-a-pagar-e-a-receber-em-planilha-vencimentos-coloridos-e-rotina-semanal-com-ia">planilha de contas a pagar e a receber</a>.</li>
     </ul>
 
-    <p>Antes de parar, aproveite a última semana para contar o estoque com a loja vazia, como sugere o guia do <a href="/artigos/inventario-de-fim-de-ano-na-loja-contagem-recontagem-e-divergencias-com-ia">inventário de fim de ano</a>. Defina hoje as datas, mande os números para o contador e deixe o aviso pronto até o início de dezembro. Para mais guias práticos de gestão, veja a categoria de <a href="/categoria/negocios">IA para negócios</a> do Portal da AI.</p>
+    <p>Antes de parar, aproveite a última semana para contar o estoque com a loja vazia, como sugere o guia do <a href="/artigos/inventario-de-fim-de-ano-na-loja-contagem-recontagem-e-divergencias-com-ia">inventário de fim de ano</a>. Defina as datas, mande os números para o contador e envie o aviso até 04/12 se quiser parar em 21/12. Para mais guias práticos de gestão, veja a categoria de <a href="/categoria/negocios">IA para negócios</a> do Portal da AI.</p>
   `,
   faq: [
     {
@@ -139,6 +158,11 @@ export const article: Article = {
       question: "Qual o mínimo de dias de férias coletivas?",
       answer:
         "Cada período de férias coletivas precisa ter pelo menos 10 dias corridos, e a empresa pode dar no máximo dois períodos por ano. Uma parada mais curta, de três a cinco dias entre o Natal e o Ano-Novo, costuma ser tratada como recesso remunerado, sem descontar do saldo de férias dos funcionários.",
+    },
+    {
+      question: "Perdi o prazo de 06/12. Ainda posso dar férias coletivas no fim do ano?",
+      answer:
+        "Pode, com início mais tarde. Com aviso em 07/12, a primeira data possível é 22/12. Entre 08/12 e 13/12, passa para 28/12. Em 14/12, para 29/12. De 15/12 a 20/12, só em 04/01/2027. O cálculo considera folga no domingo, os feriados de 25/12 e 01/01 e nenhum feriado local.",
     },
     {
       question: "Quando pagar as férias coletivas?",

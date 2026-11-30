@@ -59,6 +59,8 @@ export const article: Article = {
 
     <p>Sobre o Gemini: a <a href="https://support.google.com/gemini/answer/15274899" rel="noopener noreferrer">ajuda oficial do Gemini Live</a> explica que a conversa por voz fica no app para celular, com o botão Live na parte de baixo da tela, e que você pode interromper a resposta no meio para corrigir o rumo, como numa conversa de verdade. Para escolher entre as três, o <a href="/artigos/chatgpt-claude-gemini-qual-ia-escolher">comparativo ChatGPT, Claude e Gemini</a> detalha as diferenças de plano.</p>
 
+    <p>Quem treina pelo ChatGPT deve saber que as vozes <a href="/artigos/voz-do-chatgpt-advanced-e-standard-saem-em-11-de-dezembro-o-que-muda-com-o-live">Advanced e Standard saem em 11 de dezembro de 2026</a>. A partir dessa data, o modo de voz passa para o Live, que ainda não faz vídeo nem compartilha a tela.</p>
+
     <p>Se a dúvida é se vale pagar, o artigo sobre <a href="/artigos/ia-gratis-ou-paga-o-que-vale-a-pena">IA grátis ou paga</a> mostra que, para prática diária de 15 minutos, o gratuito costuma bastar no primeiro mês. Vale entender também <a href="/artigos/ia-multimodal-o-que-muda-quando-maquina-ve-ouve-fala">o que muda quando a IA vê, ouve e fala</a>: você pode apontar a câmera para um cardápio e pedir o vocabulário na hora.</p>
 
     <h2>A rotina de 15 minutos, passo a passo</h2>
