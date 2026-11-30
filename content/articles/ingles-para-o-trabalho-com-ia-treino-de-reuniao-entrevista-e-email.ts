@@ -63,6 +63,8 @@ export const article: Article = {
       <li>Repita a mesma entrevista no dia seguinte e compare.</li>
     </ol>
 
+    <p>Se a sua simulação é no ChatGPT, saiba que as vozes <a href="/artigos/voz-do-chatgpt-advanced-e-standard-saem-em-11-de-dezembro-o-que-muda-com-o-live">Advanced e Standard saem em 11 de dezembro de 2026</a>. Teste o roteiro na voz Live antes dessa data, para ajustar o pedido de tom e de pausas.</p>
+
     <pre><code>You are a recruiter at an international company hiring for this role:
 [cole a descrição da vaga]. My background: [resumo do currículo].
 Interview me in English, one question at a time, and wait for my answer.
