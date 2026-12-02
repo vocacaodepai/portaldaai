@@ -83,6 +83,7 @@ export const article: Article = {
     <h2>Usos do dia a dia em casa</h2>
     <p>O uso mais comum é o parafuso ou porca enferrujada: uma aplicação e alguns minutos de espera costumam ajudar a soltar. Também aparece em dobradiça de porta que range, trilho de janela que emperra, cadeado ou fechadura travada e peças de portão. Em ferramentas guardadas em lugar úmido, um pano com um pouco do produto ajuda a proteger o metal.</p>
     <p>O jardim também usa: tesoura de poda, carrinho e dobradiças de portão sofrem com chuva. O <a href="/artigos/tramontina-carrinho-de-mao-extraforte-65l-vale-a-pena">carrinho de mão Tramontina</a>, a <a href="/artigos/tesoura-de-poda-tramontina-78300001-78304511-78316501-comparativo">tesoura de poda</a> e o <a href="/artigos/kit-de-jardinagem-tramontina-3-ou-13-pecas-comparativo">kit de jardinagem</a> são exemplos de ferramentas de metal que ganham vida longa com limpeza e proteção periódica.</p>
+    <p>Para colar em vez de soltar, o caminho é outro: veja o <a href="/artigos/cola-instantanea-shopee-tekbond-793-ou-loctite-super-bonder-comparativo">comparativo de colas instantâneas Tekbond 793 e Loctite Super Bonder</a>.</p>
 
     <div class="buy-btn">
       <a href="https://s.shopee.com.br/9fM4NOyIaK" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Shopee ↗</a>
