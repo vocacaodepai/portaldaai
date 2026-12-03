@@ -11,7 +11,8 @@ export const article: Article = {
   category: "negocios",
   articleSubcategory: "atendimento",
   date: "2026-11-03",
-  readTime: 7,
+  updated: "2026-12-03",
+  readTime: 8,
   imageQuery: "clothing store counter gift bag receipt",
   coverImage: {
     url: "/images/covers/troca-de-presente-de-natal-na-loja-fisica-o-que-o-cdc-exige-e-como-avisar-com-ia.webp",
@@ -52,6 +53,12 @@ export const article: Article = {
     </table>
 
     <p>A troca por defeito é assunto de garantia, explicado em detalhe em <a href="/artigos/garantia-legal-e-contratual-o-que-a-loja-deve-cumprir-e-como-explicar-ao-cliente">garantia legal e contratual</a>. Se você também vende online, a regra do arrependimento muda o jogo, como mostramos em <a href="/artigos/troca-e-devolucao-na-loja-online-politica-clara-e-respostas-com-ia">troca e devolução na loja online</a>.</p>
+
+    <h2>Quando começa a contar o prazo do presente com defeito</h2>
+
+    <p>Em presente, a dúvida costuma ser a data de partida. O artigo 26, parágrafo 1º, do CDC manda contar o prazo para reclamar de vício aparente a partir da entrega efetiva do produto, e não do dia em que o pacote é aberto. Numa entrega feita em 20 de dezembro de 2026, os 30 dias de um produto não durável vão até 19 de janeiro de 2027, e os 90 dias de um durável vão até 20 de março de 2027.</p>
+
+    <p>A reclamação comprovada feita à loja interrompe o risco de perder o prazo: pelo parágrafo 2º do mesmo artigo, a decadência fica obstada até a resposta negativa, que precisa ser clara. Por isso, registre data, produto e defeito por escrito e entregue uma cópia ao cliente. E há exceção aos 30 dias para conserto: pelo artigo 18, parágrafo 3º, o consumidor pode exigir de imediato a troca, o dinheiro de volta ou o abatimento quando o produto é essencial ou quando a substituição das partes com defeito comprometeria a qualidade ou o valor dele.</p>
 
     <h2>Diferença de preço e produto em promoção</h2>
 
@@ -116,7 +123,7 @@ export const article: Article = {
 
     <h2>Próximo passo</h2>
 
-    <p>Ainda em novembro, defina prazo, condições e exceções, peça à IA o texto do cartaz e da etiqueta, revise com a lei em mãos e treine a equipe com as três frases do balcão. Imprima as etiquetas de troca antes de dezembro. Para outros guias de atendimento e operação da loja, veja a <a href="/categoria/negocios">categoria negócios</a>.</p>
+    <p>Antes da semana do Natal, defina prazo, condições e exceções, peça à IA o texto do cartaz e da etiqueta, revise com a lei em mãos e treine a equipe com as três frases do balcão. Imprima as etiquetas de troca antes que o movimento aperte. Para outros guias de atendimento e operação da loja, veja a <a href="/categoria/negocios">categoria negócios</a>.</p>
   `,
   faq: [
     {

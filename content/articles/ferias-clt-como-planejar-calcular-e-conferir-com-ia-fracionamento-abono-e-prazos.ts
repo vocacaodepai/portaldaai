@@ -11,7 +11,8 @@ export const article: Article = {
   category: "carreira",
   articleSubcategory: "trabalho-e-remuneracao",
   date: "2026-11-24",
-  readTime: 8,
+  updated: "2026-12-03",
+  readTime: 9,
   imageQuery: "beach vacation calendar planning",
   seed: 1279,
   kind: "guia",
@@ -44,6 +45,23 @@ export const article: Article = {
     <p>O artigo 134 diz que as férias são concedidas por ato do empregador, nos 12 meses seguintes ao período aquisitivo. Na prática, a empresa costuma montar uma escala e o empregado pede a data preferida. O aviso precisa ser por escrito, com pelo menos 30 dias de antecedência, segundo o artigo 135, e com recibo do empregado.</p>
     <p>Se a empresa deixar passar o prazo e conceder as férias fora dos 12 meses, o artigo 137 prevê o pagamento em dobro da remuneração das férias. Quem está nessa situação deve conversar com o RH e, se preciso, procurar o sindicato ou um advogado, porque cada caso tem detalhes.</p>
     <p>Outra regra pouco lembrada: o início das férias não pode cair nos dois dias que antecedem feriado ou dia de repouso semanal remunerado (art. 134, parágrafo 3º). Por isso, uma data que parece boa no calendário pode ser recusada pelo departamento pessoal.</p>
+
+    <h2>Fim de ano de 2026: em que dias as férias não podem começar</h2>
+    <p>Em 2026 o Natal cai numa sexta-feira, e o 1º de janeiro de 2027 também. Aplicando a regra do artigo 134 para quem tem o descanso semanal no domingo, o calendário fica assim:</p>
+    <table>
+      <thead>
+        <tr><th>Datas</th><th>Pode começar as férias?</th><th>Motivo</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>18 e 19/12 (sexta e sábado)</td><td>Não</td><td>Antecedem o domingo</td></tr>
+        <tr><td>21 e 22/12 (segunda e terça)</td><td>Sim</td><td>Fora da vedação</td></tr>
+        <tr><td>23 e 24/12 (quarta e quinta)</td><td>Não</td><td>Antecedem o Natal</td></tr>
+        <tr><td>28 e 29/12 (segunda e terça)</td><td>Sim</td><td>Fora da vedação</td></tr>
+        <tr><td>30 e 31/12 (quarta e quinta)</td><td>Não</td><td>Antecedem o 1º de janeiro</td></tr>
+        <tr><td>4 a 7/01/2027 (segunda a quinta)</td><td>Sim</td><td>Fora da vedação, se não houver feriado local</td></tr>
+      </tbody>
+    </table>
+    <p>Quem folga em outro dia da semana, como em escala 6x1, precisa contar os dois dias anteriores à própria folga, e feriados estaduais ou municipais também entram. Olhe ainda o aviso: pela antecedência de 30 dias do artigo 135, quem for avisado a partir de 3 de dezembro só completa o prazo em 2 de janeiro de 2027. Se a empresa marcar um início antes disso sem ter entregue o aviso a tempo, pergunte ao RH ou ao sindicato.</p>
 
     <h2>Férias em até três períodos: como funciona</h2>
     <p>Desde a reforma trabalhista, com a concordância do empregado, as férias podem ser fracionadas em até três períodos. Um deles precisa ter no mínimo 14 dias corridos, e os outros, no mínimo 5 dias corridos cada, conforme o parágrafo 1º do artigo 134. Então três períodos de 14, 8 e 8 dias, por exemplo, são possíveis, e 20 e 10 dias também.</p>
@@ -113,6 +131,11 @@ export const article: Article = {
       question: "Posso dividir as férias em três períodos?",
       answer:
         "Pode, desde que você concorde. O parágrafo 1º do artigo 134 da CLT permite até três períodos: um com no mínimo 14 dias corridos e os demais com no mínimo 5 dias corridos cada. Ninguém é obrigado a aceitar o fracionamento proposto pela empresa.",
+    },
+    {
+      question: "As férias podem começar em 23 ou 30 de dezembro de 2026?",
+      answer:
+        "Não. O artigo 134, parágrafo 3º, da CLT veda o início nos dois dias que antecedem feriado ou descanso semanal remunerado. Como o Natal e o 1º de janeiro caem na sexta-feira, ficam fora 23 e 24/12 e 30 e 31/12. Folgas e feriados locais podem vedar outras datas.",
     },
     {
       question: "Como funciona a venda de dez dias de férias?",

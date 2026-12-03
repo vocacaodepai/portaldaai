@@ -104,7 +104,7 @@ export const article: Article = {
 
     <p>Uma boa prática é copiar os valores de cada mês para uma planilha simples: salário, descontos, líquido e FGTS. Depois de três ou quatro meses, qualquer variação aparece. Se você ainda está pegando o jeito, o roteiro de <a href="/artigos/aprender-planilhas-do-zero-com-ia-formulas-erros-e-exercicios">aprender planilhas do zero com IA</a> cobre soma e comparação, e o assistente do <a href="/artigos/gemini-no-google-planilhas-no-iphone-e-android-como-usar-e-limites">Gemini no Google Planilhas</a> ajuda a montar o gráfico.</p>
 
-    <p>Guarde também o PDF do holerite. O guia de <a href="/artigos/escanear-documentos-no-celular-recibos-garantias-e-contas-com-ia">escanear documentos no celular</a> mostra como organizar tudo numa pasta por ano. E, para ligar o contracheque ao orçamento da casa, o texto sobre <a href="/artigos/como-usar-ia-para-organizar-financas-pessoais">organizar finanças pessoais com IA</a> serve de próximo passo.</p>
+    <p>Guarde também o PDF do holerite. O guia de <a href="/artigos/escanear-documentos-no-celular-recibos-garantias-e-contas-com-ia">escanear documentos no celular</a> mostra como organizar tudo numa pasta por ano. E, para ligar o contracheque ao orçamento da casa, o texto sobre <a href="/artigos/como-usar-ia-para-organizar-financas-pessoais">organizar finanças pessoais com IA</a> serve de próximo passo. Se as férias estão chegando, o guia de <a href="/artigos/ferias-clt-como-planejar-calcular-e-conferir-com-ia-fracionamento-abono-e-prazos">férias CLT</a> mostra como conferir o terço e o abono antes de o valor cair.</p>
 
     <h2>Erros comuns ao ler o holerite</h2>
 
