@@ -109,7 +109,7 @@ export const article: Article = {
 
     <h3>E quem tem menos de um ano de empresa?</h3>
 
-    <p>Quem ainda não completou 12 meses tira férias proporcionais ao tempo trabalhado, e um novo período aquisitivo começa no primeiro dia das férias coletivas. Um funcionário com 6 meses tem direito a 15 dias, então cobre os 14 dias da parada. Já um contratado há 3 meses tem cerca de 7 dias e meio: os dias que sobram costumam ser tratados como licença remunerada, sem desconto. Confirme a regra com o contador antes de fechar a folha.</p>
+    <p>Quem ainda não completou 12 meses tira férias proporcionais ao tempo trabalhado, e um novo período aquisitivo começa no primeiro dia das férias coletivas. Um funcionário com 6 meses tem direito a 15 dias, então cobre os 14 dias da parada. Já um contratado há 3 meses tem cerca de 7 dias e meio: os dias que sobram costumam ser tratados como licença remunerada, sem desconto. Confirme a regra com o contador antes de fechar a folha. Para as férias individuais, com fracionamento, venda de dias e as datas barradas no fim do ano, veja o guia de <a href="/artigos/ferias-clt-como-planejar-calcular-e-conferir-com-ia-fracionamento-abono-e-prazos">férias CLT</a>.</p>
 
     <h3>E se o pagamento atrasar?</h3>
 

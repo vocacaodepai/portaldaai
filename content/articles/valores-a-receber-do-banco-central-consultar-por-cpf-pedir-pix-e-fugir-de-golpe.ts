@@ -11,6 +11,7 @@ export const article: Article = {
   category: "iniciantes",
   articleSubcategory: "vida-pratica",
   date: "2026-11-03",
+  updated: "2026-12-03",
   readTime: 7,
   imageQuery: "person checking phone bank app",
   coverImage: {
@@ -48,7 +49,7 @@ export const article: Article = {
       <li>Se houver valor, entre com sua conta gov.br para pedir a devolução.</li>
     </ol>
 
-    <p>O portal informa que o sistema completo exige conta gov.br de nível prata ou ouro, com verificação em duas etapas. Se a sua conta é de nível bronze, aumente o nível antes, o que costuma demorar mais do que a consulta.</p>
+    <p>O portal informa que o sistema completo exige conta gov.br de nível prata ou ouro, com verificação em duas etapas. Se a sua conta é de nível bronze, aumente o nível antes, o que costuma demorar mais do que a consulta. Para empresa, a página do serviço pede ainda certificado digital vinculado à conta gov.br.</p>
 
     <h2>Como pedir a devolução</h2>
 
@@ -67,6 +68,14 @@ export const article: Article = {
     </table>
 
     <p>No caso de falecidos, o portal diz que só herdeiros, inventariantes, administradores do espólio ou representantes legais acessam os dados, aceitando um termo no sistema. O alerta da Secom acrescenta que algumas situações não passam pelo sistema, como valores de falecidos e empresas encerradas, ou quando a pessoa não tem chave Pix ou a instituição não aderiu ao acordo do Banco Central. Nesses casos o contato é direto com a instituição.</p>
+
+    <h2>Dinheiro antigo que foi para o FGO em 2026</h2>
+
+    <p>Quem consultou antes e não encontra mais o mesmo valor precisa saber de uma mudança. A <a href="https://www2.camara.leg.br/legin/fed/medpro/2026/medidaprovisoria-1355-4-maio-2026-799034-publicacaooriginal-179123-pe.html" target="_blank" rel="noopener noreferrer">Medida Provisória 1.355</a>, de 04/05/2026, ligada ao Novo Desenrola, mandou transferir ao Fundo de Garantia de Operações (FGO) os recursos informados até 31/12/2024 como valores a devolver. Segundo o <a href="https://www.contabeis.com.br/noticias/76694/bancos-tem-ate-hoje-12-para-transferir-dinheiro-esquecido-ao-governo/" target="_blank" rel="noopener noreferrer">Portal Contábeis</a>, os bancos tinham até 12/05/2026 para fazer a transferência.</p>
+
+    <p>A mesma MP previu um edital do Ministério da Fazenda para o titular consultar o valor transferido, a instituição, a agência e a conta, com 30 dias, contados da disponibilização do edital, para contestar. Passado o prazo, o que não foi contestado é incorporado em definitivo ao FGO. Como a transferência ocorreu em maio, não conte com esse prazo ainda aberto: confira a data do edital no Diário Oficial da União ou com o Ministério da Fazenda.</p>
+
+    <p>A MP <a href="https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/173846" target="_blank" rel="noopener noreferrer">perdeu a eficácia em 31/08/2026</a> sem ser votada, e o prazo para o Congresso editar um decreto legislativo sobre seus efeitos venceu em 30/10/2026. Nessa situação, o <a href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm" target="_blank" rel="noopener noreferrer">artigo 62, parágrafo 11, da Constituição</a> diz que as relações jurídicas criadas durante a vigência continuam regidas pela própria MP. Ou seja, o fim da medida não significa, por si só, que o dinheiro transferido voltou ao banco. Se esse é o seu caso, guarde comprovantes antigos e busque orientação na Defensoria Pública ou com um advogado.</p>
 
     <h2>Como os golpistas usam o serviço</h2>
 
@@ -120,6 +129,11 @@ export const article: Article = {
       question: "Quanto tempo leva para o dinheiro cair?",
       answer:
         "Pelo sistema, com chave Pix selecionada, o portal informa até 12 dias úteis. Para valores de falecidos e de empresas encerradas não há prazo estimado, e o contato é direto com a instituição.",
+    },
+    {
+      question: "Meu dinheiro esquecido foi usado no Desenrola?",
+      answer:
+        "Pode ter sido, se era um valor informado até 31/12/2024 e não resgatado: a MP 1.355/2026 mandou transferir esses recursos ao FGO e deu 30 dias, a partir de um edital, para contestar. A MP perdeu a eficácia em 31/08/2026. Confirme a sua situação com o Ministério da Fazenda.",
     },
     {
       question: "Como saber se a mensagem sobre valores a receber é golpe?",

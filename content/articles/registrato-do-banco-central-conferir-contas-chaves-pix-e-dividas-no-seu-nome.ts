@@ -107,7 +107,7 @@ Lembre que só o banco e o Banco Central podem confirmar.</code></pre>
 
     <h2>Próximo passo</h2>
 
-    <p>Reserve dez minutos neste mês, entre no Meu BC e emita os três relatórios. Anote o que reconheceu e o que não. Se quiser reforçar a segurança da família, conheça também a <a href="/artigos/golpe-da-voz-clonada-como-se-proteger-com-palavra-da-familia-e-checagem">proteção contra o golpe da voz clonada</a>. Mais dicas de vida prática com IA ficam na categoria de iniciantes do Portal da AI.</p>
+    <p>Reserve dez minutos neste mês, entre no Meu BC e emita os três relatórios. Anote o que reconheceu e o que não. Aproveite para ver se há dinheiro esquecido no <a href="/artigos/valores-a-receber-do-banco-central-consultar-por-cpf-pedir-pix-e-fugir-de-golpe">Valores a Receber do Banco Central</a>. Se quiser reforçar a segurança da família, conheça também a <a href="/artigos/golpe-da-voz-clonada-como-se-proteger-com-palavra-da-familia-e-checagem">proteção contra o golpe da voz clonada</a>. Mais dicas de vida prática com IA ficam na categoria de iniciantes do Portal da AI.</p>
   `,
   faq: [
     {
