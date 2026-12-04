@@ -11,7 +11,8 @@ export const article: Article = {
   category: "negocios",
   articleSubcategory: "financas-e-precificacao",
   date: "2026-10-18",
-  readTime: 6,
+  updated: "2026-12-04",
+  readTime: 7,
   imageQuery: "small shop owner invoices calculator desk",
   seed: 395,
   kind: "guia",
@@ -19,7 +20,7 @@ export const article: Article = {
   keyPoints: [
     "Em 2026 a reforma tributária está em fase de teste: a nota fiscal mostra CBS de 0,9% e IBS de 0,1% de forma simbólica, sem cobrança extra.",
     "Quem está no Simples Nacional continua pagando o DAS como antes; o trabalho de 2026 é ajustar nota fiscal, sistema e cadastro de produtos.",
-    "A IA ajuda a organizar dúvidas, cadastro e checklist, mas não substitui o contador: alíquotas e regras de 2027 em diante ainda dependem de confirmação.",
+    "Em 2027 a CBS começa a ser cobrada: o TCU calculou alíquota de referência de 11,3%, que o Senado ainda precisa fixar; a IA ajuda a organizar, mas não substitui o contador.",
   ],
   content: `
     <p>A reforma tributária de 2026 é um ano de teste: as notas fiscais passam a trazer campos da CBS (federal) e do IBS (estados e municípios) com alíquotas simbólicas de 0,9% e 0,1%, apenas informativas, sem cobrança adicional. Para o pequeno negócio, a tarefa deste ano não é pagar mais imposto, e sim deixar nota fiscal, sistema e cadastro de produtos prontos para o que vem depois.</p>
@@ -48,14 +49,19 @@ export const article: Article = {
       </thead>
       <tbody>
         <tr><td>2026</td><td>Teste: CBS 0,9% e IBS 0,1% simbólicos, sem cobrança</td></tr>
-        <tr><td>2027</td><td>CBS passa a ser cobrada (estimativa de 8,7%, sujeita a confirmação); PIS e Cofins acabam; começa o Imposto Seletivo</td></tr>
-        <tr><td>2028</td><td>CBS plena; IBS segue simbólico; ICMS e ISS continuam</td></tr>
+        <tr><td>2027</td><td>CBS passa a ser cobrada, com redução de 0,1 ponto; IBS de 0,1%; PIS e Cofins acabam; começa o Imposto Seletivo</td></tr>
+        <tr><td>2028</td><td>CBS cobrada; IBS segue em patamar reduzido; ICMS e ISS continuam</td></tr>
         <tr><td>2029 a 2032</td><td>ICMS e ISS diminuem aos poucos (de 90% a 60%) enquanto o IBS cresce (de 10% a 40%)</td></tr>
         <tr><td>2033</td><td>ICMS e ISS extintos; ficam só CBS e IBS</td></tr>
       </tbody>
     </table>
 
-    <p>O número de 8,7% é estimativa que a própria fonte diz depender de confirmação, então não o use para precificar nada ainda. A lição do calendário é que 2026 é a hora de se preparar, e 2027 é quando a mudança começa a pesar de verdade no caixa de quem não está no Simples.</p>
+    <p>A lição do calendário é que 2026 é a hora de se preparar, e 2027 é quando a mudança começa a pesar de verdade no caixa de quem não está no Simples.</p>
+
+    <h2>CBS em 2027: o que está definido em dezembro de 2026</h2>
+    <p>A cobrança da CBS começa em 1º de janeiro de 2027, com a extinção do PIS e da Cofins, e o IBS entra com 0,1%, segundo a <a href="https://agenciagov.ebc.com.br/noticias/202611/reforma-tributaria-entenda-as-regras-que-passam-a-valer-a-partir-de-2027-1" target="_blank" rel="noopener noreferrer">Agência Gov</a>. O Tribunal de Contas da União calculou em 11,3% a alíquota de referência da CBS para 2027, e cabe ao Senado fixar o percentual por resolução. A <a href="https://www12.senado.leg.br/noticias/materias/2026/11/03/senado-deve-receber-calculo-da-cbs-na-proxima-terca-para-definir-aliquota" target="_blank" rel="noopener noreferrer">Agência Senado informa</a> prazo até 15 de dezembro e, sem votação, vale o cálculo do TCU.</p>
+    <p>O número ainda pode mudar. Em 26/11, o relator no Senado dizia esperar a votação na comissão até 9 de dezembro e discutia o cálculo, com prazo prorrogável até 22 de dezembro, conforme o <a href="https://www.reformatributaria.com/iva/relator-espera-votar-cbs-ate-9-de-dezembro-e-defende-medicao-trimestral-do-hiato-de-conformidade/" target="_blank" rel="noopener noreferrer">portal Reforma Tributária</a>. Alíquota de referência não é aumento automático de preço: o efeito no seu caso depende de regime, créditos e setor.</p>
+    <p>No Simples, quem optou por recolher IBS e CBS pelo regime regular, fora do DAS, no período de janeiro a junho de 2027, pode cancelar essa escolha de 3 de novembro a 20 de dezembro de 2026, segundo a <a href="https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade" target="_blank" rel="noopener noreferrer">Receita Federal</a>. Para o MEI, o ano também traz teto maior, explicado no guia do <a href="/artigos/mei-com-dois-empregados-e-teto-de-r-140-mil-o-que-muda-com-a-lc-238">novo limite do MEI</a>. Quem vai sair do MEI deve ler sobre a <a href="/artigos/de-mei-para-microempresa-quando-migrar-simples-nacional-e-contador">passagem para microempresa</a>.</p>
 
     <h2>Exemplo com números: loja de roupas no Simples</h2>
 
@@ -90,7 +96,7 @@ export const article: Article = {
     <ul>
       <li><strong>Ignorar o teste</strong>: deixar para 2027 o ajuste de sistema e ter nota rejeitada na hora da cobrança.</li>
       <li><strong>Repassar imposto no preço agora</strong>: a CBS de 2026 é simbólica e não é cobrada.</li>
-      <li><strong>Confiar só na IA</strong>: alíquota de 2027 é estimativa; a confirmação vem da legislação e do contador.</li>
+      <li><strong>Confiar só na IA</strong>: a alíquota de 2027 depende do Senado; a confirmação vem da legislação e do contador.</li>
       <li><strong>Misturar caixa pessoal e da empresa</strong>: a <a href="/artigos/conciliacao-bancaria-com-ia-pequeno-negocio-guia">conciliação bancária com IA</a> ajuda a separar.</li>
       <li><strong>Não documentar</strong>: um <a href="/artigos/procedimento-operacional-padrao-com-ia-como-documentar-processos">procedimento operacional padrão</a> para emitir nota evita erro quando o responsável faltar.</li>
     </ul>
@@ -102,6 +108,11 @@ export const article: Article = {
     <p>O resumo prático para os próximos meses cabe em três ações: confirmar que a nota mostra os campos novos, limpar o cadastro de produtos e agendar uma conversa de 30 minutos com o contador. Para planejar as vendas dos meses seguintes, veja <a href="/artigos/como-fazer-previsao-de-vendas-planejamento-financeiro-com-ia">previsão de vendas com IA</a> e continue acompanhando a categoria <a href="/categoria/negocios">Negócios</a>.</p>
   `,
   faq: [
+    {
+      question: "Qual é a alíquota da CBS em 2027?",
+      answer:
+        "O TCU calculou alíquota de referência de 11,3%, e o Senado precisa fixar o percentual, com prazo de 15 de dezembro de 2026, segundo a Agência Senado. Sem votação, vale o cálculo do TCU. Em 2027 há redução de 0,1 ponto. Confirme o número final antes de mudar preços.",
+    },
     {
       question: "A reforma tributária aumenta o imposto do pequeno negócio em 2026?",
       answer:

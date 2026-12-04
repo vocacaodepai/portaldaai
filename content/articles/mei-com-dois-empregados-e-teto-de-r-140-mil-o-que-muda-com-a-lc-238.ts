@@ -11,7 +11,8 @@ export const article: Article = {
   category: "negocios",
   articleSubcategory: "lancamento-e-estrategia",
   date: "2026-10-26",
-  readTime: 8,
+  updated: "2026-12-04",
+  readTime: 9,
   imageQuery: "small shop owner calculator receipts counter",
   coverImage: {
     url: "/images/covers/mei-com-dois-empregados-e-teto-de-r-140-mil-o-que-muda-com-a-lc-238.webp",
@@ -31,7 +32,7 @@ export const article: Article = {
   content: `
     <p>A Lei Complementar nº 238, de 21 de outubro de 2026, eleva o teto de receita do MEI para R$ 140 mil por ano e permite até 2 empregados, cada um recebendo exclusivamente um salário mínimo ou o piso da categoria. A mudança, porém, é escalonada: os empregados valem a partir de 1º de janeiro de 2027 e o teto de R$ 140 mil só a partir de 1º de janeiro de 2028.</p>
 
-    <p>Ou seja, quem é MEI hoje continua com as regras atuais até o fim de 2026. O que vale fazer agora é entender o calendário, calcular se contratar compensa e organizar a casa para não estourar nenhum limite. Este texto resume o que o Planalto publicou, conferido em 26/10/2026, e não substitui um contador: a lei tem condições e detalhes que a Receita e a PGFN ainda vão regulamentar.</p>
+    <p>Ou seja, quem é MEI hoje continua com as regras atuais até o fim de 2026. O que vale fazer agora é entender o calendário, calcular se contratar compensa e fechar as contas do ano. Este texto resume a lei publicada pelo Planalto, a regulamentação do Comitê Gestor do Simples Nacional e as orientações da PGFN sobre as dívidas, atualizado em 04/12/2026. Ele não substitui um contador.</p>
 
     <h2>O que a Lei Complementar 238 mudou, em linhas gerais</h2>
 
@@ -58,13 +59,24 @@ export const article: Article = {
 
     <p>Para quem abre o MEI em 2027, a lei prevê R$ 9.166,67 por mês de atividade como proporcional. E o artigo 3º condiciona a ampliação dos limites à consideração da renúncia de receita nas leis orçamentárias de 2027 a 2029. Se as datas importam para você, confirme com o contador antes de tomar decisões, porque a regulamentação pode trazer detalhes.</p>
 
-    <div class="callout-box callout-warn"><span class="callout-label">Atenção</span><p>Não conte com o teto de R$ 140 mil para 2026 nem para 2027. Passar de R$ 81 mil em 2026, ou de R$ 110 mil em 2027, ainda tem consequências de desenquadramento. Controle a receita mês a mês.</p></div>
+    <div class="callout-box callout-warn"><span class="callout-label">Atenção</span><p>Não conte com o teto de R$ 140 mil para 2026 nem para 2027. Passar de R$ 81 mil em 2026, ou de R$ 110 mil em 2027, ainda tem consequências. Controle a receita mês a mês.</p></div>
+
+    <h2>Passei de R$ 81 mil em 2026: o que diz a Resolução CGSN 198</h2>
+    <p>O Comitê Gestor do Simples Nacional regulamentou a lei na Resolução nº 198, publicada em edição extra do Diário Oficial em 25/11/2026. Conforme a <a href="https://www.contabeis.com.br/noticias/81223/mei-cgsn-oficializa-teto-de-r-110-mil-e-novas-regras-para-janeiro-de-2027/" target="_blank" rel="noopener noreferrer">cobertura do Contábeis</a>, há uma transição para quem passou do teto neste ano:</p>
+    <ul>
+      <li>Receita de até R$ 97.200 em 2026 (excesso de até 20%): continua automaticamente no Simei em 2027.</li>
+      <li>Acima de R$ 97.200 e até R$ 110.000: pode fazer novo pedido de opção pelo Simei em janeiro de 2027, sem continuidade automática.</li>
+      <li>Acima de R$ 110.000: não pode optar pelo Simei em janeiro de 2027.</li>
+    </ul>
+    <p>Em nenhum dos casos some o imposto devido sobre o excesso de 2026. A resolução também confirma o limite de dois empregados e informa que gratificações, gorjetas, percentuais e outras remunerações variáveis descumprem a regra do salário mínimo ou piso.</p>
 
     <h2>A remissão de dívidas: o que o texto diz e o que falta</h2>
 
-    <p>A lei também concede remissão integral de créditos da União do MEI com data de constituição até 13 de outubro de 2026. Há condições: a baixa depende de requerimento e da comprovação de desistência de ações judiciais; o benefício não gera direito a restituição ou compensação de valores já pagos; e o beneficiário deve manter a adimplência das contribuições dos 6 meses seguintes, sob pena de cancelamento. A PGFN vai regulamentar o procedimento.</p>
+    <p>Segundo as <a href="https://www.gov.br/pgfn/pt-br/servicos/perguntas-frequentes/perguntas-frequentes-perdao-do-mei" target="_blank" rel="noopener noreferrer">perguntas frequentes da PGFN sobre o perdão do MEI</a>, são perdoadas as dívidas da contribuição previdenciária do próprio MEI vencidas até 13 de outubro de 2026, com principal, juros, multa e encargos. A baixa é feita de ofício a partir de 1º de janeiro de 2027, e não é preciso pedir nada agora. ICMS e ISS ficam de fora, mesmo quando vieram no mesmo DAS.</p>
 
-    <p>Na prática, quem tem dívida de DAS atrasado deve aguardar o ato da PGFN, guardar os comprovantes e não presumir que a dívida some sozinha. Procure um contador para conferir se o seu caso se encaixa e em que prazo. Quem quer organizar a vida fiscal enquanto isso pode seguir o guia de <a href="/artigos/nota-fiscal-de-servico-para-mei-nfs-e-nacional-com-ajuda-de-ia">nota fiscal de serviço para MEI</a> e a lista de <a href="/artigos/ia-para-mei-tarefas-que-voce-pode-automatizar">tarefas que o MEI pode automatizar com IA</a>.</p>
+    <p>Há duas ressalvas. Quem discute a dívida na Justiça não tem a baixa automática e precisa desistir da ação. E quem continuar como MEI tem de pagar em dia as contribuições dos seis meses seguintes, sob pena de cancelamento do perdão. Valores já pagos não são devolvidos. As regras operacionais estão na Portaria Conjunta RFB/PGFN nº 740, de 22/10/2026.</p>
+
+    <p>Na prática, confira o que está em aberto, guarde os comprovantes e peça ao contador para separar o que entra no perdão do que continua cobrado. Quem quer organizar a vida fiscal enquanto isso pode seguir o guia de <a href="/artigos/nota-fiscal-de-servico-para-mei-nfs-e-nacional-com-ajuda-de-ia">nota fiscal de serviço para MEI</a> e a lista de <a href="/artigos/ia-para-mei-tarefas-que-voce-pode-automatizar">tarefas que o MEI pode automatizar com IA</a>.</p>
 
     <h2>Quanto custa um empregado do MEI</h2>
 
@@ -114,12 +126,12 @@ export const article: Article = {
       <li>Achar que o teto de R$ 140 mil já vale em 2026 ou em 2027.</li>
       <li>Contratar sem calcular férias, 13º e a rotina do eSocial.</li>
       <li>Pagar o empregado acima do salário mínimo ou do piso e esperar continuar no MEI sem checar a regra.</li>
-      <li>Presumir que a remissão apaga a dívida sem requerimento e sem acompanhar o ato da PGFN.</li>
+      <li>Achar que o perdão inclui ICMS e ISS, ou deixar de pagar as guias dos meses seguintes.</li>
       <li>Misturar conta pessoal e conta do negócio, o que atrapalha o controle do limite.</li>
       <li>Decidir com base em post de rede social em vez de ler a lei e consultar o contador.</li>
     </ul>
 
-    <p>O próximo passo é simples: anote as datas, monte a planilha de receita do ano e faça a conta da folha antes de qualquer contratação. Veja outros guias de gestão e estratégia na <a href="/categoria/negocios">categoria Negócios</a> e volte aqui quando a Receita ou a PGFN publicarem a regulamentação.</p>
+    <p>O próximo passo é simples: anote as datas, monte a planilha de receita do ano e faça a conta da folha antes de qualquer contratação. Veja outros guias de gestão e estratégia na <a href="/categoria/negocios">categoria Negócios</a>.</p>
   `,
   faq: [
     {
@@ -140,12 +152,12 @@ export const article: Article = {
     {
       question: "A dívida do MEI vai ser perdoada?",
       answer:
-        "A lei prevê remissão integral de créditos da União do MEI até 13/10/2026, mas condiciona a baixa a requerimento, desistência de ações judiciais e adimplência dos 6 meses seguintes. A PGFN vai regulamentar o procedimento. Aguarde o ato e consulte um contador sobre o seu caso.",
+        "Segundo a PGFN, a contribuição previdenciária do MEI vencida até 13/10/2026 é perdoada, com baixa automática a partir de 1º/01/2027. ICMS e ISS ficam de fora. Quem tem ação judicial precisa desistir dela, e quem segue como MEI deve pagar em dia os seis meses seguintes.",
     },
     {
       question: "Posso passar de R$ 81 mil em 2026 por causa da nova lei?",
       answer:
-        "Não. O novo teto não vale para 2026. Passar de R$ 81 mil ainda leva ao desenquadramento, nas condições das regras atuais. Controle a receita mês a mês, guarde as notas e converse com um contador se estiver perto do limite antes do fim do ano.",
+        "O teto de 2026 continua em R$ 81 mil. Pela transição da Resolução CGSN 198, quem ficar até R$ 97.200 segue no Simei em 2027, e quem ficar acima disso até R$ 110 mil pode pedir nova opção em janeiro. O imposto sobre o excesso continua devido.",
     },
   ],
 };
