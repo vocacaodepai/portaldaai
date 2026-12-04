@@ -1,0 +1,70 @@
+import type { NewsItem } from "@/lib/types";
+
+export const item: NewsItem = {
+  slug: "nsa-big-techs-pedem-pressa-criptografia-pos-quantica-ia",
+  title: "NSA e big techs pedem pressa na criptografia pós-quântica",
+  summary:
+    "Governo dos EUA e gigantes como OpenAI, Google e Anthropic pedem migração rápida para a criptografia pós-quântica. Veja o que muda para você agora.",
+  author: "Bruno Danello",
+  sourceName: "CISA, Anthropic, CIRG, Cloudflare, NBC News, LBC",
+  sourceUrl: "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+  date: "2026-12-04",
+  publishedAt: "2026-12-04T08:23:00-03:00",
+  topic: "seguranca",
+  imageQuery: "National Security Agency headquarters Fort Meade",
+  content: `
+    <p>O governo dos Estados Unidos e algumas das maiores empresas de tecnologia do mundo passaram a pedir a mesma coisa nesta semana: pressa para trocar a criptografia que protege a internet. O motivo declarado são avanços recentes da inteligência artificial que afetam a segurança de parte dos métodos usados hoje.</p>
+
+    <p>Não é aviso de que sua conta foi quebrada. A avaliação oficial é de que não existe ameaça imediata e generalizada. Mesmo assim, o tom subiu o bastante para uma empresa que opera uma fatia importante da web antecipar em dois anos o próprio cronograma.</p>
+
+    <h2>O que se sabe</h2>
+
+    <p>Na quarta-feira, 2 de dezembro, três órgãos americanos (o Escritório do Diretor Nacional de Cibersegurança, a NSA e a CISA, agência de defesa cibernética) publicaram um <a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities" target="_blank" rel="noopener noreferrer nofollow">comunicado conjunto sobre avanços em criptografia</a>. O texto diz que empresas americanas de IA relataram descobertas que afetam a segurança de parte da criptografia em uso. Também afirma que, na avaliação atual, feita em consulta com essas empresas, os avanços não representam ameaça imediata e generalizada, e que indústria e governo precisam atualizar a infraestrutura digital com rapidez.</p>
+
+    <p>No mesmo dia saiu uma <a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" target="_blank" rel="noopener noreferrer nofollow">nota assinada pelas empresas</a>. Na versão publicada pela Anthropic, os signatários são Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI e Oracle. Elas apoiam a orientação do governo para que organizações adotem os padrões de criptografia pós-quântica do NIST, o instituto americano de padrões, e acelerem a migração o quanto antes. A nota é curta e não fixa prazo.</p>
+
+    <p>Criptografia pós-quântica é o nome dado a métodos pensados para resistir também a ataques feitos por futuros computadores quânticos. Em agosto de 2024, o NIST <a href="https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards" target="_blank" rel="noopener noreferrer nofollow">finalizou os três primeiros padrões</a>: o ML-KEM, para proteger a troca de dados, e o ML-DSA e o SLH-DSA, para assinaturas digitais. Para entender o pano de fundo, vale ler o que já explicamos sobre <a href="/artigos/computacao-quantica-e-ia-o-que-ja-existe-e-o-que-muda-para-voce">computação quântica e IA</a>.</p>
+
+    <h2>O que a Anthropic tinha mostrado dias antes</h2>
+
+    <p>Na segunda-feira, 30 de novembro, a Anthropic divulgou resultados matemáticos sobre criptografia baseada em reticulados, a família que sustenta vários dos padrões novos. No mesmo dia, o Cryptography Incident Review Group, um grupo de revisão formado por criptógrafos, publicou uma <a href="https://cirg.org/statements/1/" target="_blank" rel="noopener noreferrer nofollow">avaliação inicial do achado</a>. Segundo o grupo, a empresa havia compartilhado o material com alguns de seus integrantes em 16 de novembro.</p>
+
+    <p>A afirmação principal é um algoritmo quântico para atacar certos problemas desse tipo de reticulado. O CIRG avalia que, contra os padrões atuais do NIST (ML-KEM e ML-DSA), o ataque exige muito mais computação do que métodos já conhecidos, que por sua vez estão muito além do alcance prático. E ainda depende de um computador quântico em grande escala.</p>
+
+    <p>O grupo não trata o assunto como encerrado. Ele considera razoável esperar que o ataque seja melhorado e diz que a pergunta importante é se isso um dia reduzirá o custo de quebrar os padrões. A recomendação é continuar a migração, escolher o nível de segurança mais alto que cada aplicação suportar, combinar esquemas com bases matemáticas diferentes e construir sistemas em que um algoritmo possa ser substituído rápido.</p>
+
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/NIST_North_Building_-_panoramio.jpg" alt="Prédio do NIST nos Estados Unidos" />
+      <figcaption>Foto: dokaspar / Wikimedia Commons (CC BY-SA 3.0)</figcaption>
+    </figure>
+
+    <h2>Quem já mudou o cronograma</h2>
+
+    <p>A reação mais concreta veio da Cloudflare. Em <a href="https://blog.cloudflare.com/project-quantum-leap/" target="_blank" rel="noopener noreferrer nofollow">publicação de 3 de dezembro</a>, a empresa antecipou de 2029 para 2027 a meta de levar a proteção pós-quântica a todos os produtos e à infraestrutura interna. Ela cita a pesquisa acelerada por IA e o comunicado do governo, e afirma que 73% das conexões feitas por navegadores à sua rede já usam criptografia pós-quântica.</p>
+
+    <p>O Google já havia anunciado, em março, a <a href="https://blog.google/innovation-and-ai/technology/safety-security/cryptography-migration-timeline/" target="_blank" rel="noopener noreferrer nofollow">meta de concluir a própria migração até 2029</a>. No Reino Unido, o chefe do centro nacional de cibersegurança, Richard Horne, disse à <a href="https://www.lbc.co.uk/article/tech-giants-openai-anthropic-warning-encryption-5HjdnxC_2/" target="_blank" rel="noopener noreferrer nofollow">rádio LBC</a> que as organizações deveriam ter um plano de atualização até o fim do ano que vem, e que sistemas críticos precisam concluir as ações prioritárias até 1º de janeiro de 2031.</p>
+
+    <h2>O que ainda não está confirmado</h2>
+
+    <p>O comunicado do governo não detalha quais foram as descobertas nem quais sistemas estariam em risco. Ele fala em descobertas, no plural, e não diz se o trabalho sobre reticulados divulgado pela Anthropic é o centro do alerta.</p>
+
+    <p>A <a href="https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556" target="_blank" rel="noopener noreferrer nofollow">NBC News</a> relata, com base em uma única fonte anônima, que achados ainda não publicados de um laboratório de IA encurtariam bastante o prazo até que invasores consigam quebrar a curve25519 e a P-256, curvas muito usadas em conexões seguras. A reportagem não atribui esse trabalho a uma empresa específica, e nenhum dos comunicados que lemos confirma a informação.</p>
+
+    <p>Também não há data conhecida para um ataque prático, nem registro nas fontes consultadas de que alguém tenha usado essas descobertas contra usuários. Para o ex-dirigente da NSA Rob Joyce, citado pela NBC, trata-se de um chamado estratégico à ação, e não de uma emergência tática.</p>
+
+    <div class="callout-box callout-tip">
+      <span class="callout-label">Fonte original</span>
+      <p>O alerta oficial vem do comunicado conjunto publicado pela CISA e da nota das empresas publicada pela Anthropic, ambos de 2 de dezembro. A análise técnica é do CIRG, o cronograma é da Cloudflare e as reações são relato da NBC News e da LBC.</p>
+    </div>
+
+    <h2>Por que isso importa para você</h2>
+
+    <p>Para o usuário comum, a troca pesada acontece nos bastidores, feita por bancos, navegadores, aplicativos e provedores. O que está na sua mão é simples: manter celular, computador e navegador atualizados e não adiar atualização de segurança. Desconfie de mensagem que use essa notícia para pedir senha, código ou pagamento por uma suposta proteção quântica.</p>
+
+    <p>Vale também cuidar do acesso às suas contas, um risco que existe agora, com ou sem computador quântico. Veja como <a href="/artigos/chave-de-acesso-passkey-como-ativar-e-proteger-sua-conta-de-golpes">ativar chaves de acesso contra golpes</a> e como escolher um <a href="/artigos/gerenciador-de-senhas-como-escolher-comecar-e-usar-com-seguranca">gerenciador de senhas</a>. Nenhum dos dois resolve a questão quântica, mas reduzem o risco que você corre hoje.</p>
+
+    <p>Quem tem negócio ou cuida de sistemas deveria começar por um inventário: onde há criptografia no site, no sistema de vendas, na VPN, nos certificados e nos equipamentos antigos. Depois, perguntar a cada fornecedor quando o produto dele passará a usar os novos padrões e colocar essa resposta em contrato e em planejamento de 2027. Equipamento que não recebe atualização de firmware merece atenção primeiro.</p>
+
+    <p>O pano de fundo é a velocidade da IA em matemática e segurança. Já mostramos como o <a href="/noticias/claude-rastreia-sementes-curvas-nist-ecdsa">Claude rastreou a origem de sementes das curvas do NIST</a> e como um <a href="/noticias/engenheiro-cognition-fatora-rsa-260-com-devin">engenheiro fatorou o RSA-260 com ajuda do Devin</a>. Nenhum desses casos quebrou a proteção do seu dia a dia, mas ajudam a explicar por que planos desenhados com folga de muitos anos estão sendo revistos.</p>
+  `,
+};
