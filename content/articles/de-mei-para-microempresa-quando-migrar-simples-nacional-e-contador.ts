@@ -5,31 +5,32 @@ export const article: Article = {
   title: "De MEI para microempresa: quando migrar e o que muda no Simples",
   seoTitle: "De MEI para microempresa: quando migrar e o que muda",
   excerpt:
-    "De MEI para microempresa: veja os limites de R$ 81 mil e 20% de excesso, os prazos do desenquadramento, o que muda no Simples Nacional e como a IA ajuda no controle.",
+    "De MEI para microempresa: veja o teto de R$ 81 mil em 2026, a transição para R$ 110 mil em 2027, os prazos do desenquadramento e o que muda no Simples.",
   metaDescription:
-    "De MEI para microempresa: entenda o teto de R$ 81 mil, o excesso de até 20% e acima de 20%, prazos de comunicação, Simples Nacional, contador e como a IA ajuda.",
+    "De MEI para microempresa: entenda o excesso do teto em 2026, quem continua no Simei em 2027, prazos, Simples Nacional, contador e como a IA ajuda.",
   category: "negocios",
   articleSubcategory: "gestao-e-operacao",
   date: "2026-10-19",
-  readTime: 8,
+  updated: "2026-12-04",
+  readTime: 9,
   imageQuery: "small business owner reviewing tax documents calculator",
   seed: 439,
   kind: "guia",
   author: "Bruno Danello",
   keyPoints: [
-    "Passar de MEI para microempresa é obrigatório quando a receita ultrapassa o teto anual de R$ 81 mil, mas as consequências mudam muito entre exceder até 20% e exceder mais de 20%.",
-    "Quem ultrapassa em até 20% comunica até o último dia útil do mês seguinte e o efeito vem no ano seguinte, enquanto acima de 20% o desenquadramento retroage a 1º de janeiro do mesmo ano.",
+    "O teto do MEI é de R$ 81 mil em 2026 e passa a R$ 110 mil em 2027, e as consequências de estourar mudam muito entre exceder até 20% e exceder mais de 20%.",
+    "Quem passou do teto de 2026 em até 20% continua automaticamente no Simei em 2027; acima disso e até R$ 110 mil, é preciso pedir nova opção em janeiro.",
     "Na microempresa do Simples Nacional o DAS vence no dia 20 e depende de faixa e anexo, por isso um contador e uma planilha de receita acumulada evitam surpresa.",
   ],
   content: `
-    <p>De MEI para microempresa é a mudança obrigatória quando o faturamento anual passa do teto de R$ 81 mil, e também pode ser uma escolha de quem quer crescer, contratar mais ou emitir notas para empresas maiores. O que muda de verdade depende de quanto você passou do limite e de quando isso aconteceu.</p>
+    <p>De MEI para microempresa é a mudança que entra em jogo quando o faturamento passa do teto (R$ 81 mil em 2026 e R$ 110 mil em 2027), e também pode ser uma escolha de quem quer crescer, contratar mais ou mudar o perfil da empresa. O que muda de verdade depende de quanto você passou do limite e de quando isso aconteceu.</p>
 
     <p>Este guia usa as regras do manual de desenquadramento do SIMEI da Receita Federal para explicar os dois cenários, os prazos, o que você deve fazer no Simples Nacional, quando contratar um contador e como a IA ajuda a acompanhar a receita sem erro. O tema vai além do controle mensal tratado em <a href="/artigos/limite-de-faturamento-do-mei-como-controlar-mes-a-mes">limite de faturamento do MEI</a>: aqui o foco é o dia seguinte ao estouro e a decisão de migrar.</p>
 
     <h2>Quando o MEI precisa deixar de ser MEI</h2>
     <p>O manual de desenquadramento do SIMEI da Receita Federal cita o teto de receita bruta de R$ 81.000,00 por ano para o MEI (valor do manual; confirme no Portal do Empreendedor se houve alteração). Passar disso obriga a comunicar o desenquadramento. Existem dois cenários, definidos pelo tamanho do excesso: até 20% acima do limite (de R$ 81.000,01 a R$ 97.200,00 de receita acumulada no ano) ou acima de 20%.</p>
     <p>No primeiro ano de atividade, o limite é proporcional: o manual usa R$ 6.750,00 por mês de funcionamento (R$ 81.000 divididos por 12). Quem abriu o CNPJ em maio, por exemplo, tem o limite proporcional dos meses restantes do ano. Cada caso tem regras próprias, então confira o seu no manual.</p>
-    <p>Fora o faturamento, há razões para migrar por escolha: contratar mais de um funcionário, atuar em atividade que o MEI não permite, abrir sociedade ou querer emitir nota com outro perfil tributário. Essas razões não aparecem no cálculo de receita, mas pesam na decisão. O guia de <a href="/artigos/ia-para-mei-tarefas-que-voce-pode-automatizar">tarefas do MEI que a IA automatiza</a> ajuda a ganhar tempo enquanto você decide.</p>
+    <p>Fora o faturamento, há razões para migrar por escolha: contratar mais gente do que o MEI permite (um funcionário em 2026 e até dois a partir de 2027), atuar em atividade que o MEI não permite, abrir sociedade ou querer emitir nota com outro perfil tributário. Essas razões não aparecem no cálculo de receita, mas pesam na decisão. O guia de <a href="/artigos/ia-para-mei-tarefas-que-voce-pode-automatizar">tarefas do MEI que a IA automatiza</a> ajuda a ganhar tempo enquanto você decide.</p>
 
     <h2>Excesso de até 20%: o efeito vem no ano seguinte</h2>
     <p>De acordo com o <a href="https://www8.receita.fazenda.gov.br/SimplesNacional/Arquivos/manual/MANUAL_DESENQUADRAMENTO_SIMEI.pdf" target="_blank" rel="noopener noreferrer">manual da Receita Federal</a>, quando a receita bruta acumulada no ano fica entre R$ 81.000,00 e R$ 97.200,00, a comunicação deve ser feita até o último dia útil do mês seguinte àquele em que ocorreu o excesso. O desenquadramento passa a valer a partir de 1º de janeiro do ano seguinte.</p>
@@ -50,8 +51,13 @@ export const article: Article = {
       </tbody>
     </table>
 
+    <h2>Estourou o teto em 2026? A transição para 2027</h2>
+    <p>A <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm" target="_blank" rel="noopener noreferrer">Lei Complementar nº 238/2026</a> elevou o teto de 2027 para R$ 110 mil, e a Resolução CGSN nº 198 definiu o destino de quem passou de R$ 81 mil em 2026. Segundo a <a href="https://www.contabeis.com.br/noticias/81223/mei-cgsn-oficializa-teto-de-r-110-mil-e-novas-regras-para-janeiro-de-2027/" target="_blank" rel="noopener noreferrer">cobertura do Contábeis sobre a resolução</a>, quem ficou até R$ 97.200 continua automaticamente no Simei a partir de 1º de janeiro de 2027. Quem passou desse valor, mas não de R$ 110 mil, pode fazer novo pedido de opção em janeiro. Acima de R$ 110 mil, não há opção pelo Simei nesse mês.</p>
+    <p>Isso não apaga as obrigações sobre a receita excedente de 2026, nem significa que um desenquadramento retroativo foi anulado. A tabela acima mostra a regra do manual; a transição define o que vem em 2027. Se você já comunicou o excesso ou abriu o CNPJ neste ano, com limite proporcional, leve o caso ao contador antes de dezembro acabar.</p>
+
     <h2>O que muda no Simples Nacional</h2>
     <p>A microempresa que fica no Simples Nacional continua com imposto unificado, mas deixa o valor fixo do MEI. A página oficial da <a href="https://www8.receita.fazenda.gov.br/SimplesNacional/Documentos/Pagina.aspx?id=3" target="_blank" rel="noopener noreferrer">Receita sobre o Simples Nacional</a> informa que o regime reúne tributos como IRPJ, CSLL, PIS, Cofins, ICMS, ISS e a contribuição previdenciária patronal em um documento único, o DAS, que vence até o dia 20 do mês seguinte àquele em que houve a receita. O regime é facultativo e irretratável para todo o ano-calendário, ou seja, escolheu, vale pelo ano.</p>
+    <p>Para quem não estava no Simples e pediu a entrada para 2027 no prazo especial de setembro e outubro, a <a href="https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/setembro/simples-nacional-2027-entenda-os-novos-prazos-e-faca-sua-escolha-com-consciencia-e-tranquilidade" target="_blank" rel="noopener noreferrer">Receita informa que o cancelamento pode ser feito de 3 de novembro a 20 de dezembro de 2026</a>. A opção pelo Simei, a do MEI, continua em janeiro.</p>
     <p>O valor do DAS passa a variar com a receita, a atividade e a faixa, e as obrigações crescem: notas fiscais conforme a atividade, declarações periódicas e, em geral, contabilidade formal. O MEI não costuma ter essa rotina. Por isso, a migração costuma exigir mais organização do que dinheiro adicional no início. Para a parte de emissão de notas, o guia de <a href="/artigos/nota-fiscal-de-servico-para-mei-nfs-e-nacional-com-ajuda-de-ia">nota fiscal de serviço para MEI</a> mostra o ponto de partida.</p>
     <p>Fique de olho também nas mudanças de tributos sobre consumo. O texto sobre a <a href="/artigos/reforma-tributaria-2026-pequeno-negocio-nota-fiscal-e-organizacao-com-ia">reforma tributária e o pequeno negócio</a> explica a organização que ajuda a atravessar essa transição, seja você MEI ou ME.</p>
 
@@ -75,7 +81,7 @@ duas hipóteses: ritmo atual e ritmo 20% maior.</code></pre>
 
     <h2>Exemplo prático: confeiteira que cresceu no segundo semestre</h2>
     <p>Imagine uma confeiteira MEI que vendeu R$ 6.500 por mês no primeiro semestre e passou a vender R$ 11.000 por mês a partir de julho por causa de encomendas de fim de ano. O acumulado até junho foi de R$ 39.000. Em julho chega a R$ 50.000, em agosto a R$ 61.000, em setembro a R$ 72.000 e em outubro a R$ 83.000, passando do teto de R$ 81.000. Os números são hipotéticos, para ilustrar o raciocínio.</p>
-    <p>Pelas regras do manual, ela teria de comunicar o desenquadramento até o último dia útil de novembro, pois o excesso ocorreu em outubro. Como R$ 83.000 está abaixo de R$ 97.200, o efeito seria a partir de 1º de janeiro do ano seguinte, desde que ela não ultrapasse esse teto até dezembro. Com mais R$ 11.000 em novembro, o acumulado iria a R$ 94.000, ainda dentro dos 20%. Em dezembro, outros R$ 11.000 levariam a R$ 105.000, acima de R$ 97.200, o que mudaria tudo para retroativo. A leitura mês a mês evita esse susto, e talvez o melhor seja limitar encomendas ou antecipar a migração com orientação do contador.</p>
+    <p>Se o ano for 2026 e a receita parar em R$ 94.000 (mais R$ 11.000 em novembro e nada em dezembro), o excesso fica dentro dos 20% e, pela transição, ela continua no Simei em 2027, acertando o que deve sobre o excedente. Com outros R$ 11.000 em dezembro, o total iria a R$ 105.000, acima de R$ 97.200: pelo manual, o desenquadramento retroage a janeiro de 2026, e a volta ao MEI em 2027 dependeria de novo pedido em janeiro, já que o valor não passa de R$ 110.000. A leitura mês a mês evita esse susto, e o contador deve confirmar prazos de comunicação e valores.</p>
 
     <h2>Erros comuns na migração</h2>
     <ul>
@@ -102,12 +108,17 @@ duas hipóteses: ritmo atual e ritmo 20% maior.</code></pre>
     {
       question: "Qual o limite de faturamento do MEI?",
       answer:
-        "O manual de desenquadramento da Receita Federal cita o teto de R$ 81.000,00 de receita bruta por ano. Excesso de até 20% (até R$ 97.200) e acima de 20% têm consequências diferentes. Confirme sempre o valor vigente no Portal do Empreendedor, pois o limite pode ser alterado por lei.",
+        "Em 2026 o teto é de R$ 81.000 de receita bruta. A Lei Complementar 238/2026 elevou o limite para R$ 110.000 em 2027 e prevê R$ 140.000 a partir de 2028. Excesso de até 20% e acima de 20% têm consequências diferentes.",
+    },
+    {
+      question: "Quem passou do teto em 2026 pode continuar MEI em 2027?",
+      answer:
+        "Pela Resolução CGSN 198, quem faturou até R$ 97.200 continua automaticamente no Simei. Acima disso e até R$ 110.000, pode pedir nova opção em janeiro de 2027. Acima de R$ 110.000, não pode optar nesse mês. As obrigações sobre o excesso de 2026 continuam.",
     },
     {
       question: "O que acontece se o MEI passar do limite em até 20%?",
       answer:
-        "Segundo o manual da Receita, é preciso comunicar o desenquadramento até o último dia útil do mês seguinte ao do excesso. O efeito vale a partir de 1º de janeiro do ano seguinte. Se no mesmo ano a receita passar de 20% acima do teto, nova comunicação é necessária.",
+        "Pelo manual da Receita, a comunicação é feita até o último dia útil do mês seguinte ao do excesso e o efeito vale no ano seguinte. Para o excesso de 2026, a Resolução CGSN 198 mantém automaticamente no Simei em 2027 quem ficou nessa faixa. Confirme o seu caso com o contador.",
     },
     {
       question: "E se o MEI passar de 20% acima do limite?",

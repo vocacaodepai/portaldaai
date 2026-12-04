@@ -2,16 +2,17 @@ import type { Article } from "@/lib/types";
 
 export const article: Article = {
   slug: "limite-de-faturamento-do-mei-como-controlar-mes-a-mes",
-  title: "Limite de faturamento do MEI: controle mensal com planilha e IA",
-  seoTitle: "Limite de faturamento do MEI: como controlar com IA",
+  title: "Limite de faturamento do MEI: R$ 81 mil em 2026, 110 mil em 2027",
+  seoTitle: "Limite de faturamento do MEI em 2026 e 2027: o que muda",
   excerpt:
-    "Limite de faturamento do MEI de R$ 81 mil por ano: veja como controlar mês a mês com planilha e IA, evitar o desenquadramento e preencher o relatório mensal.",
+    "Limite de faturamento do MEI: R$ 81 mil em 2026 e R$ 110 mil em 2027. Veja o que ocorre com quem passou do teto e como controlar mês a mês com IA.",
   metaDescription:
-    "Limite de faturamento do MEI: entenda o teto de R$ 81 mil, a tolerância de 20%, o relatório mensal e monte uma planilha com IA para não estourar o teto.",
+    "O limite de faturamento do MEI é de R$ 81 mil em 2026 e sobe para R$ 110 mil em 2027. Entenda quem estourou o teto e monte sua planilha com IA.",
   category: "negocios",
   articleSubcategory: "financas-e-precificacao",
   date: "2026-10-14",
-  readTime: 8,
+  updated: "2026-12-04",
+  readTime: 9,
   imageQuery: "calculator receipts desk small shop",
   coverImage: {
     url: "/images/covers/limite-de-faturamento-do-mei-como-controlar-mes-a-mes.webp",
@@ -24,12 +25,12 @@ export const article: Article = {
   kind: "guia",
   author: "Bruno Danello",
   keyPoints: [
-    "O teto do MEI é de R$ 81 mil de receita bruta por ano (R$ 6.750 por mês em média), e passar disso muda o enquadramento: até 20% de excesso tem um tratamento, acima de 20% tem outro, retroativo.",
+    "Em 2026 o teto do MEI é de R$ 81 mil de receita bruta e em 2027 passa a R$ 110 mil. Quem estourou o limite de 2026 cai em uma regra de transição com três faixas.",
     "A obrigação oficial é manter o Relatório Mensal de Receitas Brutas com as notas fiscais anexadas; o gov.br indica preenchê-lo até o dia 20 do mês seguinte.",
     "Uma planilha simples com ajuda de IA para organizar lançamentos e projetar o ano avisa com meses de antecedência quando o limite se aproxima, mas quem confere os números é você.",
   ],
   content: `
-    <p>O limite de faturamento do MEI é de R$ 81.000 de receita bruta por ano, o que dá uma média de R$ 6.750 por mês. Quem abre o CNPJ no meio do ano tem limite proporcional: R$ 6.750 multiplicados pelos meses de atividade no ano. Ultrapassar o teto obriga a comunicar o desenquadramento, com regras diferentes conforme o tamanho do excesso.</p>
+    <p>O limite de faturamento do MEI em 2026 é de R$ 81.000 de receita bruta, uma média de R$ 6.750 por mês, e a partir de 1º de janeiro de 2027 passa a R$ 110.000. Quem abre o CNPJ no meio do ano tem limite proporcional aos meses de atividade. Ultrapassar o teto tem consequências diferentes conforme o tamanho do excesso.</p>
 
     <p>A maioria dos problemas de MEI com o limite não vem de má-fé, e sim de falta de controle: o dinheiro entra por Pix, cartão e dinheiro vivo, e ninguém soma. Este guia mostra o que as regras oficiais dizem, como montar um controle mensal em uma planilha, como usar IA para organizar os lançamentos e projetar o ano, e quais erros evitar. Se você ainda está montando a rotina do negócio, o guia de <a href="/artigos/ia-para-mei-tarefas-que-voce-pode-automatizar">tarefas do MEI que você pode automatizar com IA</a> é um bom complemento.</p>
 
@@ -40,6 +41,22 @@ export const article: Article = {
     <p>O manual separa dois cenários de excesso. Se a receita bruta passar do limite em até 20%, o empresário precisa comunicar o desenquadramento até o último dia útil do mês seguinte ao do excesso, e o efeito começa em 1º de janeiro do ano seguinte; a diferença gera um DAS de excesso, calculado na declaração anual. Se passar de 20%, o efeito é retroativo a 1º de janeiro do ano em que o excesso ocorreu. Com 20% de tolerância, o número de referência é R$ 97.200 (81.000 multiplicados por 1,2), mas o que vale é o texto oficial, e as regras podem ser alteradas por lei. Confirme sempre no <a href="https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei" target="_blank" rel="noopener noreferrer">Portal do Empreendedor</a>.</p>
 
     <div class="callout-box callout-warn"><span class="callout-label">Atenção</span><p>Este texto não substitui um contador. Se o seu faturamento está perto do teto, converse com um profissional antes de decidir se segue como MEI, migra para microempresa ou muda a forma de cobrar.</p></div>
+
+    <h2>Quanto é o limite do MEI em 2027?</h2>
+    <p>A <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm" target="_blank" rel="noopener noreferrer">Lei Complementar nº 238/2026</a> fixou R$ 110.000 para o ano de 2027 e prevê R$ 140.000 a partir de 2028. O Comitê Gestor do Simples Nacional regulamentou a mudança na Resolução CGSN nº 198, publicada em edição extra do Diário Oficial em 25 de novembro de 2026, conforme a <a href="https://www.contabeis.com.br/noticias/81223/mei-cgsn-oficializa-teto-de-r-110-mil-e-novas-regras-para-janeiro-de-2027/" target="_blank" rel="noopener noreferrer">cobertura do Contábeis</a>. Para quem abrir o MEI em 2027, o proporcional é de R$ 9.166,67 por mês de atividade.</p>
+    <p>O teto novo não muda o de 2026. A mesma resolução criou uma regra de transição para quem passou dos R$ 81.000 neste ano:</p>
+    <table>
+      <thead>
+        <tr><th>Receita bruta em 2026</th><th>O que acontece com o MEI em 2027</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Até R$ 81.000</td><td>Segue como MEI, atendidas as demais condições</td></tr>
+        <tr><td>De R$ 81.000,01 a R$ 97.200</td><td>Continua automaticamente no Simei a partir de 1º/01/2027</td></tr>
+        <tr><td>Acima de R$ 97.200 e até R$ 110.000</td><td>Não continua automaticamente, mas pode pedir nova opção pelo Simei em janeiro de 2027</td></tr>
+        <tr><td>Acima de R$ 110.000</td><td>Não pode optar pelo Simei em janeiro de 2027</td></tr>
+      </tbody>
+    </table>
+    <p>Continuar ou voltar ao MEI não apaga o imposto devido sobre o excesso de 2026. A opção pelo Simei é feita em janeiro, <a href="https://www8.receita.fazenda.gov.br/simplesnacional/noticias/NoticiaCompleta.aspx?id=c739e03c-8482-473f-8e82-f38ec3b13637" target="_blank" rel="noopener noreferrer">até o último dia útil do mês, segundo a Receita</a>. Nas faixas proporcionais, para quem abriu o CNPJ em 2026, e para quem já tinha comunicado o desenquadramento antes da resolução, confirme o caso com um contador. As outras mudanças da lei estão no guia sobre <a href="/artigos/mei-com-dois-empregados-e-teto-de-r-140-mil-o-que-muda-com-a-lc-238">MEI com 2 empregados e o novo teto</a>.</p>
 
     <h2>Relatório Mensal de Receitas Brutas: a base do controle</h2>
 
@@ -90,7 +107,7 @@ Jun: 8100</code></pre>
 
     <h2>Exemplo prático: uma designer que passou do ritmo</h2>
 
-    <p>Uma designer MEI fatura R$ 5.200 em janeiro e vai subindo com clientes novos. Em junho já está em R$ 8.100. Se ela só olhasse o faturamento do mês, tudo pareceria ótimo. Quando olha o acumulado (R$ 41.400 em seis meses, mais da metade do limite) e a projeção (R$ 82.800), percebe que vai estourar o teto em cerca de R$ 1.800 em dezembro. Esse excesso está dentro da faixa de 20%, mas gera comunicação de desenquadramento e DAS de excesso. Ela decide levar o número ao contador em julho, em vez de descobrir em maio do ano seguinte.</p>
+    <p>Uma designer MEI fatura R$ 5.200 em janeiro de 2026 e vai subindo com clientes novos. Em junho já está em R$ 8.100. Se ela só olhasse o faturamento do mês, tudo pareceria ótimo. Quando olha o acumulado (R$ 41.400 em seis meses, mais da metade do limite) e a projeção (R$ 82.800), percebe que vai passar do teto em cerca de R$ 1.800 em dezembro. Pela transição, esse excesso fica na faixa de até 20%: ela continua no Simei em 2027, mas ainda precisa acertar o imposto sobre o que passou. Em 2027, a mesma projeção caberia com folga nos R$ 110.000.</p>
 
     <p>Esse tipo de decisão também mexe no preço. Se o negócio cresce, a conta muda: o guia de <a href="/artigos/como-precificar-produtos-e-servicos-com-ia">como precificar produtos e serviços com IA</a> ajuda a calcular se vale cobrar mais por menos clientes, em vez de cobrar pouco de muitos.</p>
 
@@ -123,12 +140,17 @@ Jun: 8100</code></pre>
     {
       question: "Qual é o limite de faturamento do MEI?",
       answer:
-        "O limite é de R$ 81.000 de receita bruta por ano, em média R$ 6.750 por mês, segundo o manual da Receita Federal conferido em 14/10/2026. No ano de abertura, o limite é proporcional: R$ 6.750 multiplicados pelos meses de atividade. As regras podem mudar por lei, então confirme no Portal do Empreendedor.",
+        "Em 2026 o limite é de R$ 81.000 de receita bruta, em média R$ 6.750 por mês. A partir de 1º de janeiro de 2027 passa a R$ 110.000 e, a partir de 2028, a lei prevê R$ 140.000. No ano de abertura, o limite é proporcional aos meses de atividade.",
+    },
+    {
+      question: "Passei de R$ 81 mil em 2026: continuo MEI em 2027?",
+      answer:
+        "Até R$ 97.200, o MEI continua automaticamente no Simei em 2027. Acima disso e até R$ 110.000, pode pedir nova opção em janeiro de 2027. Acima de R$ 110.000, não pode optar nesse mês. O imposto sobre o excesso de 2026 continua devido, então fale com um contador.",
     },
     {
       question: "O que acontece se o MEI passar do limite de faturamento?",
       answer:
-        "O MEI precisa comunicar o desenquadramento até o último dia útil do mês seguinte ao do excesso. Se o excesso for de até 20%, o efeito vale a partir de 1º de janeiro do ano seguinte e há DAS sobre a diferença. Acima de 20%, o efeito é retroativo a 1º de janeiro do ano do excesso.",
+        "Pelo manual da Receita, há comunicação até o último dia útil do mês seguinte ao do excesso. Até 20%, o desenquadramento vale no ano seguinte; acima de 20%, retroage a 1º de janeiro. Para o excesso de 2026, a Resolução CGSN 198 criou uma transição que muda a situação em 2027.",
     },
     {
       question: "O que é o Relatório Mensal de Receitas Brutas?",
