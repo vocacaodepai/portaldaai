@@ -63,7 +63,7 @@ export const article: Article = {
     ctaLabel: "Ver preço na Amazon",
   },
   content: `
-    <p>O Redragon Kumara K552-2 é um teclado mecânico compacto, no padrão ABNT2, vendido na <a href="https://www.amazon.com.br/dp/B08F6QCG19" rel="noopener noreferrer nofollow">Amazon Brasil</a> com switch Outemu Brown e iluminação em LED vermelho. Se a pergunta é se o teclado mecânico Redragon Kumara K552-2 vale a pena, a resposta curta é sim para quem quer entrar no mundo dos mecânicos pagando pouco, e não para quem exige RGB, software ou conexão sem fio.</p>
+    <p>O Redragon Kumara K552-2 é um teclado mecânico compacto, no padrão ABNT2, vendido na <a href="https://www.amazon.com.br/dp/B08F6QCG19?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a> com switch Outemu Brown e iluminação em LED vermelho. Se a pergunta é se o teclado mecânico Redragon Kumara K552-2 vale a pena, a resposta curta é sim para quem quer entrar no mundo dos mecânicos pagando pouco, e não para quem exige RGB, software ou conexão sem fio.</p>
     <p>Esta é uma análise a partir da ficha técnica oficial da <a href="https://www.redragon.com.br/kumarak552abnt2" rel="noopener noreferrer nofollow">Redragon Brasil</a> e de avaliações de compradores, não de um teste físico nosso. Um detalhe que muita gente erra: a família K552 tem muitas variações (Red, Blue, Brown, versões RGB e a Kumara Pro sem fio). Aqui falamos da K552-2, com LED de uma cor e cabo.</p>
 
     <h2>O que é o Kumara K552-2</h2>

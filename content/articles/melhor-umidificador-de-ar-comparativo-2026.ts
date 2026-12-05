@@ -36,7 +36,7 @@ export const article: Article = {
       <p>Como Associado da Amazon, o Portal da AI ganha com compras qualificadas feitas pelos links deste comparativo, sem custo adicional para você. Preços mudam com frequência: confira sempre o valor atual na página de cada produto antes de comprar.</p>
     </div>
 
-    <p>Ar seco de ar-condicionado ligado o dia inteiro incomoda muita gente, e o umidificador costuma ser a solução mais barata pra isso. Comparamos os dois modelos da linha Air Flow da <a href="https://www.amazon.com.br/Umidificador-Luminária-Difusor-Aromas-WAP/dp/B08FXYKYLW" rel="noopener noreferrer nofollow">WAP</a> vendidos na Amazon Brasil, a marca com mais avaliações reais na categoria de umidificador doméstico por aqui.</p>
+    <p>Ar seco de ar-condicionado ligado o dia inteiro incomoda muita gente, e o umidificador costuma ser a solução mais barata pra isso. Comparamos os dois modelos da linha Air Flow da <a href="https://www.amazon.com.br/Umidificador-Luminária-Difusor-Aromas-WAP/dp/B08FXYKYLW?tag=portaldaai-20" rel="noopener noreferrer nofollow">WAP</a> vendidos na Amazon Brasil, a marca com mais avaliações reais na categoria de umidificador doméstico por aqui.</p>
 
     <h2>Os 2 umidificadores que comparamos</h2>
     <p>Escolhemos os dois modelos de uma mesma linha de propósito: isolar a variável que realmente muda entre eles, capacidade do reservatório e autonomia, sem misturar marca diferente que mudaria qualidade de material e acabamento junto.</p>

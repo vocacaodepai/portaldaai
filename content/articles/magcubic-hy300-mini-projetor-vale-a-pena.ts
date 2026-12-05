@@ -62,7 +62,7 @@ export const article: Article = {
     ctaLabel: "Comprar na Amazon agora",
   },
   content: `
-    <p>O mini projetor Magcubic HY300 é um dos projetores portáteis mais vendidos da <a href="https://www.amazon.com.br/dp/B0C85J5HYD" rel="noopener noreferrer nofollow">Amazon Brasil</a>, com mais de 8,5 mil avaliações e nota 4,4 de 5 estrelas. O aparelho promete wifi 6, bluetooth 5.0, suporte a sinal 4K via HDMI e projeção de até 130 polegadas por um preço bem abaixo dos projetores de marcas tradicionais. Cruzamos a ficha técnica da Magcubic, fabricante especializada em projetor portátil com presença em mais de 150 países, com as avaliações reais de compradores para separar o que é recurso de verdade do que é só número de caixa.</p>
+    <p>O mini projetor Magcubic HY300 é um dos projetores portáteis mais vendidos da <a href="https://www.amazon.com.br/dp/B0C85J5HYD?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>, com mais de 8,5 mil avaliações e nota 4,4 de 5 estrelas. O aparelho promete wifi 6, bluetooth 5.0, suporte a sinal 4K via HDMI e projeção de até 130 polegadas por um preço bem abaixo dos projetores de marcas tradicionais. Cruzamos a ficha técnica da Magcubic, fabricante especializada em projetor portátil com presença em mais de 150 países, com as avaliações reais de compradores para separar o que é recurso de verdade do que é só número de caixa.</p>
 
     <div class="buy-btn">
       <a href="https://www.amazon.com.br/dp/B0C85J5HYD?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Magcubic HY300 na Amazon agora ↗</a>

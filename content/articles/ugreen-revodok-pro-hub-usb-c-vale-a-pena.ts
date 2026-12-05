@@ -60,7 +60,7 @@ export const article: Article = {
     ctaLabel: "Ver preço na Amazon",
   },
   content: `
-    <p>Notebook moderno ficou elegante e fino, mas perdeu porta. O <a href="https://www.amazon.com.br/dp/B0D1XLNWP2" rel="noopener noreferrer nofollow">UGREEN Revodok Pro Hub USB-C 6 em 1</a> é hoje um dos hubs multiportas mais vendidos da Amazon Brasil, com mais de 7 mil avaliações e nota 4,6 de 5. Ele promete resolver de uma vez a falta de HDMI, USB-A e leitor de cartão em notebooks que só têm porta USB-C, sem precisar carregar vários adaptadores avulsos na mochila.</p>
+    <p>Notebook moderno ficou elegante e fino, mas perdeu porta. O <a href="https://www.amazon.com.br/dp/B0D1XLNWP2?tag=portaldaai-20" rel="noopener noreferrer nofollow">UGREEN Revodok Pro Hub USB-C 6 em 1</a> é hoje um dos hubs multiportas mais vendidos da Amazon Brasil, com mais de 7 mil avaliações e nota 4,6 de 5. Ele promete resolver de uma vez a falta de HDMI, USB-A e leitor de cartão em notebooks que só têm porta USB-C, sem precisar carregar vários adaptadores avulsos na mochila.</p>
 
     <div class="buy-btn">
       <a href="https://www.amazon.com.br/dp/B0D1XLNWP2?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar UGREEN Revodok Pro na Amazon agora ↗</a>

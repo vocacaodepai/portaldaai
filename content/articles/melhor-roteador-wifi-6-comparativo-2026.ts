@@ -21,7 +21,7 @@ export const article: Article = {
     width: 1600,
     height: 900,
     credit: "Fotos oficiais Tenda e TP-Link (composição)",
-    creditUrl: "https://www.amazon.com.br/dp/B07YP3T5H7",
+    creditUrl: "https://www.amazon.com.br/dp/B07YP3T5H7?tag=portaldaai-20",
   },
   kind: "guia",
   author: "Bruno Danello",
@@ -36,7 +36,7 @@ export const article: Article = {
       <p>Como Associado da Amazon, o Portal da AI ganha com compras qualificadas feitas pelos links deste comparativo, sem custo adicional para você. Os preços mudam toda semana: confirme o valor atual na página de cada produto.</p>
     </div>
 
-    <p>O melhor roteador Wi-Fi 6 para a maioria das casas brasileiras não precisa ser caro e não precisa de nome famoso na caixa. Comparamos três modelos reais da <a href="https://www.amazon.com.br/dp/B07YP3T5H7" rel="noopener noreferrer nofollow">Amazon Brasil</a>: o Tenda TX2 Pro, o TP-Link Archer AX10 e o TP-Link Archer AX53, cruzando a ficha técnica oficial de cada fabricante com as avaliações de compradores.</p>
+    <p>O melhor roteador Wi-Fi 6 para a maioria das casas brasileiras não precisa ser caro e não precisa de nome famoso na caixa. Comparamos três modelos reais da <a href="https://www.amazon.com.br/dp/B07YP3T5H7?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>: o Tenda TX2 Pro, o TP-Link Archer AX10 e o TP-Link Archer AX53, cruzando a ficha técnica oficial de cada fabricante com as avaliações de compradores.</p>
     <p>A pergunta que decide a compra não é qual tem o número maior na caixa, e sim qual combina com o seu plano de internet e com o tamanho da casa. Se você ainda está montando a rede, vale ler antes o review do <a href="/artigos/tp-link-deco-m4-vale-a-pena">kit mesh TP-Link Deco M4</a>, que resolve o problema de área sem sinal de outro jeito.</p>
 
     <h2>O que muda de verdade no Wi-Fi 6</h2>

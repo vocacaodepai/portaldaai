@@ -21,7 +21,7 @@ export const article: Article = {
     width: 1600,
     height: 900,
     credit: "Fotos oficiais Oral-B (P&G) e Philips Sonicare (composição)",
-    creditUrl: "https://www.amazon.com.br/dp/B07FFJ2T6T",
+    creditUrl: "https://www.amazon.com.br/dp/B07FFJ2T6T?tag=portaldaai-20",
   },
   kind: "guia",
   author: "Bruno Danello",
@@ -36,7 +36,7 @@ export const article: Article = {
       <p>Como Associado da Amazon, o Portal da AI ganha com compras qualificadas feitas pelos links deste comparativo, sem custo adicional para você. Preços mudam com frequência: confira sempre o valor atual na página de cada produto antes de comprar.</p>
     </div>
 
-    <p>Trocar a escova manual pela elétrica é uma das mudanças mais baratas que existem para a saúde bucal, mas a faixa de preço confunde: dá para gastar R$ 150 ou R$ 1.500 na mesma categoria. Colocamos lado a lado duas escovas elétricas reais vendidas na <a href="https://www.amazon.com.br/dp/B07FFJ2T6T" rel="noopener noreferrer nofollow">Amazon Brasil</a>, a Oral-B Vitality Precision Clean e a Philips Sonicare Series 2100, para ver onde o preço bem mais alto da Philips realmente se justifica.</p>
+    <p>Trocar a escova manual pela elétrica é uma das mudanças mais baratas que existem para a saúde bucal, mas a faixa de preço confunde: dá para gastar R$ 150 ou R$ 1.500 na mesma categoria. Colocamos lado a lado duas escovas elétricas reais vendidas na <a href="https://www.amazon.com.br/dp/B07FFJ2T6T?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>, a Oral-B Vitality Precision Clean e a Philips Sonicare Series 2100, para ver onde o preço bem mais alto da Philips realmente se justifica.</p>
 
     <h2>As 2 escovas que comparamos</h2>
     <p>São as duas tecnologias mais usadas no mercado de escova elétrica: a Oral-B usa cabeça redonda com movimento oscilante-rotativo (gira e pulsa), enquanto a Philips Sonicare usa cabeça convencional com vibração sônica de alta frequência. As duas são de entrada dentro da linha de cada marca, voltadas para quem está trocando a escova manual pela primeira vez.</p>

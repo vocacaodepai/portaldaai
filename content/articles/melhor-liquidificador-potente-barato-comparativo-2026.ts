@@ -36,7 +36,7 @@ export const article: Article = {
       <p>Como Associado da Amazon, o Portal da AI ganha com compras qualificadas feitas pelos links deste comparativo, sem custo adicional para você. Preços mudam com frequência: confira sempre o valor atual na página de cada produto antes de comprar.</p>
     </div>
 
-    <p>Liquidificador é um daqueles eletrodomésticos que toda casa tem e quase ninguém pesquisa antes de comprar. Colocamos essa escolha à prova comparando três modelos reais à venda na <a href="https://www.amazon.com.br/Liquidificador-Mondial-L-99-FB-127V/dp/B07QKN5NF1" rel="noopener noreferrer nofollow">Amazon Brasil</a>, de três faixas de preço diferentes: o Mondial L-99-FB, o Philco PH900 e o Oster 1400 Full. Todos com milhares de avaliações reais de compradores, cruzadas com a ficha técnica de cada fabricante.</p>
+    <p>Liquidificador é um daqueles eletrodomésticos que toda casa tem e quase ninguém pesquisa antes de comprar. Colocamos essa escolha à prova comparando três modelos reais à venda na <a href="https://www.amazon.com.br/Liquidificador-Mondial-L-99-FB-127V/dp/B07QKN5NF1?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>, de três faixas de preço diferentes: o Mondial L-99-FB, o Philco PH900 e o Oster 1400 Full. Todos com milhares de avaliações reais de compradores, cruzadas com a ficha técnica de cada fabricante.</p>
 
     <h2>Os 3 liquidificadores que comparamos</h2>
     <p>A escolha não foi aleatória: são três faixas de preço diferentes dentro da mesma categoria (liquidificador doméstico de bancada), todos vendidos oficialmente na Amazon Brasil com volume relevante de avaliação, o que reduz a chance de nota inflada por poucos compradores.</p>
