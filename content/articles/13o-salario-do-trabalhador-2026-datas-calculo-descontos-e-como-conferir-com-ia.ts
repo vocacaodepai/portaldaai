@@ -2,28 +2,28 @@ import type { Article } from "@/lib/types";
 
 export const article: Article = {
   slug: "13o-salario-do-trabalhador-2026-datas-calculo-descontos-e-como-conferir-com-ia",
-  title: "13º salário 2026: datas, cálculo, descontos e como conferir",
-  seoTitle: "13º salário 2026: como calcular e conferir as parcelas",
+  title: "13º salário 2026: quando cai a 2ª parcela e como conferir",
+  seoTitle: "2ª parcela do 13º 2026: data, descontos e cálculo",
   excerpt:
-    "A primeira parcela do 13º sai até 30/11 e a segunda até 20/12. Veja como calcular os avos, quais descontos entram na segunda parcela e como conferir com IA.",
+    "A 2ª parcela do 13º de 2026 vence em 20/12, um domingo. Veja os descontos, como calcular, o que fazer se a 1ª não caiu e como conferir a conta com IA.",
   metaDescription:
-    "13º salário 2026 para quem é CLT: prazos das duas parcelas, cálculo por avos, INSS e IR na segunda parcela, horas extras e comissões e como conferir com IA.",
+    "13º salário 2026 para quem é CLT: data da 2ª parcela, 1ª parcela atrasada, cálculo por avos, INSS e IR, horas extras, comissões e conferência com IA.",
   category: "carreira",
   articleSubcategory: "trabalho-e-remuneracao",
   date: "2026-11-04",
-  updated: "2026-11-27",
+  updated: "2026-12-05",
   readTime: 8,
   imageQuery: "worker checking salary slip calculator",
   seed: 1117,
   kind: "guia",
   author: "Bruno Danello",
   keyPoints: [
-    "A primeira parcela do 13º deve ser paga até 30 de novembro e a segunda até 20 de dezembro; em 2026, o dia 20 cai num domingo, então use sexta, 18/12, como referência e confirme com o RH.",
+    "O prazo da primeira parcela do 13º terminou em 30 de novembro e a segunda deve ser paga até 20 de dezembro; em 2026, o dia 20 cai num domingo, então use sexta, 18/12, como referência e confirme com o RH.",
     "O valor é proporcional aos meses trabalhados no ano: cada mês com 15 dias ou mais de trabalho conta como 1/12, e horas extras e comissões entram pela média.",
     "A primeira parcela vem sem descontos e, para quem foi admitido em 2026, cobre só os meses de serviço já cumpridos; INSS e Imposto de Renda saem da segunda, e a IA ajuda a conferir, sem substituir o contracheque.",
   ],
   content: `
-    <p>O 13º salário de 2026 é pago em duas parcelas: a primeira até 30 de novembro e a segunda até 20 de dezembro. Tem direito todo trabalhador com carteira assinada, no valor de um salário por ano completo ou proporcional aos meses trabalhados. A primeira parcela vem sem descontos; INSS e Imposto de Renda saem da segunda.</p>
+    <p>A segunda parcela do 13º salário de 2026 deve ser paga até 20 de dezembro, um domingo, por isso conte com sexta, 18 de dezembro. O prazo da primeira parcela terminou em 30 de novembro. Tem direito todo trabalhador com carteira assinada, no valor de um salário por ano completo ou proporcional aos meses trabalhados. A primeira parcela vem sem descontos; INSS e Imposto de Renda saem da segunda.</p>
 
     <p>Este guia é para quem recebe, não para quem paga. Explica como funciona a conta dos avos, o que muda para quem tem horas extras ou comissões, por que a segunda parcela parece menor e como usar a IA para conferir o contracheque sem entregar dados sensíveis. Se você é dono de negócio e quer o lado de quem paga, veja o guia do <a href="/artigos/13o-salario-no-pequeno-negocio-prazos-calculo-e-caixa-com-ia">13º salário no pequeno negócio</a>.</p>
 
@@ -45,6 +45,18 @@ export const article: Article = {
     <p>Como o dia 20 de dezembro de 2026 cai num domingo, use a sexta-feira, 18 de dezembro, como referência. O <a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/decreto/d10854.htm" target="_blank" rel="noopener noreferrer">Decreto 10.854/2021</a> fala em pagamento até o dia 20 e não traz, no capítulo do 13º, regra que empurre o prazo para depois. Confirme a data com o RH ou com o contador da empresa.</p>
 
     <p>O mesmo decreto permite receber o adiantamento junto com as férias quando o empregado pede em janeiro. Se foi o seu caso, essa parte já saiu e é abatida do total. Para o pagamento das férias em si, veja o guia de <a href="/artigos/ferias-clt-como-planejar-calcular-e-conferir-com-ia-fracionamento-abono-e-prazos">férias CLT com fracionamento, abono e prazos</a>.</p>
+
+    <h2>A primeira parcela não caiu até 30 de novembro: o que fazer?</h2>
+
+    <p>Antes de reclamar, confira três coisas: o extrato da conta salário nos últimos dias de novembro, o contracheque do mês e o recibo de férias, porque quem recebeu o adiantamento junto com as férias não recebe de novo. Se nada aparecer, peça ao RH por escrito a data do depósito e a memória de cálculo.</p>
+
+    <p>Sem resposta ou sem pagamento, o <a href="https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2025/novembro/decimo-terceiro-salario-entenda-o-direito-regras-e-prazos-de-pagamento" target="_blank" rel="noopener noreferrer">Ministério do Trabalho e Emprego</a> orienta procurar a Superintendência Regional do Trabalho mais próxima ou os canais oficiais. O serviço de <a href="https://www.gov.br/pt-br/servicos/realizar-denuncia-trabalhista" target="_blank" rel="noopener noreferrer">denúncia trabalhista no gov.br</a>, consultado em 05/12/2026, pede login gov.br de nível bronze ou superior. Os dados de quem denuncia são tratados como sigilosos, mas a denúncia trabalhista comum não pode ser anônima. O sindicato da categoria também pode orientar.</p>
+
+    <ul class="checklist">
+      <li>Guarde contracheques, extratos e as mensagens trocadas com o RH.</li>
+      <li>Anote a data de admissão e o salário de cada mês para refazer a conta.</li>
+      <li>Não conte com a primeira parcela atrasada para pagar uma dívida com data certa antes de ela entrar.</li>
+    </ul>
 
     <h2>Como calcular o valor pelos avos</h2>
 
@@ -117,15 +129,20 @@ variáveis, INSS e IR). Tom neutro, sem acusar erro.</code></pre>
 
     <h2>Erros comuns e o que fazer se não pagarem</h2>
 
-    <p>O primeiro erro é comparar a segunda parcela com a primeira e achar que faltou dinheiro: some as duas e compare com o 13º bruto menos os descontos. O segundo é esquecer que mês com menos de 15 dias trabalhados não conta. O terceiro é gastar a primeira parcela inteira na Black Friday sem lembrar que a segunda vem menor. A <a href="https://datasebrae.com.br/wp-content/uploads/2025/12/Natal-2025-v3-1.pdf" target="_blank" rel="noopener noreferrer">pesquisa do Sebrae-SP sobre o Natal de 2025</a> mostrou que cerca de 29% dos consumidores pretendiam usar parte do 13º nas compras de fim de ano; planeje antes, com o guia de <a href="/artigos/reserva-de-emergencia-para-quem-tem-renda-variavel-orcamento-com-ia-e-inss">reserva de emergência com IA</a>.</p>
+    <p>O primeiro erro é comparar a segunda parcela com a primeira e achar que faltou dinheiro: some as duas e compare com o 13º bruto menos os descontos. O segundo é esquecer que mês com menos de 15 dias trabalhados não conta. O terceiro é assumir dívidas de Natal contando com uma segunda parcela igual à primeira, quando ela vem menor. A <a href="https://datasebrae.com.br/wp-content/uploads/2025/12/Natal-2025-v3-1.pdf" target="_blank" rel="noopener noreferrer">pesquisa do Sebrae-SP sobre o Natal de 2025</a> mostrou que cerca de 29% dos consumidores pretendiam usar parte do 13º nas compras de fim de ano; planeje antes, com o guia de <a href="/artigos/reserva-de-emergencia-para-quem-tem-renda-variavel-orcamento-com-ia-e-inss">reserva de emergência com IA</a>.</p>
 
     <p>Se a empresa não pagar no prazo, comece por escrito com o RH e guarde as respostas. Persistindo o atraso, o MTE orienta procurar a Superintendência Regional do Trabalho mais próxima ou os canais oficiais de denúncia do ministério, e o sindicato da categoria também pode orientar.</p>
 
     <h2>Próximo passo</h2>
 
-    <p>Pegue o último contracheque, anote o salário bruto e a data de admissão e faça a conta dos avos hoje, antes do dia 30. Assim você sabe quanto entra na primeira parcela e quanto sobra para dezembro. Se a conta mostrar que seu salário está abaixo do mercado, use o 13º como gancho para a próxima conversa e prepare-se com o guia de <a href="/artigos/pesquisa-salarial-com-ia-quanto-pagam-pela-sua-funcao-caged-vagas-e-faixa-realista">pesquisa salarial com IA</a>.</p>
+    <p>Pegue o contracheque ou o extrato da primeira parcela, anote o salário bruto e a data de admissão e faça a conta dos avos antes do dia 18. Assim você sabe quanto ainda falta receber e confere os descontos assim que o depósito entrar. Se a conta mostrar que seu salário está abaixo do mercado, use o 13º como gancho para a próxima conversa e prepare-se com o guia de <a href="/artigos/pesquisa-salarial-com-ia-quanto-pagam-pela-sua-funcao-caged-vagas-e-faixa-realista">pesquisa salarial com IA</a>.</p>
   `,
   faq: [
+    {
+      question: "Não recebi a primeira parcela do 13º até 30/11. O que faço?",
+      answer:
+        "Confira o extrato, o contracheque e se o adiantamento já saiu junto com as férias. Depois peça ao RH, por escrito, a data e o cálculo. Se não resolver, procure o sindicato, a Superintendência Regional do Trabalho ou a denúncia trabalhista no gov.br.",
+    },
     {
       question: "Até quando a empresa precisa pagar o 13º em 2026?",
       answer:
@@ -150,11 +167,6 @@ variáveis, INSS e IR). Tom neutro, sem acusar erro.</code></pre>
       question: "Horas extras e comissões entram no 13º?",
       answer:
         "Sim. Pelo Decreto 10.854/2021, o adiantamento considera as variáveis até o mês anterior ao pagamento, a parcela de dezembro usa 1/11 da soma até novembro e, até 10 de janeiro, a conta é revista para 1/12 do total do ano, com acerto da diferença.",
-    },
-    {
-      question: "Posso usar o ChatGPT ou o Gemini para calcular meu 13º?",
-      answer:
-        "Pode usar para entender a conta e preparar perguntas ao RH, com números redondos e sem dados pessoais. Confira cada etapa na calculadora, porque a IA erra contas e não conhece as regras internas da empresa.",
     },
   ],
   quiz: [

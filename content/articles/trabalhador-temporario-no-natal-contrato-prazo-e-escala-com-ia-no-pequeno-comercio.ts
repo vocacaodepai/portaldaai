@@ -2,15 +2,16 @@ import type { Article } from "@/lib/types";
 
 export const article: Article = {
   slug: "trabalhador-temporario-no-natal-contrato-prazo-e-escala-com-ia-no-pequeno-comercio",
-  title: "Trabalhador temporário no Natal: prazo, direitos e escala com IA",
-  seoTitle: "Trabalhador temporário no Natal: regras e escala",
+  title: "Trabalhador temporário no Natal: prazo, direitos e 13º",
+  seoTitle: "Temporário de Natal: direitos, 13º e prazos",
   excerpt:
-    "Vai reforçar a equipe para o Natal? Veja como funciona o trabalho temporário pela Lei 6.019, prazos, direitos básicos e como montar a escala com ajuda de IA.",
+    "Vai reforçar a equipe no Natal? Veja prazos do trabalho temporário, direito a 13º proporcional, férias, horas extras e como montar a escala com IA.",
   metaDescription:
-    "Trabalhador temporário no Natal: o que diz a Lei 6.019, quem pode intermediar, prazo de 180 dias, direitos básicos, custo de reforço e escala feita com ajuda de IA.",
+    "Trabalhador temporário no Natal: Lei 6.019, prazo de 180 dias, 13º proporcional, férias, FGTS, hora extra, custo do reforço e escala feita com IA.",
   category: "negocios",
   articleSubcategory: "gestao-e-operacao",
   date: "2026-10-27",
+  updated: "2026-12-05",
   readTime: 7,
   imageQuery: "retail store staff christmas shelves",
   coverImage: {
@@ -55,7 +56,13 @@ export const article: Article = {
       </tbody>
     </table>
 
-    <p>A lei também lista, entre os direitos do temporário, jornada de 8 horas (com até 2 horas extras e adicional de 20%), férias proporcionais, repouso semanal remunerado, adicional noturno quando houver, seguro contra acidente e indenização de 1/12 do pago quando o contrato termina normalmente. Confirme com a empresa de temporários o que está no contrato dela.</p>
+    <p>Atenção à hora extra: o artigo 12 da lei de 1974 ainda traz o texto antigo, com adicional de 20%, mas a <a href="https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/proteja/cartilhas-portugues-atualizada/cartilha-trabalho-temporario.pdf" target="_blank" rel="noopener noreferrer">cartilha do Ministério do Trabalho sobre contrato temporário</a>, consultada em 05/12/2026, informa jornada de até 8 horas por dia e 44 por semana, no máximo 2 horas extras diárias e adicional de 50%. Jornadas especiais previstas em lei e a convenção da categoria também valem.</p>
+
+    <h2>Temporário tem direito a 13º, férias e FGTS?</h2>
+
+    <p>Tem. A mesma cartilha lista salário equivalente ao dos empregados permanentes na mesma função, férias proporcionais com um terço, FGTS de 8% sobre o salário mensal, indenização de 1/12 do que foi pago na dispensa sem justa causa ou no término normal, repouso semanal remunerado, seguro contra acidente, previdência, vale-transporte e 13º salário proporcional. Para encerramento antecipado, ela cita ainda multa de 40% sobre o FGTS, ponto que vale conferir com o contador no caso concreto.</p>
+
+    <p>No 13º, cada mês com 15 dias ou mais de trabalho conta como 1/12. Num exemplo hipotético, quem trabalha de 1º de novembro a 24 de dezembro com salário de R$ 1.800 soma 2/12, ou R$ 300 brutos de 13º, antes de eventuais descontos. Como o pagamento é feito pela empresa de temporários, peça que o orçamento mostre 13º, férias, FGTS e indenização separados, para comparar propostas na mesma base. Quem está do outro lado do balcão encontra o passo a passo no guia da <a href="/artigos/vaga-temporaria-no-natal-2026-curriculo-entrevista-e-efetivacao-com-ia">vaga temporária no Natal</a>.</p>
 
     <h2>Quanto reforço o seu comércio comporta</h2>
 
@@ -119,7 +126,7 @@ export const article: Article = {
     {
       question: "Temporário tem direito a férias e 13º?",
       answer:
-        "A Lei 6.019 lista férias proporcionais, repouso semanal remunerado e indenização de 1/12 do que foi pago no fim normal do contrato, entre outros direitos. Sobre 13º e demais verbas, confirme com a empresa de temporários e com o contador, porque dependem do contrato e da categoria.",
+        "Sim. A cartilha do Ministério do Trabalho sobre contrato temporário lista férias proporcionais com um terço e 13º salário proporcional, além de FGTS de 8% e indenização de 1/12 do que foi pago no término normal. A convenção da categoria pode acrescentar itens.",
     },
     {
       question: "Como achar uma empresa de trabalho temporário confiável?",
