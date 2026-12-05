@@ -61,7 +61,7 @@ export const article: Article = {
     ctaLabel: "Ver preço na Amazon",
   },
   content: `
-    <p>A Smart Plug Wi-Fi da Positivo Casa Inteligente é hoje uma das tomadas inteligentes mais vendidas da <a href="https://www.amazon.com.br/Positivo-Casa-Inteligente-eletrodom%C3%A9sticos-Compat%C3%ADvel/dp/B07S14JHF2" rel="noopener noreferrer nofollow">Amazon Brasil</a>, com mais de 13,8 mil avaliações e nota 4,7 de 5 estrelas. Ela suporta até 10A/1000W, conecta direto no Wi-Fi de 2,4GHz da casa e é compatível com Alexa e Google Assistente. Cruzamos a ficha técnica oficial da Positivo com avaliações reais de compradores na Amazon, pra entender o que ela resolve de verdade no dia a dia.</p>
+    <p>A Smart Plug Wi-Fi da Positivo Casa Inteligente é hoje uma das tomadas inteligentes mais vendidas da <a href="https://www.amazon.com.br/Positivo-Casa-Inteligente-eletrodom%C3%A9sticos-Compat%C3%ADvel/dp/B07S14JHF2?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>, com mais de 13,8 mil avaliações e nota 4,7 de 5 estrelas. Ela suporta até 10A/1000W, conecta direto no Wi-Fi de 2,4GHz da casa e é compatível com Alexa e Google Assistente. Cruzamos a ficha técnica oficial da Positivo com avaliações reais de compradores na Amazon, pra entender o que ela resolve de verdade no dia a dia.</p>
 
     <div class="buy-btn">
       <a href="https://www.amazon.com.br/Positivo-Casa-Inteligente-eletrodom%C3%A9sticos-Compat%C3%ADvel/dp/B07S14JHF2?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Smart Plug Positivo na Amazon agora ↗</a>

@@ -63,7 +63,7 @@ export const article: Article = {
     ctaLabel: "Ver preço na Amazon",
   },
   content: `
-    <p>O ferro de passar a vapor Oster GCSTBS5002 vale a pena para quem passa pouca roupa e quer um modelo leve, barato e bem avaliado. Ele tem nota de 4,7 de 5 na <a href="https://www.amazon.com.br/dp/B09LNKQYND" rel="noopener noreferrer nofollow">Amazon Brasil</a>, com quase 3 mil avaliações, e a ficha oficial da Oster traz base antiaderente, 25 saídas de vapor e 780 g. O que ele não tem é reservatório grande nem vapor vertical declarado.</p>
+    <p>O ferro de passar a vapor Oster GCSTBS5002 vale a pena para quem passa pouca roupa e quer um modelo leve, barato e bem avaliado. Ele tem nota de 4,7 de 5 na <a href="https://www.amazon.com.br/dp/B09LNKQYND?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>, com quase 3 mil avaliações, e a ficha oficial da Oster traz base antiaderente, 25 saídas de vapor e 780 g. O que ele não tem é reservatório grande nem vapor vertical declarado.</p>
     <p>Este review é uma análise a partir da ficha técnica oficial da Oster, da página da Amazon e das avaliações de compradores. Não fizemos teste físico com o ferro. O preço aparece como faixa de mercado aproximada, porque varia entre vendedores.</p>
 
     <div class="buy-btn">

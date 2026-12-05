@@ -36,7 +36,7 @@ export const article: Article = {
       <p>Como Associado da Amazon, o Portal da AI ganha com compras qualificadas feitas pelos links deste comparativo, sem custo adicional para você. Preços mudam com frequência: confira sempre o valor atual na página de cada produto antes de comprar.</p>
     </div>
 
-    <p>Câmera de segurança wi-fi virou item básico de casa, de porta de loja pequena e até de quem só quer ver se a entrega chegou. Colocamos lado a lado duas das mais vendidas na <a href="https://www.amazon.com.br/dp/B094DM9LZQ" rel="noopener noreferrer nofollow">Amazon Brasil</a>: a TP-Link Tapo C110 e a Xiaomi Mi Camera 2K com suporte magnético, ambas com imagem em 2K e preço bem diferente entre si.</p>
+    <p>Câmera de segurança wi-fi virou item básico de casa, de porta de loja pequena e até de quem só quer ver se a entrega chegou. Colocamos lado a lado duas das mais vendidas na <a href="https://www.amazon.com.br/dp/B094DM9LZQ?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>: a TP-Link Tapo C110 e a Xiaomi Mi Camera 2K com suporte magnético, ambas com imagem em 2K e preço bem diferente entre si.</p>
 
     <h2>As 2 câmeras que comparamos</h2>
     <p>Escolhemos as duas por serem câmeras internas, wi-fi, com resolução 2K e volume relevante de avaliação real de comprador, o que reduz a chance de nota inflada. A diferença de preço entre elas já avisa que algo muda além da caixa.</p>

@@ -62,7 +62,7 @@ export const article: Article = {
     ctaLabel: "Ver preço na Amazon",
   },
   content: `
-    <p>A campainha de vídeo TP-Link Tapo D210 é um dos modelos mais avaliados de campainha inteligente na <a href="https://www.amazon.com.br/dp/B0DN6LZGBW" rel="noopener noreferrer nofollow">Amazon Brasil</a>, com mais de 1,1 mil avaliações e nota 4,3 de 5 estrelas. O aparelho promete resolução 2K, campo de visão de 160°, visão noturna colorida com spotlight e bateria que dura até 180 dias por carga. Cruzamos a ficha técnica oficial da TP-Link com o padrão de avaliação de compradores reais para entender se o investimento se justifica frente a opções mais baratas e sem marca.</p>
+    <p>A campainha de vídeo TP-Link Tapo D210 é um dos modelos mais avaliados de campainha inteligente na <a href="https://www.amazon.com.br/dp/B0DN6LZGBW?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>, com mais de 1,1 mil avaliações e nota 4,3 de 5 estrelas. O aparelho promete resolução 2K, campo de visão de 160°, visão noturna colorida com spotlight e bateria que dura até 180 dias por carga. Cruzamos a ficha técnica oficial da TP-Link com o padrão de avaliação de compradores reais para entender se o investimento se justifica frente a opções mais baratas e sem marca.</p>
 
     <div class="buy-btn">
       <a href="https://www.amazon.com.br/dp/B0DN6LZGBW?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar TP-Link Tapo D210 na Amazon agora ↗</a>

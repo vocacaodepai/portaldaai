@@ -37,7 +37,7 @@ export const article: Article = {
       <p>Como Associado da Amazon, o Portal da AI ganha com compras qualificadas feitas pelos links deste comparativo, sem custo adicional para você. Preços e voltagem mudam com frequência: confira o valor atual e a versão (127 V ou 220 V) na página de cada produto. Este texto é uma análise a partir das fichas técnicas oficiais e das avaliações de compradores, sem teste físico nosso.</p>
     </div>
 
-    <p>O melhor forno elétrico de bancada de 40 a 45 litros é o que tem dupla resistência com controle separado, temperatura de até 250 °C e timer com desligamento automático, e tanto o Philco PFE44P quanto o Britânia BFE43 entregam isso. Comparamos os dois modelos vendidos na <a href="https://www.amazon.com.br/dp/B0BZTB8GQ1" rel="noopener noreferrer nofollow">Amazon Brasil</a> para mostrar o que muda de verdade entre eles.</p>
+    <p>O melhor forno elétrico de bancada de 40 a 45 litros é o que tem dupla resistência com controle separado, temperatura de até 250 °C e timer com desligamento automático, e tanto o Philco PFE44P quanto o Britânia BFE43 entregam isso. Comparamos os dois modelos vendidos na <a href="https://www.amazon.com.br/dp/B0BZTB8GQ1?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a> para mostrar o que muda de verdade entre eles.</p>
     <p>Este é um comparativo de dois produtos, porque são os que encontramos com a mesma capacidade, o mesmo preço e a versão em 127 V disponível na Amazon. O preço aparece na tabela como faixa aproximada, porque varia por voltagem e vendedor.</p>
 
     <h2>Os 2 fornos lado a lado</h2>

@@ -21,7 +21,7 @@ export const article: Article = {
     width: 1600,
     height: 900,
     credit: "Fotos oficiais Trust e Fifine (composição)",
-    creditUrl: "https://www.amazon.com.br/dp/B06XCKGLTP",
+    creditUrl: "https://www.amazon.com.br/dp/B06XCKGLTP?tag=portaldaai-20",
   },
   kind: "guia",
   author: "Bruno Danello",
@@ -36,7 +36,7 @@ export const article: Article = {
       <p>Como Associado da Amazon, o Portal da AI ganha com compras qualificadas feitas pelos links deste comparativo, sem custo adicional para você. Preços mudam com frequência: confira sempre o valor atual na página de cada produto antes de comprar.</p>
     </div>
 
-    <p>Quem começa a gravar podcast, aula ou faz reunião de trabalho pelo computador esbarra sempre na mesma dúvida: vale comprar microfone USB separado, ou o do fone já resolve? Colocamos lado a lado dois microfones USB reais vendidos na <a href="https://www.amazon.com.br/dp/B06XCKGLTP" rel="noopener noreferrer nofollow">Amazon Brasil</a>, o Trust GXT 212 Mico e o Fifine K669B, pra entender onde o preço mais alto do segundo realmente compra qualidade a mais.</p>
+    <p>Quem começa a gravar podcast, aula ou faz reunião de trabalho pelo computador esbarra sempre na mesma dúvida: vale comprar microfone USB separado, ou o do fone já resolve? Colocamos lado a lado dois microfones USB reais vendidos na <a href="https://www.amazon.com.br/dp/B06XCKGLTP?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>, o Trust GXT 212 Mico e o Fifine K669B, pra entender onde o preço mais alto do segundo realmente compra qualidade a mais.</p>
 
     <h2>Os 2 microfones que comparamos</h2>
     <p>Escolhemos dois microfones condensadores USB de mesa, plug and play (sem precisar de placa de som externa nem interface de áudio), na faixa de preço que faz sentido pra quem está montando o primeiro <a href="/artigos/como-configurar-primeiro-assistente-de-ia-pessoal">setup pessoal de trabalho remoto</a> ou começando a gravar conteúdo.</p>

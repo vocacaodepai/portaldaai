@@ -64,7 +64,7 @@ export const article: Article = {
     ctaLabel: "Comprar agora na Amazon",
   },
   content: `
-    <p>A Logitech C920s vale a pena para quem faz reunião, dá aula online ou grava vídeo simples quase todo dia e quer uma webcam Full HD que funciona ao plugar no USB. Ela grava em 1080p a 30 quadros por segundo, tem dois microfones, obturador físico de privacidade e mais de 11 mil avaliações na <a href="https://www.amazon.com.br/dp/B07K986YLL" rel="noopener noreferrer nofollow">Amazon Brasil</a>, com nota 4,8 de 5.</p>
+    <p>A Logitech C920s vale a pena para quem faz reunião, dá aula online ou grava vídeo simples quase todo dia e quer uma webcam Full HD que funciona ao plugar no USB. Ela grava em 1080p a 30 quadros por segundo, tem dois microfones, obturador físico de privacidade e mais de 11 mil avaliações na <a href="https://www.amazon.com.br/dp/B07K986YLL?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>, com nota 4,8 de 5.</p>
     <p>Esta é uma análise, não um teste físico nosso: cruzamos a <a href="https://www.logitech.com/pt-br/shop/p/c920s-pro-hd-webcam" rel="noopener noreferrer nofollow">ficha oficial da Logitech</a> com a descrição do anúncio e com o que compradores relatam, para separar o que é diferencial de fato do que é só número na caixa.</p>
 
     <div class="buy-btn">
