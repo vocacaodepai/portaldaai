@@ -5,12 +5,13 @@ export const article: Article = {
   title: "Natal 2026 na loja: planejar estoque, promoções e campanhas com IA",
   seoTitle: "Natal 2026: planejar estoque e campanhas da loja com IA",
   excerpt:
-    "Natal 2026 chega em 25 de dezembro: veja um calendário de 9 semanas para planejar estoque, margem, promoções e campanhas da sua loja com IA, com prompts e exemplo em reais.",
+    "Natal 2026 na loja: plano para a reta final até 24/12 e calendário completo de estoque, margem, promoções e campanhas com IA, com prompts prontos.",
   metaDescription:
-    "Planeje o Natal da sua loja com IA: calendário de 9 semanas, estoque por produto, margem de promoção, kits, campanhas no WhatsApp e erros que derrubam o lucro de dezembro.",
+    "Natal da loja com IA: reta final até 24/12, prazo de corte de entrega, estoque, margem de promoção, kits, WhatsApp e erros que derrubam o lucro.",
   category: "negocios",
   articleSubcategory: "lancamento-e-estrategia",
   date: "2026-10-19",
+  updated: "2026-12-05",
   readTime: 8,
   imageQuery: "gift wrapping shop counter christmas boxes",
   seed: 466,
@@ -22,9 +23,22 @@ export const article: Article = {
     "O plano é um calendário de cerca de 9 semanas com decisões em ordem: o que comprar, o que promover, o que montar como kit e quando comunicar.",
   ],
   content: `
-    <p>Para planejar o Natal de 2026 na sua loja, comece pela data e pelo número: o Natal cai numa sexta, 25 de dezembro, faltam cerca de 9 semanas e a Black Friday vem antes, em 27 de novembro. Com o histórico de vendas do ano passado, a IA ajuda a estimar a demanda por produto, calcular a margem de cada promoção e escrever as campanhas, e você decide o que comprar.</p>
+    <p>Para planejar o Natal de 2026 na sua loja, comece pela data: o Natal cai numa sexta, 25 de dezembro. Quem chega em dezembro deve ir direto à reta final, logo abaixo; o calendário completo, que começa em outubro, segue como referência. Com o histórico de vendas do ano passado, a IA ajuda a estimar a demanda por produto, calcular a margem de cada promoção e escrever as campanhas, e você decide o que comprar.</p>
 
     <p>Este guia é um calendário de decisões para o dono de loja pequena, física ou online: quando fechar o pedido de estoque, como definir promoções que não comem o lucro, como montar kits, quando falar com a sua lista de clientes e o que conferir no direito do consumidor. Se a Black Friday for um foco, leia também o guia de <a href="/artigos/black-friday-2026-desconto-sem-prejuizo-para-pequeno-negocio">Black Friday 2026 sem prejuízo</a>, porque as duas datas dividem o mesmo estoque e o mesmo caixa.</p>
+
+    <h2>Reta final: o que fazer até 24 de dezembro?</h2>
+    <p>Em dezembro, a margem de erro é pequena. Em vez de abrir campanhas novas, concentre a equipe em vender o que já está na prateleira, cumprir o que foi prometido e proteger o caixa de janeiro.</p>
+    <table>
+      <thead><tr><th>Quando</th><th>Prioridade</th></tr></thead>
+      <tbody>
+        <tr><td>7 a 11/12</td><td>Contar o estoque dos itens que mais saem, parar de anunciar o que acabou e definir a data de corte das entregas</td></tr>
+        <tr><td>14 a 18/12</td><td>Reforçar kits prontos, avisar a data de corte em todos os canais e pagar a segunda parcela do 13º até 18/12</td></tr>
+        <tr><td>19 a 24/12</td><td>Vender retirada na loja e vale-presente, responder rápido e conferir cada pedido antes de embalar</td></tr>
+      </tbody>
+    </table>
+    <p>A data de corte deve sair do prazo real da sua transportadora para cada região, com folga, e não de uma regra geral. Prometeu, tem de cumprir: o <a href="https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm" target="_blank" rel="noopener noreferrer">Código de Defesa do Consumidor</a> (artigos 30 e 35) diz que a oferta obriga o fornecedor e que, se ele se recusar a cumpri-la, o cliente pode exigir o cumprimento, aceitar produto equivalente ou desfazer a compra com devolução do valor adiantado, atualizado, além de perdas e danos. Se um item faltar, avise antes e ofereça as saídas por escrito. Sobre a folha, o guia do <a href="/artigos/13o-salario-no-pequeno-negocio-prazos-calculo-e-caixa-com-ia">13º salário no pequeno negócio</a> lista as guias de dezembro.</p>
+    <pre><code>Segue minha lista de pedidos de Natal em aberto, com produto, cidade de entrega, data prometida, estoque disponível e prazo da transportadora. Separe em três grupos: dentro do prazo, em risco e impossível de cumprir. Para os dois últimos, escreva uma mensagem curta e honesta ao cliente com as opções. Não invente prazos.</code></pre>
 
     <h2>O que muda no Natal em relação a uma semana normal</h2>
     <p>Dezembro concentra compras de presente, e o cliente chega com prazo: precisa receber até o dia 24. Isso muda três coisas na loja. O estoque tem de estar na prateleira antes, o prazo de entrega vira argumento de venda, e a oferta passa a ser pensada para presente (kits, embalagem, valor por faixa). A Agência Sebrae, em <a href="https://agenciasebrae.com.br/cultura-empreendedora/confira-oito-dicas-para-bombar-nas-vendas-de-natal-e-do-ano-novo/" target="_blank" rel="noopener noreferrer">oito dicas publicadas em dezembro de 2024</a>, recomenda planejar o estoque e pedir cedo aos fornecedores, treinar a equipe, montar kits com descontos progressivos, divulgar antes nas redes e fidelizar com mensagens de agradecimento. As dicas não são novas, mas seguem valendo, e a IA é o que acelera cada uma.</p>

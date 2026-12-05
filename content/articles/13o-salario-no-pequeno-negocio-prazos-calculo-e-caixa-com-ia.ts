@@ -2,16 +2,16 @@ import type { Article } from "@/lib/types";
 
 export const article: Article = {
   slug: "13o-salario-no-pequeno-negocio-prazos-calculo-e-caixa-com-ia",
-  title: "13º salário no pequeno negócio: prazos, cálculo e caixa com IA",
-  seoTitle: "13º salário no pequeno negócio: prazos e cálculo",
+  title: "13º salário no pequeno negócio: 2ª parcela, guias e caixa",
+  seoTitle: "13º no pequeno negócio: 2ª parcela e guias 2026",
   excerpt:
-    "13º salário no pequeno negócio: veja os prazos de 30/11 e 20/12, como calcular o proporcional e a parte variável e como separar o caixa com a IA.",
+    "13º salário no pequeno negócio: pague a 2ª parcela até 18/12, veja os prazos de INSS e FGTS, calcule o proporcional e organize o caixa com a IA.",
   metaDescription:
-    "13º salário no pequeno negócio: prazos oficiais, cálculo proporcional e com comissão, exemplo com três funcionários, plano de caixa e prompts para a IA.",
+    "13º salário no pequeno negócio: 2ª parcela, folha anual no eSocial, INSS e FGTS do 13º, cálculo proporcional, exemplo, plano de caixa e prompts de IA.",
   category: "negocios",
   articleSubcategory: "financas-e-precificacao",
   date: "2026-10-28",
-  updated: "2026-11-27",
+  updated: "2026-12-05",
   readTime: 8,
   imageQuery: "small business owner calculator payroll desk",
   coverImage: {
@@ -25,12 +25,12 @@ export const article: Article = {
   kind: "guia",
   author: "Bruno Danello",
   keyPoints: [
-    "A primeira parcela do 13º tem prazo até 30 de novembro e vale metade da remuneração do mês anterior ou, para admitidos no ano, metade de 1/12 por mês de serviço; a segunda completa o valor em 20 de dezembro.",
+    "A primeira parcela do 13º tinha prazo até 30 de novembro e vale metade da remuneração do mês anterior ou, para admitidos no ano, metade de 1/12 por mês de serviço; a segunda completa o valor em 20 de dezembro.",
     "Quem trabalhou parte do ano recebe o proporcional por mês, e fração de 15 dias ou mais conta como mês inteiro; com comissão ou horas extras, o cálculo usa média.",
     "Reservar cerca de 1/12 da folha por mês evita o aperto de caixa em novembro e dezembro, e a IA ajuda a montar a planilha, mas o fechamento deve passar pelo contador.",
   ],
   content: `
-    <p>O 13º salário no pequeno negócio tem duas datas: a primeira parcela, de metade da remuneração do mês anterior, deve ser paga até 30 de novembro, e a segunda, que completa o valor, até 20 de dezembro. Quem trabalhou só parte do ano recebe o proporcional por mês trabalhado, e o adiantamento dos admitidos no ano também é proporcional. Com a conta calculada agora, você separa o caixa antes de novembro chegar.</p>
+    <p>O 13º salário no pequeno negócio tem duas datas: a primeira parcela, de metade da remuneração do mês anterior, tinha prazo até 30 de novembro, e a segunda, que completa o valor, até 20 de dezembro. Quem trabalhou só parte do ano recebe o proporcional por mês trabalhado, e o adiantamento dos admitidos no ano também é proporcional. Com o prazo da primeira parcela já encerrado, a tarefa agora é fechar a segunda, entregar a folha do 13º e separar o dinheiro das guias.</p>
 
     <p>Para muita loja, oficina e salão, novembro e dezembro são os meses em que mais se vende e também aqueles em que mais se paga: 13º, férias de fim de ano, compras de estoque e, em alguns casos, temporários. Este guia explica as regras gerais com base nas páginas oficiais, mostra um exemplo com três funcionários, propõe um plano de caixa e traz prompts para a IA montar a planilha. Ele não substitui o contador: cada empresa tem convenção coletiva, regime e detalhes próprios.</p>
 
@@ -41,6 +41,27 @@ export const article: Article = {
     <p>Em 2026, o dia 30 de novembro cai numa segunda-feira, e o dia 20 de dezembro, num domingo. A página oficial não detalha o que ocorre quando o prazo cai no fim de semana, então a regra prática é não deixar para a última hora: programe a transferência para a sexta, 18 de dezembro, ou antes. Se a sua categoria tem convenção coletiva, confira se ela prevê datas ou multas diferentes.</p>
 
     <p>Se o seu negócio é MEI com empregado, o limite de empregados e as regras de contribuição estão no texto sobre <a href="/artigos/mei-com-dois-empregados-e-teto-de-r-140-mil-o-que-muda-com-a-lc-238">MEI com dois empregados e o teto de R$ 140 mil</a>. Para quem já faz contratação sazonal, o 13º do temporário entra na mesma lógica proporcional, como mostra o guia de <a href="/artigos/trabalhador-temporario-no-natal-contrato-prazo-e-escala-com-ia-no-pequeno-comercio">trabalhador temporário no Natal</a>.</p>
+
+    <h2>Quais são os prazos de dezembro: pagamento, eSocial, INSS e FGTS?</h2>
+
+    <p>Além do depósito na conta do funcionário, dezembro tem obrigações próprias do 13º. A <a href="https://www.planalto.gov.br/ccivil_03/leis/l8620.htm" target="_blank" rel="noopener noreferrer">Lei 8.620/1993</a> (artigo 7º) manda recolher a contribuição previdenciária do 13º até 20 de dezembro, ou no dia anterior com expediente bancário, o que em 2026 leva à sexta, 18/12. A <a href="https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/manual-e-documentacao-tecnica/nota-orientativa-13-2026-recolhimento-fgts-no-13o-salario.pdf" target="_blank" rel="noopener noreferrer">Nota Orientativa FGTS Digital 13/2026</a> indica 20 de janeiro como vencimento ordinário do FGTS da folha anual do 13º.</p>
+
+    <table>
+      <thead>
+        <tr><th>O que fazer</th><th>Referência em 2026 e 2027</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Pagar a 2ª parcela</td><td>Até 18/12 (o dia 20 é domingo)</td></tr>
+        <tr><td>Fechar a folha anual do 13º no eSocial e a DCTFWeb anual</td><td>Programe até 18/12 com o contador</td></tr>
+        <tr><td>Recolher o INSS do 13º</td><td>Até 18/12</td></tr>
+        <tr><td>FGTS da 2ª parcela</td><td>Mesmo vencimento do FGTS de dezembro, em janeiro de 2027</td></tr>
+        <tr><td>Acerto de comissões e horas extras</td><td>Até 10/01/2027; programe 08/01</td></tr>
+      </tbody>
+    </table>
+
+    <p>O FGTS do adiantamento segue outra lógica: segundo as <a href="https://www.gov.br/trabalho-e-emprego/pt-br/servicos/empregador/fgtsdigital/perguntas-frequentes" target="_blank" rel="noopener noreferrer">perguntas frequentes do FGTS Digital</a>, ele entra na folha do mês em que a parcela foi paga. Há uma exceção importante: em desligamento ocorrido em dezembro ou janeiro que libere o saque do FGTS, o depósito sobre o 13º segue o prazo de dez dias da rescisão. No exemplo da própria nota, uma saída em 14/12/2026 leva o vencimento para 24/12/2026.</p>
+
+    <p>MEI e empregador doméstico usam guias e telas próprias no eSocial. Não copie a tabela sem confirmar o seu caso com o contador ou no portal oficial. Se a primeira parcela não saiu até 30 de novembro, não espere a segunda: calcule o valor, pague e registre a data com orientação contábil.</p>
 
     <h2>Como calcular o 13º proporcional</h2>
 
@@ -84,13 +105,13 @@ export const article: Article = {
 
     <p>Na segunda parcela, confira também o Imposto de Renda retido. A <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15270.htm" target="_blank" rel="noopener noreferrer">Lei 15.270/2025</a> estende ao 13º, tributado exclusivamente na fonte, a redução que zera o imposto de rendimentos até R$ 5.000 e diminui até acabar em R$ 7.350. Veja se o sistema de folha aplicou essa redução antes de fechar o pagamento.</p>
 
-    <h2>Plano de caixa: como separar o dinheiro antes de novembro</h2>
+    <h2>Plano de caixa: como separar o dinheiro do 13º</h2>
 
     <p>O erro mais comum é tratar o 13º como surpresa de dezembro. Ele é um custo previsível, como o aluguel. Uma regra simples é reservar 1/12 da folha por mês, ou seja, cerca de 8,33%. Na loja do exemplo, a folha base é de R$ 6.500 por mês, então a reserva mensal seria de aproximadamente R$ 541,67. Quem não reservou até agora pode dividir o valor que falta em semanas.</p>
 
     <ul class="checklist">
       <li>Abra uma conta ou "caixinha" separada só para o 13º e para as férias, e mova o valor todo mês.</li>
-      <li>Some a primeira parcela de novembro e a segunda de dezembro ao fluxo de caixa mensal.</li>
+      <li>Lance no fluxo de caixa a segunda parcela e o INSS de 18/12 e as guias de FGTS de dezembro e janeiro.</li>
       <li>Reserve também uma margem para encargos e para a folha de dezembro.</li>
       <li>Revise a previsão de vendas de Black Friday e Natal antes de comprar estoque a prazo.</li>
       <li>Defina uma data interna de aprovação do pagamento, 3 dias úteis antes do prazo oficial.</li>
@@ -123,9 +144,14 @@ export const article: Article = {
 
     <h2>Próximo passo</h2>
 
-    <p>Nesta semana, liste os funcionários, o salário e a data de admissão, calcule o 13º estimado e marque no calendário o dia 30 de novembro e o dia 18 de dezembro. Depois, confirme os valores e as guias com o contador. Para planejar o ano seguinte com metas e calendário, o roteiro do <a href="/artigos/planejamento-2027-do-pequeno-negocio-metas-orcamento-e-calendario-com-ia">planejamento 2027 do pequeno negócio</a> é um bom próximo passo. Mais conteúdo para donos de negócio está na <a href="/categoria/negocios">categoria Negócios</a>.</p>
+    <p>Nesta semana, confira quanto cada funcionário já recebeu na primeira parcela, calcule o saldo e marque no calendário 18 de dezembro, 8 de janeiro e o vencimento das guias. Depois, confirme os valores com o contador. Para planejar o ano seguinte com metas e calendário, o roteiro do <a href="/artigos/planejamento-2027-do-pequeno-negocio-metas-orcamento-e-calendario-com-ia">planejamento 2027 do pequeno negócio</a> é um bom próximo passo. Mais conteúdo para donos de negócio está na <a href="/categoria/negocios">categoria Negócios</a>.</p>
   `,
   faq: [
+    {
+      question: "Quando vence o INSS sobre o 13º salário em 2026?",
+      answer:
+        "A Lei 8.620/1993 manda recolher a contribuição do 13º até 20 de dezembro ou no dia anterior com expediente bancário. Como 20/12/2026 é domingo, a data fica em sexta, 18/12. O FGTS da segunda parcela segue o vencimento da competência de dezembro.",
+    },
     {
       question: "Qual o prazo do 13º salário em 2026?",
       answer:
