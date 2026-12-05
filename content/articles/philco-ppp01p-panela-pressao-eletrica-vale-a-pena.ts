@@ -60,7 +60,7 @@ export const article: Article = {
     ctaLabel: "Ver preço na Amazon",
   },
   content: `
-    <p>A Philco PPP01P é uma panela de pressão elétrica digital de 6 litros, com mais de 2,5 mil avaliações na <a href="https://www.amazon.com.br/dp/B076HYCMZ2" rel="noopener noreferrer nofollow">Amazon Brasil</a> e nota 4,7 de 5 estrelas. Ela promete resolver o maior medo de quem usa panela de pressão tradicional: a possibilidade de a válvula travar ou o aparelho explodir por erro de manuseio. Analisamos a ficha técnica oficial da <a href="https://www.philco.com.br/panela-de-pressao-digital-6l-inox-preta-pppp-127v-056401054/p" rel="noopener noreferrer nofollow">Philco</a> e cruzamos com avaliações reais de quem já usa no dia a dia, pra separar o que funciona na prática do que é só promessa de caixa.</p>
+    <p>A Philco PPP01P é uma panela de pressão elétrica digital de 6 litros, com mais de 2,5 mil avaliações na <a href="https://www.amazon.com.br/dp/B076HYCMZ2?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a> e nota 4,7 de 5 estrelas. Ela promete resolver o maior medo de quem usa panela de pressão tradicional: a possibilidade de a válvula travar ou o aparelho explodir por erro de manuseio. Analisamos a ficha técnica oficial da <a href="https://www.philco.com.br/panela-de-pressao-digital-6l-inox-preta-pppp-127v-056401054/p" rel="noopener noreferrer nofollow">Philco</a> e cruzamos com avaliações reais de quem já usa no dia a dia, pra separar o que funciona na prática do que é só promessa de caixa.</p>
 
     <div class="buy-btn">
       <a href="https://www.amazon.com.br/dp/B076HYCMZ2?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Philco PPP01P na Amazon agora ↗</a>

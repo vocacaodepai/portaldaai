@@ -36,7 +36,7 @@ export const article: Article = {
       <p>Como Associado da Amazon, o Portal da AI ganha com compras qualificadas feitas pelos links deste comparativo, sem custo adicional para você. Preços mudam com frequência: confira sempre o valor atual na página de cada produto antes de comprar.</p>
     </div>
 
-    <p>Robô aspirador deixou de ser luxo e virou item de prateleira em qualquer loja de eletro. Comparamos dois modelos reais vendidos na <a href="https://www.amazon.com.br/dp/B0CGBR6QFC" rel="noopener noreferrer nofollow">Amazon Brasil</a>: o WAP Robot W400, mais barato e sem mapeamento a laser, e o Xiaomi Robot Vacuum S40C, mais caro e com navegação inteligente.</p>
+    <p>Robô aspirador deixou de ser luxo e virou item de prateleira em qualquer loja de eletro. Comparamos dois modelos reais vendidos na <a href="https://www.amazon.com.br/dp/B0CGBR6QFC?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>: o WAP Robot W400, mais barato e sem mapeamento a laser, e o Xiaomi Robot Vacuum S40C, mais caro e com navegação inteligente.</p>
 
     <h2>Os 2 robôs que comparamos</h2>
     <p>Os dois varrem, aspiram e passam pano ao mesmo tempo, o chamado 3 em 1, e têm volume relevante de avaliação real na Amazon Brasil. A diferença principal entre eles está na forma de navegar pela casa.</p>

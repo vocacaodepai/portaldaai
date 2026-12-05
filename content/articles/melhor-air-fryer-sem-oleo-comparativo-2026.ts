@@ -36,7 +36,7 @@ export const article: Article = {
       <p>Como Associado da Amazon, o Portal da AI ganha com compras qualificadas feitas pelos links deste comparativo, sem custo adicional para você. Preços mudam com frequência: confira sempre o valor atual na página de cada produto antes de comprar.</p>
     </div>
 
-    <p>Air fryer já é item de cozinha tão comum quanto liquidificador, mas o preço varia bastante mesmo entre modelos parecidos. Comparamos duas das mais avaliadas na <a href="https://www.amazon.com.br/dp/B0B72QZXCC" rel="noopener noreferrer nofollow">Amazon Brasil</a>: a Oster Compact OFRT520 e a Mondial Grand Family AFN-50-BI, ambas sem óleo e com milhares de avaliações reais de quem já usa em casa.</p>
+    <p>Air fryer já é item de cozinha tão comum quanto liquidificador, mas o preço varia bastante mesmo entre modelos parecidos. Comparamos duas das mais avaliadas na <a href="https://www.amazon.com.br/dp/B0B72QZXCC?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>: a Oster Compact OFRT520 e a Mondial Grand Family AFN-50-BI, ambas sem óleo e com milhares de avaliações reais de quem já usa em casa.</p>
 
     <h2>As 2 air fryers que comparamos</h2>
     <p>Escolhidas por estarem na mesma faixa de preço, com volume relevante de avaliação de comprador e especificação parecida de potência, o que torna a comparação justa.</p>

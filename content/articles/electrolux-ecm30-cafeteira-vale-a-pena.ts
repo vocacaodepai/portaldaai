@@ -61,7 +61,7 @@ export const article: Article = {
     ctaLabel: "Comprar na Amazon agora",
   },
   content: `
-    <p>A Electrolux ECM30 é hoje uma das cafeteiras elétricas mais vendidas da <a href="https://www.amazon.com.br/Electrolux-ECM30-Cafeteira/dp/B09CC3QFDX" rel="noopener noreferrer nofollow">Amazon Brasil</a>, com mais de 3,4 mil avaliações e nota 4,8 de 5 estrelas. O modelo tem painel digital, timer programável de até 24 horas, filtro permanente removível e capacidade pra 38 xícaras pequenas por ciclo. Analisamos a ficha técnica oficial da Electrolux contra as avaliações reais de quem já comprou, pra separar o que realmente entrega no dia a dia do que é só especificação de caixa.</p>
+    <p>A Electrolux ECM30 é hoje uma das cafeteiras elétricas mais vendidas da <a href="https://www.amazon.com.br/Electrolux-ECM30-Cafeteira/dp/B09CC3QFDX?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>, com mais de 3,4 mil avaliações e nota 4,8 de 5 estrelas. O modelo tem painel digital, timer programável de até 24 horas, filtro permanente removível e capacidade pra 38 xícaras pequenas por ciclo. Analisamos a ficha técnica oficial da Electrolux contra as avaliações reais de quem já comprou, pra separar o que realmente entrega no dia a dia do que é só especificação de caixa.</p>
 
     <div class="buy-btn">
       <a href="https://www.amazon.com.br/Electrolux-ECM30-Cafeteira/dp/B09CC3QFDX?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Electrolux ECM30 na Amazon agora ↗</a>

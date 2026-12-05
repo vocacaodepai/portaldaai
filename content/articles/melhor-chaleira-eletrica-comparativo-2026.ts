@@ -36,7 +36,7 @@ export const article: Article = {
       <p>Como Associado da Amazon, o Portal da AI ganha com compras qualificadas feitas pelos links deste comparativo, sem custo adicional para você. Preços mudam com frequência: confira sempre o valor atual na página de cada produto antes de comprar.</p>
     </div>
 
-    <p>Chaleira elétrica substitui o fogão pra esquentar água do chá, chimarrão ou café, e é um dos eletros mais comprados da <a href="https://www.amazon.com.br/dp/B075THG2KJ" rel="noopener noreferrer nofollow">Amazon Brasil</a>. Comparamos a Agratto CE Inox, a mais barata e mais avaliada do grupo, com a Mondial CE-06-R, mais cara e com jarra removível.</p>
+    <p>Chaleira elétrica substitui o fogão pra esquentar água do chá, chimarrão ou café, e é um dos eletros mais comprados da <a href="https://www.amazon.com.br/dp/B075THG2KJ?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>. Comparamos a Agratto CE Inox, a mais barata e mais avaliada do grupo, com a Mondial CE-06-R, mais cara e com jarra removível.</p>
 
     <h2>As 2 chaleiras que comparamos</h2>
     <p>As duas são de aço inox, com desligamento automático quando a água ferve e base removível pra servir sem o fio enroscando na mesa.</p>

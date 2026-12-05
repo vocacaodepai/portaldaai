@@ -62,7 +62,7 @@ export const article: Article = {
     ctaLabel: "Ver preço na Amazon",
   },
   content: `
-    <p>O Redmi Watch 5 Active, da Xiaomi, é um dos smartwatches mais vendidos da <a href="https://www.amazon.com.br/dp/B0DFZPR9Z4" rel="noopener noreferrer nofollow">Amazon Brasil</a>, com mais de 16 mil avaliações e nota 4,7 de 5 estrelas. Tem tela LCD de 2 polegadas, chamada por Bluetooth, mais de 140 modos de treino e promete até 18 dias de bateria em uso normal. Cruzamos a ficha técnica oficial da <a href="https://www.mi.com/global/product/redmi-watch-5-active/specs/" rel="noopener noreferrer nofollow">Xiaomi</a> com análises técnicas independentes para separar o que é real do que é só número de marketing na caixa.</p>
+    <p>O Redmi Watch 5 Active, da Xiaomi, é um dos smartwatches mais vendidos da <a href="https://www.amazon.com.br/dp/B0DFZPR9Z4?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>, com mais de 16 mil avaliações e nota 4,7 de 5 estrelas. Tem tela LCD de 2 polegadas, chamada por Bluetooth, mais de 140 modos de treino e promete até 18 dias de bateria em uso normal. Cruzamos a ficha técnica oficial da <a href="https://www.mi.com/global/product/redmi-watch-5-active/specs/" rel="noopener noreferrer nofollow">Xiaomi</a> com análises técnicas independentes para separar o que é real do que é só número de marketing na caixa.</p>
 
     <div class="buy-btn">
       <a href="https://www.amazon.com.br/dp/B0DFZPR9Z4?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Redmi Watch 5 Active na Amazon agora ↗</a>

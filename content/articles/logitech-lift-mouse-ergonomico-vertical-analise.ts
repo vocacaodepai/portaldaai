@@ -62,7 +62,7 @@ export const article: Article = {
     ctaLabel: "Comprar na Amazon agora",
   },
   content: `
-    <p>O Logitech Lift é um mouse ergonômico vertical sem fio que inclina a mão em 57 graus, perto da posição natural de um aperto de mão, para aliviar a tensão no punho. Ele é vendido na <a href="https://www.amazon.com.br/dp/B09J1TB35S" rel="noopener noreferrer nofollow">Amazon Brasil</a> na versão grafite e foi desenhado para mão pequena ou média. Analisamos a ficha técnica oficial, as avaliações de compradores e reviews independentes para dizer a quem ele serve e a quem não serve.</p>
+    <p>O Logitech Lift é um mouse ergonômico vertical sem fio que inclina a mão em 57 graus, perto da posição natural de um aperto de mão, para aliviar a tensão no punho. Ele é vendido na <a href="https://www.amazon.com.br/dp/B09J1TB35S?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a> na versão grafite e foi desenhado para mão pequena ou média. Analisamos a ficha técnica oficial, as avaliações de compradores e reviews independentes para dizer a quem ele serve e a quem não serve.</p>
 
     <div class="buy-btn">
       <a href="https://www.amazon.com.br/dp/B09J1TB35S?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Logitech Lift na Amazon agora ↗</a>

@@ -36,7 +36,7 @@ export const article: Article = {
       <p>Como Associado da Amazon, o Portal da AI ganha com compras qualificadas feitas pelos links deste comparativo, sem custo adicional para você. Preços mudam com frequência: confira sempre o valor atual na página de cada produto antes de comprar.</p>
     </div>
 
-    <p>Trocar o mouse do notebook por um sem fio decente custa menos do que parece, mas escolher entre dezenas de modelos parecidos é cansativo. Comparamos três mouses sem fio reais da Logitech, todos vendidos na <a href="https://www.amazon.com.br/dp/B01A9GXMW2" rel="noopener noreferrer nofollow">Amazon Brasil</a>: o M170, o M240 e o Pebble M350, cada um com uma proposta diferente de conexão e nível de silêncio.</p>
+    <p>Trocar o mouse do notebook por um sem fio decente custa menos do que parece, mas escolher entre dezenas de modelos parecidos é cansativo. Comparamos três mouses sem fio reais da Logitech, todos vendidos na <a href="https://www.amazon.com.br/dp/B01A9GXMW2?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>: o M170, o M240 e o Pebble M350, cada um com uma proposta diferente de conexão e nível de silêncio.</p>
 
     <h2>Os 3 mouses que comparamos</h2>
     <p>A Logitech domina o mercado de mouse sem fio de entrada no Brasil, e não por acaso: os três modelos têm avaliação alta e volume grande de compra, o que reduz a chance de nota inflada por poucos usuários.</p>

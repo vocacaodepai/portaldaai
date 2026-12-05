@@ -21,7 +21,7 @@ export const article: Article = {
     width: 1600,
     height: 900,
     credit: "Fotos oficiais Mondial e Electrolux (composição)",
-    creditUrl: "https://www.amazon.com.br/dp/B07JFSM214",
+    creditUrl: "https://www.amazon.com.br/dp/B07JFSM214?tag=portaldaai-20",
   },
   kind: "guia",
   author: "Bruno Danello",
@@ -36,7 +36,7 @@ export const article: Article = {
       <p>Como Associado da Amazon, o Portal da AI ganha com compras qualificadas feitas pelos links deste comparativo, sem custo adicional para você. Preços mudam com frequência: confira sempre o valor atual na página de cada produto antes de comprar.</p>
     </div>
 
-    <p>Aspirador de pó vertical é um dos produtos em que o preço mais varia dentro da mesma categoria: dá para gastar pouco mais de R$ 100 ou mais de R$ 1.000 em modelos que, no papel, prometem resolver o mesmo problema. Comparamos dois aspiradores reais vendidos na <a href="https://www.amazon.com.br/dp/B07JFSM214" rel="noopener noreferrer nofollow">Amazon Brasil</a>, o Mondial AP-36 e o Electrolux Ergorapido ERG28, para mostrar exatamente onde o preço mais alto se justifica.</p>
+    <p>Aspirador de pó vertical é um dos produtos em que o preço mais varia dentro da mesma categoria: dá para gastar pouco mais de R$ 100 ou mais de R$ 1.000 em modelos que, no papel, prometem resolver o mesmo problema. Comparamos dois aspiradores reais vendidos na <a href="https://www.amazon.com.br/dp/B07JFSM214?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>, o Mondial AP-36 e o Electrolux Ergorapido ERG28, para mostrar exatamente onde o preço mais alto se justifica.</p>
 
     <h2>Os 2 aspiradores que comparamos</h2>
     <p>Os dois são aspiradores verticais 2 em 1 (uso de pé ou portátil retirando o cabo), mas partem de propostas bem diferentes: o Mondial é com fio e sucção por motor elétrico direto, o Electrolux é sem fio, com bateria recarregável e luz de LED na escova.</p>

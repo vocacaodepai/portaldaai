@@ -63,7 +63,7 @@ export const article: Article = {
     ctaLabel: "Ver preço na Amazon",
   },
   content: `
-    <p>O Philips OneBlade QP2724/10 vale o preço para quem usa barba curta ou por fazer e quer um aparelho só para aparar, contornar e fazer o acabamento. Ele tem nota de 4,7 de 5 na <a href="https://www.amazon.com.br/dp/B0C2J8DQC1" rel="noopener noreferrer nofollow">Amazon Brasil</a>, com mais de 13 mil avaliações, funciona a seco ou molhado e recarrega por USB. O custo escondido é a troca periódica da lâmina.</p>
+    <p>O Philips OneBlade QP2724/10 vale o preço para quem usa barba curta ou por fazer e quer um aparelho só para aparar, contornar e fazer o acabamento. Ele tem nota de 4,7 de 5 na <a href="https://www.amazon.com.br/dp/B0C2J8DQC1?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>, com mais de 13 mil avaliações, funciona a seco ou molhado e recarrega por USB. O custo escondido é a troca periódica da lâmina.</p>
     <p>Este review é uma análise a partir da página oficial da Philips, da ficha do anúncio na Amazon e das avaliações de compradores. Não fizemos teste físico. O preço aparece como faixa de mercado aproximada, porque oscila entre vendedores.</p>
 
     <div class="buy-btn">
