@@ -61,7 +61,7 @@ export const article: Article = {
     ctaLabel: "Ver preço na Amazon",
   },
   content: `
-    <p>O TP-Link Deco M4 é um dos kits de Wi-Fi mesh mais vendidos da <a href="https://www.amazon.com.br/Roteador-Dispositivos-Deco-M4-Roteadores/dp/B07KJ2TDMR" rel="noopener noreferrer nofollow">Amazon Brasil</a>, com mais de 15 mil avaliações e nota 4,8 de 5 estrelas na versão de 2 unidades. O sistema usa tecnologia mesh pra cobrir até 185m² com sinal estável, substituindo um roteador único por dois ou três pontos que conversam entre si. Analisamos a ficha técnica oficial da TP-Link e cruzamos com reviews técnicos independentes e relatos reais de compradores, pra separar o que é marketing do que é uso real.</p>
+    <p>O TP-Link Deco M4 é um dos kits de Wi-Fi mesh mais vendidos da <a href="https://www.amazon.com.br/Roteador-Dispositivos-Deco-M4-Roteadores/dp/B07KJ2TDMR?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>, com mais de 15 mil avaliações e nota 4,8 de 5 estrelas na versão de 2 unidades. O sistema usa tecnologia mesh pra cobrir até 185m² com sinal estável, substituindo um roteador único por dois ou três pontos que conversam entre si. Analisamos a ficha técnica oficial da TP-Link e cruzamos com reviews técnicos independentes e relatos reais de compradores, pra separar o que é marketing do que é uso real.</p>
 
     <div class="buy-btn">
       <a href="https://www.amazon.com.br/Roteador-Dispositivos-Deco-M4-Roteadores/dp/B07KJ2TDMR?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar TP-Link Deco M4 na Amazon agora ↗</a>

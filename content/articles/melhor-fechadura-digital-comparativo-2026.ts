@@ -36,7 +36,7 @@ export const article: Article = {
       <p>Como Associado da Amazon, o Portal da AI ganha com compras qualificadas feitas pelos links deste comparativo, sem custo adicional para você. Preços mudam com frequência: confira sempre o valor atual na página de cada produto antes de comprar.</p>
     </div>
 
-    <p>Trocar a chave da porta por senha parece simples até a hora de escolher qual fechadura digital comprar. Comparamos duas fechaduras de sobrepor reais vendidas na <a href="https://www.amazon.com.br/dp/B0845V3937" rel="noopener noreferrer nofollow">Amazon Brasil</a>, que já <a href="/artigos/intelbras-fr101v-fechadura-digital-vale-a-pena">revisamos em um modelo irmão da Intelbras</a>: a FR 10, mais simples e mais barata, contra a SL140 da Papaiz, com touchscreen e capacidade bem maior de usuários.</p>
+    <p>Trocar a chave da porta por senha parece simples até a hora de escolher qual fechadura digital comprar. Comparamos duas fechaduras de sobrepor reais vendidas na <a href="https://www.amazon.com.br/dp/B0845V3937?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>, que já <a href="/artigos/intelbras-fr101v-fechadura-digital-vale-a-pena">revisamos em um modelo irmão da Intelbras</a>: a FR 10, mais simples e mais barata, contra a SL140 da Papaiz, com touchscreen e capacidade bem maior de usuários.</p>
 
     <h2>As 2 fechaduras que comparamos</h2>
     <p>As duas são fechaduras de sobrepor (instalam por cima da fechadura mecânica existente, sem precisar trocar miolo nem furar a porta de novo), vendidas oficialmente na Amazon Brasil.</p>

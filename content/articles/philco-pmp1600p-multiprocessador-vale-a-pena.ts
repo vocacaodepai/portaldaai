@@ -60,7 +60,7 @@ export const article: Article = {
     ctaLabel: "Ver preço na Amazon",
   },
   content: `
-    <p>O Philco PMP1600P é o multiprocessador mais vendido da categoria na <a href="https://www.amazon.com.br/dp/B07QN1RW8K" rel="noopener noreferrer nofollow">Amazon Brasil</a>, com mais de 3 mil avaliações e nota 4,4 de 5 estrelas. A proposta é ambiciosa: substituir liquidificador, processador de alimentos e espremedor de frutas num só aparelho de 1700W. Cruzamos a ficha técnica oficial da <a href="https://www.philco.com.br/multiprocessador-philco-1700w-pmp1600p/p" rel="noopener noreferrer nofollow">Philco</a> com avaliações reais de quem usa no dia a dia pra ver se a promessa de "9 em 1" realmente se sustenta fora da caixa.</p>
+    <p>O Philco PMP1600P é o multiprocessador mais vendido da categoria na <a href="https://www.amazon.com.br/dp/B07QN1RW8K?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>, com mais de 3 mil avaliações e nota 4,4 de 5 estrelas. A proposta é ambiciosa: substituir liquidificador, processador de alimentos e espremedor de frutas num só aparelho de 1700W. Cruzamos a ficha técnica oficial da <a href="https://www.philco.com.br/multiprocessador-philco-1700w-pmp1600p/p" rel="noopener noreferrer nofollow">Philco</a> com avaliações reais de quem usa no dia a dia pra ver se a promessa de "9 em 1" realmente se sustenta fora da caixa.</p>
 
     <div class="buy-btn">
       <a href="https://www.amazon.com.br/dp/B07QN1RW8K?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Philco PMP1600P na Amazon agora ↗</a>

@@ -36,7 +36,7 @@ export const article: Article = {
       <p>Como Associado da Amazon, o Portal da AI ganha com compras qualificadas feitas pelos links deste comparativo, sem custo adicional para você. Preços mudam com frequência: confira sempre o valor atual na página de cada produto antes de comprar.</p>
     </div>
 
-    <p>Ficar sem bateria no meio do dia é um problema chato de resolver bem: tem gente que quer o power bank com mais carga possível, tem gente que só quer encostar o celular e sair andando sem mexer em cabo. Comparamos dois modelos reais vendidos na <a href="https://www.amazon.com.br/dp/B094YR4SLJ" rel="noopener noreferrer nofollow">Amazon Brasil</a> que representam bem essas duas filosofias: o i2GO PRO, com fio e 20.000mAh, e o Geonav com carregamento por indução magnética (compatível com o padrão MagSafe da Apple), de 10.000mAh.</p>
+    <p>Ficar sem bateria no meio do dia é um problema chato de resolver bem: tem gente que quer o power bank com mais carga possível, tem gente que só quer encostar o celular e sair andando sem mexer em cabo. Comparamos dois modelos reais vendidos na <a href="https://www.amazon.com.br/dp/B094YR4SLJ?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a> que representam bem essas duas filosofias: o i2GO PRO, com fio e 20.000mAh, e o Geonav com carregamento por indução magnética (compatível com o padrão MagSafe da Apple), de 10.000mAh.</p>
 
     <h2>Os 2 power banks que comparamos</h2>
     <p>Os dois vêm de marcas conhecidas no varejo brasileiro de eletrônicos, com página de produto oficial e ficha técnica pública, o que facilita confirmar cada especificação antes de decidir.</p>

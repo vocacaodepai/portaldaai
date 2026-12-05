@@ -61,7 +61,7 @@ export const article: Article = {
     ctaLabel: "Ver preço na Amazon",
   },
   content: `
-    <p>Cancelamento de ruído ativo (ANC) costumava ser recurso só de fone acima de R$ 1.000. O <a href="https://www.amazon.com.br/dp/B08Q8C3LHT" rel="noopener noreferrer nofollow">Soundcore Life Q30</a>, da Anker, é hoje um dos fones over-ear mais vendidos da Amazon Brasil nessa faixa de preço, com mais de 50 mil avaliações e nota 4,8 de 5. Usa Bluetooth 5.3, ANC híbrido com três modos e promete até 60 horas de bateria sem o cancelamento ligado. Cruzamos a ficha técnica oficial com o volume de avaliação real de compradores pra entender onde ele entrega e onde decepciona.</p>
+    <p>Cancelamento de ruído ativo (ANC) costumava ser recurso só de fone acima de R$ 1.000. O <a href="https://www.amazon.com.br/dp/B08Q8C3LHT?tag=portaldaai-20" rel="noopener noreferrer nofollow">Soundcore Life Q30</a>, da Anker, é hoje um dos fones over-ear mais vendidos da Amazon Brasil nessa faixa de preço, com mais de 50 mil avaliações e nota 4,8 de 5. Usa Bluetooth 5.3, ANC híbrido com três modos e promete até 60 horas de bateria sem o cancelamento ligado. Cruzamos a ficha técnica oficial com o volume de avaliação real de compradores pra entender onde ele entrega e onde decepciona.</p>
 
     <div class="buy-btn">
       <a href="https://www.amazon.com.br/dp/B08Q8C3LHT?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Soundcore Life Q30 na Amazon agora ↗</a>

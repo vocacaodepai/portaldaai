@@ -21,7 +21,7 @@ export const article: Article = {
     width: 1600,
     height: 900,
     credit: "Fotos oficiais Midea e Electrolux (composição)",
-    creditUrl: "https://www.amazon.com.br/dp/B076HYKFL7",
+    creditUrl: "https://www.amazon.com.br/dp/B076HYKFL7?tag=portaldaai-20",
   },
   kind: "guia",
   author: "Bruno Danello",

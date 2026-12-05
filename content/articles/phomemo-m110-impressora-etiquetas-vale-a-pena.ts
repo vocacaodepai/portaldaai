@@ -60,7 +60,7 @@ export const article: Article = {
     ctaLabel: "Ver preço na Amazon",
   },
   content: `
-    <p>A Phomemo M110 é uma mini impressora de etiquetas térmica, do tamanho de uma caixa de fósforo grande, vendida na <a href="https://www.amazon.com.br/dp/B07YN44WLV" rel="noopener noreferrer nofollow">Amazon Brasil</a> com mais de 1,2 mil avaliações e nota 4,3 de 5. Segundo a <a href="https://phomemo.com/products/m110-label-maker" rel="noopener noreferrer">página oficial da Phomemo</a>, o modelo imprime por bluetooth direto do celular, sem tinta nem cartucho, usando papel térmico adesivo parecido com o de recibo de cartão de crédito.</p>
+    <p>A Phomemo M110 é uma mini impressora de etiquetas térmica, do tamanho de uma caixa de fósforo grande, vendida na <a href="https://www.amazon.com.br/dp/B07YN44WLV?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a> com mais de 1,2 mil avaliações e nota 4,3 de 5. Segundo a <a href="https://phomemo.com/products/m110-label-maker" rel="noopener noreferrer">página oficial da Phomemo</a>, o modelo imprime por bluetooth direto do celular, sem tinta nem cartucho, usando papel térmico adesivo parecido com o de recibo de cartão de crédito.</p>
 
     <div class="buy-btn">
       <a href="https://www.amazon.com.br/dp/B07YN44WLV?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Phomemo M110 na Amazon agora ↗</a>

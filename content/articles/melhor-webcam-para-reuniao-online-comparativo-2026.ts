@@ -36,7 +36,7 @@ export const article: Article = {
       <p>Como Associado da Amazon, o Portal da AI ganha com compras qualificadas feitas pelos links deste comparativo, sem custo adicional para você. Preços mudam com frequência: confira sempre o valor atual na página de cada produto antes de comprar.</p>
     </div>
 
-    <p>Melhor webcam para reunião não é sempre a mais cara: às vezes é só a que resolve o problema que você realmente tem. Colocamos três modelos reais da Logitech à prova na <a href="https://www.amazon.com.br/dp/B01BGBJ8Y0" rel="noopener noreferrer nofollow">Amazon Brasil</a>, para ver onde cada faixa de preço entrega diferença real e onde ela só empurra número de especificação que pouca gente usa no dia a dia de call.</p>
+    <p>Melhor webcam para reunião não é sempre a mais cara: às vezes é só a que resolve o problema que você realmente tem. Colocamos três modelos reais da Logitech à prova na <a href="https://www.amazon.com.br/dp/B01BGBJ8Y0?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>, para ver onde cada faixa de preço entrega diferença real e onde ela só empurra número de especificação que pouca gente usa no dia a dia de call.</p>
 
     <h2>As 3 webcams que comparamos</h2>
     <p>Escolhemos três modelos da mesma marca de propósito: assim a comparação isola o que o preço compra (resolução, obturador, microfone), sem variável de marca cruzando os resultados. Todas vendidas oficialmente na Amazon Brasil, com volume de avaliação relevante.</p>

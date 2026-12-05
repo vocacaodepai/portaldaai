@@ -37,7 +37,7 @@ export const article: Article = {
       <p>Como Associado da Amazon, o Portal da AI ganha com compras qualificadas feitas pelos links deste comparativo, sem custo adicional para você. Preços e voltagem mudam com frequência: confira sempre o valor atual e a versão (110 V, 127 V ou 220 V) na página de cada produto. Este texto é uma análise a partir das fichas técnicas oficiais e das avaliações de compradores, sem teste físico nosso.</p>
     </div>
 
-    <p>A melhor batedeira planetária para a maioria das cozinhas brasileiras é a que combina motor de 700 W ou mais, tigela de 4 litros ou mais e três batedores diferentes, e as três comparadas aqui cumprem isso. A diferença está no material da tigela, no número de batedores, na potência real e no preço. Colocamos lado a lado a <a href="https://www.amazon.com.br/dp/B07WDCZWFW" rel="noopener noreferrer nofollow">Mondial BP-01P-B</a>, a Britânia BBP760P e a Oster OBAT641, todas vendidas na Amazon Brasil.</p>
+    <p>A melhor batedeira planetária para a maioria das cozinhas brasileiras é a que combina motor de 700 W ou mais, tigela de 4 litros ou mais e três batedores diferentes, e as três comparadas aqui cumprem isso. A diferença está no material da tigela, no número de batedores, na potência real e no preço. Colocamos lado a lado a <a href="https://www.amazon.com.br/dp/B07WDCZWFW?tag=portaldaai-20" rel="noopener noreferrer nofollow">Mondial BP-01P-B</a>, a Britânia BBP760P e a Oster OBAT641, todas vendidas na Amazon Brasil.</p>
     <p>Quem faz bolo no domingo, pão caseiro ou doce para vender precisa de motivos concretos para pagar mais, e é isso que a tabela abaixo mostra. Os preços da tabela são faixas aproximadas de mercado e variam por voltagem e vendedor.</p>
 
     <h2>Os 3 modelos lado a lado</h2>

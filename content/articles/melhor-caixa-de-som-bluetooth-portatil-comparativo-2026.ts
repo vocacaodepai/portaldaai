@@ -36,7 +36,7 @@ export const article: Article = {
       <p>Como Associado da Amazon, o Portal da AI ganha com compras qualificadas feitas pelos links deste comparativo, sem custo adicional para você. Preços mudam com frequência: confira sempre o valor atual na página de cada produto antes de comprar.</p>
     </div>
 
-    <p>Caixa de som bluetooth portátil é um dos acessórios que mais varia de preço para uma diferença de uso que nem sempre é óbvia. Comparamos três modelos reais vendidos na <a href="https://www.amazon.com.br/dp/B0CX5C6WP3" rel="noopener noreferrer nofollow">Amazon Brasil</a>: a JBL Go Essential 2, a JBL Go 4 e a Anker Soundcore Select 3, cobrindo uma faixa de preço bem larga entre a mais barata e a mais cara.</p>
+    <p>Caixa de som bluetooth portátil é um dos acessórios que mais varia de preço para uma diferença de uso que nem sempre é óbvia. Comparamos três modelos reais vendidos na <a href="https://www.amazon.com.br/dp/B0CX5C6WP3?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>: a JBL Go Essential 2, a JBL Go 4 e a Anker Soundcore Select 3, cobrindo uma faixa de preço bem larga entre a mais barata e a mais cara.</p>
 
     <h2>As 3 caixas de som que comparamos</h2>
     <p>Escolhemos três produtos de marcas estabelecidas no mercado de áudio portátil, todos com avaliação pública e volume relevante de compradores na Amazon Brasil.</p>

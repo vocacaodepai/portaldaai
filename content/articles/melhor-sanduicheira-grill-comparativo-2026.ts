@@ -36,7 +36,7 @@ export const article: Article = {
       <p>Como Associado da Amazon, o Portal da AI ganha com compras qualificadas feitas pelos links deste comparativo, sem custo adicional para você. Preços mudam com frequência: confira sempre o valor atual na página de cada produto antes de comprar.</p>
     </div>
 
-    <p>Sanduicheira é daqueles eletros que parecem todos iguais até você comparar nota de compradores de verdade. Colocamos lado a lado duas das mais vendidas da <a href="https://www.amazon.com.br/dp/B0CDJ4L7CZ" rel="noopener noreferrer nofollow">Amazon Brasil</a>: a Cadence Click SAN400, com mais de 20 mil avaliações, e a Mondial S-12 Fast Grill & Sandwich, mais barata e também bem avaliada.</p>
+    <p>Sanduicheira é daqueles eletros que parecem todos iguais até você comparar nota de compradores de verdade. Colocamos lado a lado duas das mais vendidas da <a href="https://www.amazon.com.br/dp/B0CDJ4L7CZ?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>: a Cadence Click SAN400, com mais de 20 mil avaliações, e a Mondial S-12 Fast Grill & Sandwich, mais barata e também bem avaliada.</p>
 
     <h2>As 2 sanduicheiras que comparamos</h2>
     <p>As duas têm a mesma potência (750W) e a mesma proposta: grelhar carne, peixe e vegetais de um lado, e prensar sanduíche quente do outro, sem precisar de duas máquinas diferentes na cozinha.</p>

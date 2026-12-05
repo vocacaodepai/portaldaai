@@ -37,7 +37,7 @@ export const article: Article = {
       <p>Como Associado da Amazon, o Portal da AI ganha com compras qualificadas feitas pelos links deste comparativo, sem custo adicional para você. Preços e voltagem mudam com frequência: confira o valor atual e a versão (110 V, 127 V ou 220 V) na página de cada produto. Este texto é uma análise a partir das fichas técnicas e das avaliações de compradores, sem teste físico nosso.</p>
     </div>
 
-    <p>O melhor secador de cabelo para o dia a dia é o de 2.000 W com três temperaturas, bocal concentrador e, de preferência, difusor, porque seca mais rápido e dá mais controle. O compacto de 1.200 W só vale para viagem ou cabelo curto. Comparamos três opções vendidas na <a href="https://www.amazon.com.br/dp/B076HZNP4C" rel="noopener noreferrer nofollow">Amazon Brasil</a>: o Mondial SC-12 Infinity, o Philco PH3700 e o Philips Essential BHC010.</p>
+    <p>O melhor secador de cabelo para o dia a dia é o de 2.000 W com três temperaturas, bocal concentrador e, de preferência, difusor, porque seca mais rápido e dá mais controle. O compacto de 1.200 W só vale para viagem ou cabelo curto. Comparamos três opções vendidas na <a href="https://www.amazon.com.br/dp/B076HZNP4C?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>: o Mondial SC-12 Infinity, o Philco PH3700 e o Philips Essential BHC010.</p>
     <p>Os três têm entre 1.100 e 2.700 avaliações de compradores. Os preços da tabela são faixas de mercado e variam bastante. A pergunta é onde a diferença de preço faz diferença.</p>
 
     <h2>Os 3 secadores lado a lado</h2>

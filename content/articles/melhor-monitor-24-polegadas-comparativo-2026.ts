@@ -21,7 +21,7 @@ export const article: Article = {
     width: 1600,
     height: 900,
     credit: "Fotos oficiais AOC e Samsung (composição)",
-    creditUrl: "https://www.amazon.com.br/dp/B0DCC38VNW",
+    creditUrl: "https://www.amazon.com.br/dp/B0DCC38VNW?tag=portaldaai-20",
   },
   kind: "guia",
   author: "Bruno Danello",
@@ -36,7 +36,7 @@ export const article: Article = {
       <p>Como Associado da Amazon, o Portal da AI ganha com compras qualificadas feitas pelos links deste comparativo, sem custo adicional para você. Preços mudam com frequência: confira sempre o valor atual na página de cada produto antes de comprar.</p>
     </div>
 
-    <p>Monitor de 24 polegadas é o tamanho mais comum para quem monta um <a href="/artigos/como-configurar-primeiro-assistente-de-ia-pessoal">home office com apoio de IA</a>, mas escolher entre marcas parecidas no mesmo preço trava muita gente. Comparamos dois modelos reais vendidos na <a href="https://www.amazon.com.br/dp/B0DCC38VNW" rel="noopener noreferrer nofollow">Amazon Brasil</a> por praticamente o mesmo valor, o AOC 24B35HM2 e o Samsung Essential S3, para mostrar onde cada um se destaca.</p>
+    <p>Monitor de 24 polegadas é o tamanho mais comum para quem monta um <a href="/artigos/como-configurar-primeiro-assistente-de-ia-pessoal">home office com apoio de IA</a>, mas escolher entre marcas parecidas no mesmo preço trava muita gente. Comparamos dois modelos reais vendidos na <a href="https://www.amazon.com.br/dp/B0DCC38VNW?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a> por praticamente o mesmo valor, o AOC 24B35HM2 e o Samsung Essential S3, para mostrar onde cada um se destaca.</p>
 
     <h2>Os 2 monitores que comparamos</h2>
     <p>Os dois são monitores de entrada voltados para trabalho e uso misto (planilha, navegação, algum jogo casual), não monitores gamer de ponta. A escolha não foi por acaso: são os modelos de 24 polegadas mais avaliados de cada marca na faixa de entrada.</p>

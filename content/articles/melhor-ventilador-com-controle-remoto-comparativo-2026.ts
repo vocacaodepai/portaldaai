@@ -36,7 +36,7 @@ export const article: Article = {
       <p>Como Associado da Amazon, o Portal da AI ganha com compras qualificadas feitas pelos links deste comparativo, sem custo adicional para você. Preços mudam com frequência: confira sempre o valor atual na página de cada produto antes de comprar.</p>
     </div>
 
-    <p>Dia de calor sem ar-condicionado em casa costuma resolver com ventilador, mas o formato certo (mesa, coluna ou torre) muda bastante a experiência. Comparamos três modelos reais vendidos na <a href="https://www.amazon.com.br/WAP-AIR-SILENCE-Ventilador-Velocidades/dp/B0BT524YQB" rel="noopener noreferrer nofollow">Amazon Brasil</a>: o WAP Air Silence (torre), o Mallory Max Control (coluna) e o Mondial VSP-30 (mesa).</p>
+    <p>Dia de calor sem ar-condicionado em casa costuma resolver com ventilador, mas o formato certo (mesa, coluna ou torre) muda bastante a experiência. Comparamos três modelos reais vendidos na <a href="https://www.amazon.com.br/WAP-AIR-SILENCE-Ventilador-Velocidades/dp/B0BT524YQB?tag=portaldaai-20" rel="noopener noreferrer nofollow">Amazon Brasil</a>: o WAP Air Silence (torre), o Mallory Max Control (coluna) e o Mondial VSP-30 (mesa).</p>
 
     <h2>Os 3 ventiladores que comparamos</h2>
     <p>Em vez de comparar três modelos do mesmo formato, escolhemos de propósito um de cada tipo mais vendido no Brasil, porque a dúvida mais comum de quem compra ventilador não é "qual marca", é "mesa, coluna ou torre".</p>
