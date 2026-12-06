@@ -10,9 +10,18 @@ export const item: NewsItem = {
   sourceUrl: "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
   date: "2026-12-04",
   publishedAt: "2026-12-04T08:23:00-03:00",
+  updatedAt: "2026-12-06T08:25:00-03:00",
   topic: "seguranca",
   imageQuery: "National Security Agency headquarters Fort Meade",
   content: `
+    <h2>Atualização (08:25)</h2>
+
+    <p>OpenAI e Anthropic divulgaram um comunicado conjunto dizendo que vão acelerar a migração dos próprios sistemas para criptografia resistente a computadores quânticos. A meta, que antes falava em "vários anos", passa a ser o primeiro semestre de 2027, com os sistemas mais críticos terminando antes. A informação é da <a href="https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems" target="_blank" rel="noopener noreferrer nofollow">Al Jazeera, com material da AP e da Reuters</a>, publicada neste domingo (6). A matéria diz que o comunicado saiu no sábado.</p>
+
+    <p>Segundo a reportagem, as empresas afirmam ter achado fraquezas na criptografia atual "nos últimos meses", ao testar modelos de IA, e dizem ter reportado o caso ao governo americano. Elas repetem que as falhas não são ameaça imediata ao público. Entre as medidas citadas estão acelerar salvaguardas nos modelos comerciais e internos, restringir o acesso a pesquisa criptográfica, reforçar a segurança dos modelos mais avançados e não divulgar os métodos usados para achar as fraquezas.</p>
+
+    <p>O que continua em aberto: o texto não detalha quais fraquezas são essas, quais sistemas afetam nem quais modelos foram usados, e não há verificação independente. A reportagem também não traz o comunicado original, então os termos exatos valem ser conferidos nos canais das empresas. O restante da matéria abaixo é o texto original de 4 de dezembro.</p>
+
     <p>O governo dos Estados Unidos e algumas das maiores empresas de tecnologia do mundo passaram a pedir a mesma coisa nesta semana: pressa para trocar a criptografia que protege a internet. O motivo declarado são avanços recentes da inteligência artificial que afetam a segurança de parte dos métodos usados hoje.</p>
 
     <p>Não é aviso de que sua conta foi quebrada. A avaliação oficial é de que não existe ameaça imediata e generalizada. Mesmo assim, o tom subiu o bastante para uma empresa que opera uma fatia importante da web antecipar em dois anos o próprio cronograma.</p>
