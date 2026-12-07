@@ -88,7 +88,7 @@ export const article: Article = {
 
     <pre><code>Escreva uma mensagem curta e simpática para clientes antigos avisando que a minha loja mudou de endereço, onde ver os produtos agora e como pedir personalização. Sem pressão, sem promessa de desconto e com opção de parar de receber mensagens.</code></pre>
 
-    <p>Para organizar o catálogo em lote, o serviço descrito em <a href="/artigos/cadastro-de-produtos-para-loja-virtual-com-ia-servico-pacote-e-preco">cadastro de produtos para loja virtual com IA</a> mostra a lógica de planilha. E para vender sob encomenda pelo celular, o guia do <a href="/artigos/whatsapp-business-para-pequeno-negocio-catalogo-etiquetas-e-respostas">WhatsApp Business</a> traz catálogo, etiquetas e respostas rápidas.</p>
+    <p>Para organizar o catálogo em lote, o serviço descrito em <a href="/artigos/cadastro-de-produtos-para-loja-virtual-com-ia-servico-pacote-e-preco">cadastro de produtos para loja virtual com IA</a> mostra a lógica de planilha. E para vender sob encomenda pelo celular, o guia do <a href="/artigos/whatsapp-business-para-pequeno-negocio-catalogo-etiquetas-e-respostas">WhatsApp Business</a> traz catálogo, etiquetas e respostas rápidas. Quem trabalha com personalizado de época pode ver o recorte de <a href="/artigos/etiquetas-escolares-personalizadas-como-vender-com-ia-material-preco-e-prazo">etiquetas escolares personalizadas</a>, com material, preço e prazo.</p>
 
     <h2>Recuperar a prova social e a base de clientes</h2>
 
