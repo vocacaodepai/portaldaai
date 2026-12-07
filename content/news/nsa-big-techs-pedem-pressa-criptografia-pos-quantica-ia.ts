@@ -6,15 +6,31 @@ export const item: NewsItem = {
   summary:
     "Governo dos EUA e gigantes como OpenAI, Google e Anthropic pedem migração rápida para a criptografia pós-quântica. Veja o que muda para você agora.",
   author: "Bruno Danello",
-  sourceName: "CISA, Anthropic, CIRG, Cloudflare, NBC News, LBC",
+  sourceName: "CISA, Anthropic, CIRG, Cloudflare, NBC News, LBC, Euronews, Metacurity",
   sourceUrl: "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
   date: "2026-12-04",
   publishedAt: "2026-12-04T08:23:00-03:00",
-  updatedAt: "2026-12-06T08:25:00-03:00",
+  updatedAt: "2026-12-07T16:45:00-03:00",
   topic: "seguranca",
   imageQuery: "National Security Agency headquarters Fort Meade",
   content: `
-    <h2>Atualização (08:25)</h2>
+    <h2>Atualização (16:45)</h2>
+
+    <p>O caso ganhou um novo capítulo neste domingo (6) e nesta segunda (7): os dois chefes das empresas falaram em público sobre o papel do governo americano. Segundo a <a href="https://pt.euronews.com/2026/12/07/estados-unidos-reforca-controlo-governamental-sobre-riscos-de-ia-na-encriptacao" target="_blank" rel="noopener noreferrer nofollow">Euronews</a>, Sam Altman, da OpenAI, disse no podcast The a16z Show que o governo dos Estados Unidos quer supervisionar o trabalho das grandes empresas de IA em criptografia. Para ele, isso pede "um novo nível de proximidade" entre governo e empresas. Altman também afirmou não conhecer nenhuma crise imediata e prevê uma mudança difícil. Ele espera que modelos bons em matemática encontrem falhas sérias nos sistemas atuais.</p>
+
+    <p>Dario Amodei, da Anthropic, escreveu na rede X que a empresa não deve pausar o desenvolvimento por conta própria, e que a indústria americana de IA também não. Segundo a mesma reportagem, ele defende tentar uma pausa global e verificável, se a China participar, mas vê a chance como muito baixa. Para ele, uma desaceleração global, com controle de exportação de chips e mais segurança nos laboratórios, é um caminho mais realista.</p>
+
+    <p>Outros fatos do fim de semana, com a fonte de cada um:</p>
+
+    <ul>
+      <li>As duas empresas dizem, segundo a <a href="https://thearabianpost.com/openai-and-anthropic-disclose-internet-cryptography-vulnerabilities/" target="_blank" rel="noopener noreferrer nofollow">Arabian Post</a>, que as fragilidades estão na própria matemática, e não em erro de programa. Elas não revelaram quais algoritmos são afetados nem o método usado, e o acesso aos resultados é restrito.</li>
+      <li>O Google informou, na quinta-feira (3), que o Chrome deixará de confiar em chaves de autoridades certificadoras ECDSA P-256 a partir de 15 de março de 2027. A Arabian Post diz que o Google não ligou a decisão às descobertas das empresas. A Electronic Frontier Foundation avisou que o Certbot trocará a curva padrão de P-256 para P-384.</li>
+      <li>O Centro Nacional de Cibersegurança do Reino Unido afirmou que a pesquisa da Anthropic sobre reticulados não enfraquece os padrões ML-KEM e ML-DSA. O diretor de tecnologia do órgão, Ollie Whitehouse, disse que o ataque teórico exigiria recursos muito acima do que qualquer computador realista teria.</li>
+    </ul>
+
+    <p>O que continua sem confirmação: a Euronews cita notícias de que responsáveis dos serviços de inteligência americanos teriam pedido a suspensão de trabalhos de criptografia com IA, sem identificar a fonte. A <a href="https://www.metacurity.com/a-short-guide-to-what-happened-in-ai-and-cryptography-over-the-weekend/" target="_blank" rel="noopener noreferrer nofollow">Metacurity</a> trata como rumor a ideia de que a Anthropic teria quebrado o RSA e diz que segue sem resposta quais sistemas são afetados e quão prático seria um ataque.</p>
+
+    <h2>Atualização (08:25, domingo)</h2>
 
     <p>OpenAI e Anthropic divulgaram um comunicado conjunto dizendo que vão acelerar a migração dos próprios sistemas para criptografia resistente a computadores quânticos. A meta, que antes falava em "vários anos", passa a ser o primeiro semestre de 2027, com os sistemas mais críticos terminando antes. A informação é da <a href="https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems" target="_blank" rel="noopener noreferrer nofollow">Al Jazeera, com material da AP e da Reuters</a>, publicada neste domingo (6). A matéria diz que o comunicado saiu no sábado.</p>
 
