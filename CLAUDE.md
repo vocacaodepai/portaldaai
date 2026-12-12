@@ -238,9 +238,10 @@ trechos e invenção.
 
 ## Merge automático
 
-Toda PR criada pelas rotinas e pelo Claude é mesclada por squash assim que a
-Vercel fica Ready, sem pedir aprovação (autorização permanente do dono).
-Rate limit da Vercel: não mesclar, relatar.
+Toda PR criada pelas rotinas e pelo Claude é feita contra a `main` e mesclada por
+squash assim que `npm run check:content` e `npm run lint` passam, sem pedir
+aprovação (autorização permanente do dono). A publicação é feita pelo servidor
+(seção Deploy).
 
 ## Imagens de produto (categoria AI Indica)
 
@@ -467,9 +468,7 @@ chave de busca por extenso; o `title` do card não precisa.
 
 ## Deploy
 
-O deploy de produção do Portal da AI é feito sempre pela Vercel (projeto
-`portaldaai`, time `portal-da-ai`), com deploy automático a cada push na
-branch `claude/portal-ai-blog-iujjht` (produção). Domínio principal:
+O site é publicado a partir da branch `main`, no VPS (KVM 4): o atualizador busca `origin/main` a cada 10 minutos, compila e troca a versão no ar; se o build falhar, o site atual continua. Domínio principal:
 `www.portaldaai.com.br` (com `portaldaai.com.br` redirecionando para ele).
 O workflow do GitHub Pages (`.github/workflows/deploy-gh-pages.yml`) segue
 existindo só como preview auxiliar, não é mais o deploy de referência.

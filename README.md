@@ -11,7 +11,7 @@ automáticas com revisão editorial, preparado para o Google AdSense.
 - Tailwind CSS 4 com tokens de design em `app/globals.css` (tema claro/escuro automático)
 - Conteúdo em arquivos TypeScript (`content/`), sem banco de dados
 - Capas via Pexels (principal) e Pixabay (segunda opção), com fallback ilustrado
-- Hospedagem e deploy na Vercel; Vercel Web Analytics (sem cookies)
+- Hospedagem em servidor próprio (VPS), publicado a partir da `main`
 
 ## Rodando localmente
 
@@ -34,7 +34,7 @@ Acesse `http://localhost:3000`.
 | `npm run content:new -- artigo <slug> <categoria>` | Cria o esqueleto de um artigo com data de hoje (America/Sao_Paulo) e seed sequencial |
 | `npm run content:new -- noticia <slug>` | Cria o esqueleto de uma notícia |
 | `npm run lint` | ESLint + `check:content` |
-| `npm run build` | Build de produção (Vercel). Roda `check:content` antes |
+| `npm run build` | Build de produção. Roda `check:content` antes |
 | `npm run build:gh-pages` | Build estático para o GitHub Pages (só preview manual) |
 
 ## Estrutura de conteúdo
@@ -67,7 +67,7 @@ Para publicar um artigo:
    `on*`/`style`, `<script>`, data futura, slug diferente do nome do arquivo e,
    para artigos novos, menos de 900 palavras, menos de 10 links internos ou
    ausência de keyPoints/FAQ.
-4. Commit e push na branch de produção. A Vercel faz o deploy.
+4. PR contra a `main`. O servidor publica a `main` em até 10 minutos.
 
 Categorias válidas: `iniciantes`, `monetizacao`, `negocios`, `ferramentas`,
 `carreira`, `futuro`. O padrão editorial completo está publicado em
@@ -93,8 +93,8 @@ próprio e Open Graph. JSON-LD sempre via `safeJsonLd` (`lib/seo.ts`).
 
 ## Variáveis de ambiente
 
-Copie `.env.example` para `.env.local`. Na Vercel, cadastre em
-Settings > Environment Variables (Production).
+Copie `.env.example` para `.env.local`. No servidor, cadastre em
+`site/runtime.env` (modo 600).
 
 | Variável | Uso |
 | --- | --- |
@@ -122,7 +122,7 @@ consentimento, robots, sitemap, canonical por página); o que falta é o ID.
    URLs está indexada. Confirme que `contato@portaldaai.com.br` recebe e-mail.
 2. **Crie a conta** no AdSense com o domínio `portaldaai.com.br` (o AdSense
    normaliza o `www`). Anote o ID do publisher, formato `ca-pub-XXXXXXXXXXXXXXXX`.
-3. **Cadastre `NEXT_PUBLIC_ADSENSE_CLIENT`** na Vercel (Production) com esse ID
+3. **Cadastre `NEXT_PUBLIC_ADSENSE_CLIENT`** em `site/runtime.env` do servidor com esse ID
    e faça um redeploy. Com isso o site passa a: emitir a meta
    `google-adsense-account` em todas as páginas, mostrar o aviso de cookies
    (LGPD) e carregar o script `adsbygoogle.js` só depois da escolha do
@@ -146,7 +146,7 @@ consentimento, robots, sitemap, canonical por página); o que falta é o ID.
    unidades (display horizontal, retângulo, in-article e âncora) e cadastre
    os IDs numéricos nas variáveis `NEXT_PUBLIC_ADSENSE_SLOT_*`. Cada formato só
    aparece quando o seu ID existir.
-7. **Primeira semana com anúncios**: defina `CSP_REPORT_ONLY=true` na Vercel e
+7. **Primeira semana com anúncios**: defina `CSP_REPORT_ONLY=true` no servidor e
    acompanhe o console do navegador; se algum domínio do Google for bloqueado,
    adicione à lista `googleAds` em `next.config.ts`. Depois remova a variável
    para a CSP voltar ao modo bloqueante.
@@ -158,14 +158,12 @@ in-article em notícias curtas, sidebar de anúncio não sticky.
 
 ## Deploy
 
-O deploy de produção é feito pela Vercel (projeto `portaldaai`, time
-`portal-da-ai`), automático a cada push na branch de produção
-(`claude/portal-ai-blog-iujjht`). Domínio principal `www.portaldaai.com.br`;
+O site é publicado a partir da branch `main`, no VPS (KVM 4): o atualizador busca `origin/main` a cada 10 minutos, compila e troca a versão no ar; se o build falhar, o site atual continua. Domínio principal `www.portaldaai.com.br`;
 `portaldaai.com.br` redireciona para ele. `site.url` em `lib/articles.ts` usa
 o `www`, e dele derivam canonical, sitemap, robots, OG e JSON-LD.
 
 `next.config.ts` aplica cabeçalhos de segurança (CSP compatível com AdSense,
-HSTS, nosniff, Referrer-Policy, Permissions-Policy) no deploy da Vercel.
+HSTS, nosniff, Referrer-Policy, Permissions-Policy).
 
 O workflow `.github/workflows/deploy-gh-pages.yml` (GitHub Pages) é só um
 preview auxiliar, disparado manualmente (`workflow_dispatch`), com export

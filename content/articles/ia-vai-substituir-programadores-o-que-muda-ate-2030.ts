@@ -103,7 +103,7 @@ export const article: Article = {
     <p>Esse passo extra custa poucos minutos e evita boa parte dos problemas que a pesquisa do Stack Overflow descreve como "quase certo, mas não certo". Quem já usa IA para outras tarefas do dia a dia encontra ideias parecidas no <a href="/artigos/prompt-engineering-como-escrever-comandos-que-funcionam">guia de prompt engineering</a>.</p>
 
     <h2>Como se preparar para o mercado até 2030</h2>
-    <p>A profissão de 2030 vai valorizar quem sabe fazer perguntas melhores para a IA e julgar as respostas, não quem digita mais rápido. Isso vale tanto para quem já programa quanto para quem está pensando em <a href="/artigos/como-migrar-de-carreira-para-area-de-ia">migrar de carreira para a área de IA</a>. Alguns passos concretos ajudam a se posicionar:</p>
+    <p>A profissão de 2030 vai valorizar quem sabe fazer perguntas melhores para a IA e julgar as respostas, não quem digita mais rápido. Isso vale tanto para quem já programa quanto para quem está pensando em <a href="/artigos/como-migrar-de-carreira-para-area-de-ia">migrar de carreira para a área de IA</a>. Quem usa o Claude Code pode acompanhar os guias técnicos que a Anthropic reuniu no <a href="/noticias/anthropic-lanca-claude-dev-hub-desenvolvedores">claude.dev, o hub para desenvolvedores</a>. Alguns passos concretos ajudam a se posicionar:</p>
     <ul class="checklist">
       <li>Aprender a revisar e testar código gerado por IA, não só escrever do zero</li>
       <li>Estudar arquitetura de sistemas, segurança e banco de dados, áreas em que a IA ainda erra mais</li>
