@@ -7,7 +7,7 @@ NUNCA deve ser usado: ele não existe no tipo `Article`).
 
 ## Ambiente
 - Trabalhe sempre num clone próprio e isolado em `/tmp` (ex.:
-  `git clone --branch claude/portal-ai-blog-iujjht https://github.com/vocacaodepai/portaldaai.git /tmp/<rotina>-$(date +%s)`),
+  `git clone --branch main https://github.com/vocacaodepai/portaldaai.git /tmp/<rotina>-$(date +%s)`),
   nunca em `/home/user/portaldaai`. Apague só o seu clone no fim, com o
   caminho literal. Nunca apague clones de outras rotinas.
 - Não crie lembretes, tarefas agendadas nem triggers.
@@ -25,11 +25,10 @@ NUNCA deve ser usado: ele não existe no tipo `Article`).
 ## Git e publicação
 - Commit em português, sem citar modelo ou IA no texto, terminando com as
   linhas de atribuição da sessão.
-- Push de uma branch própria, PR para `claude/portal-ai-blog-iujjht` (corpo
-  termina com a linha "Generated with Claude Code" e a URL da sessão).
-- Espere a Vercel ficar Ready (status do commit "Deployment has completed")
-  e mescle por squash com `expectedHeadSha` de 40 caracteres. Se vier
-  "Deployment rate limited", não mescle: relate a PR aberta.
+- Push de uma branch própria, PR para `main` (corpo termina com a linha
+  "Generated with Claude Code" e a URL da sessão).
+- Com a validação ok, mescle por squash com `expectedHeadSha` de 40
+  caracteres. O servidor publica a `main` sozinho em até 10 minutos.
 - Conflito em `content/*/index.ts` ou `lib/types.ts`: merge da base, mantenha
   os dois lados e rode `npm run check:content` para regenerar.
 
