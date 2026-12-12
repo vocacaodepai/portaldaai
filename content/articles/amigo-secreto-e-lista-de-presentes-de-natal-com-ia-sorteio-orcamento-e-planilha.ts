@@ -11,7 +11,8 @@ export const article: Article = {
   category: "iniciantes",
   articleSubcategory: "apps-e-tarefas",
   date: "2026-11-04",
-  readTime: 6,
+  updated: "2026-12-12",
+  readTime: 7,
   imageQuery: "christmas gift list notebook wrapping paper",
   seed: 1118,
   kind: "guia",
@@ -102,7 +103,15 @@ Não invente marcas ou modelos específicos.</code></pre>
       <li>Guarde notas e comprovantes numa pasta só, para facilitar uma eventual troca.</li>
     </ul>
 
-    <p>Se for aproveitar a Black Friday para adiantar presentes, o guia de <a href="/artigos/comprar-na-black-friday-comparar-precos-evitar-golpe-e-arrependimento">comprar na Black Friday sem cair em golpe</a> complementa esta lista.</p>
+    <p>Para comparar preços e reconhecer loja falsa, o guia de <a href="/artigos/comprar-na-black-friday-comparar-precos-evitar-golpe-e-arrependimento">compra online sem cair em golpe</a> foi feito para a Black Friday, e os cuidados valem também para o Natal.</p>
+
+    <h2>Amigo secreto e presentes de Natal em cima da hora</h2>
+
+    <p>Quem monta a lista a partir de 12 de dezembro tem menos folga para o frete. Antes de pagar uma compra pela internet, leia o prazo de entrega na tela de fechamento do pedido e guarde uma captura. Se o prazo não couber, escolha retirar na loja ou comprar presencialmente.</p>
+
+    <p>E se o pedido não chegar no prazo prometido? O artigo 35 do <a href="https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm" target="_blank" rel="noopener noreferrer">Código de Defesa do Consumidor</a> trata do fornecedor que não cumpre a oferta. Você pode exigir a entrega como foi anunciada, aceitar um produto equivalente ou cancelar a compra, com devolução corrigida do que pagou e direito a perdas e danos.</p>
+
+    <p>No orçamento, lembre que a segunda parcela do 13º tem prazo até 20 de dezembro, um domingo em 2026, então conte com sexta, dia 18. Compre logo o que depende de frete e deixe para depois do depósito o que dá para levar na mão.</p>
 
     <h2>Erros comuns</h2>
 
@@ -134,6 +143,11 @@ Não invente marcas ou modelos específicos.</code></pre>
       question: "A loja é obrigada a trocar presente que não serviu?",
       answer:
         "Não, segundo o Procon-SP, a menos que a loja tenha oferecido a troca na compra ou que o produto tenha defeito. Peça que a condição de troca seja anotada na nota. Compras pela internet podem ser canceladas em até 7 dias.",
+    },
+    {
+      question: "O que fazer se o presente comprado pela internet não chegar no prazo?",
+      answer:
+        "Guarde o anúncio com o prazo e o comprovante e cobre a loja por escrito. Pelo artigo 35 do Código de Defesa do Consumidor, você pode exigir a entrega, aceitar um produto equivalente ou cancelar a compra com devolução corrigida do valor pago e direito a perdas e danos.",
     },
   ],
   quiz: [

@@ -71,7 +71,7 @@ export const article: Article = {
 
     <pre><code>Escreva uma mensagem de despedida para clientes que não compram há mais de um ano. Pergunte se querem continuar recebendo novidades da loja [nome], explique em uma frase o que enviamos (no máximo 2 mensagens por mês) e diga que, sem resposta, não vamos mais entrar em contato. Máximo de 45 palavras.</code></pre>
 
-    <p>Releia sempre antes de enviar e tire qualquer frase que você não diria. Se a loja já faz acompanhamento depois da compra, o texto sobre <a href="/artigos/pos-venda-com-ia-mensagem-de-acompanhamento-e-pedido-de-avaliacao">pós-venda com IA</a> mostra tons que combinam com a reativação, e o <a href="/artigos/whatsapp-business-para-pequeno-negocio-catalogo-etiquetas-e-respostas">guia do WhatsApp Business</a> ensina a usar etiquetas para marcar cada grupo.</p>
+    <p>Releia sempre antes de enviar e tire qualquer frase que você não diria. Se a loja já faz acompanhamento depois da compra, o texto sobre <a href="/artigos/pos-venda-com-ia-mensagem-de-acompanhamento-e-pedido-de-avaliacao">pós-venda com IA</a> mostra tons que combinam com a reativação, e o <a href="/artigos/whatsapp-business-para-pequeno-negocio-catalogo-etiquetas-e-respostas">guia do WhatsApp Business</a> ensina a usar etiquetas para marcar cada grupo. Em dezembro, um <a href="/artigos/mensagens-e-cartoes-de-fim-de-ano-para-empresas-como-servico-pacote-preco-e-cuidados">kit de mensagens e cartões de fim de ano</a> ajuda a puxar a conversa com um agradecimento, sem oferta.</p>
 
     <h2>Passo 4: a oferta precisa caber na margem</h2>
 

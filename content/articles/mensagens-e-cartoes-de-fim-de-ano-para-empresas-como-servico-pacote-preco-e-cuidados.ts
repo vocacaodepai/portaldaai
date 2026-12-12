@@ -11,7 +11,7 @@ export const article: Article = {
   category: "monetizacao",
   articleSubcategory: "freelance-servicos",
   date: "2026-11-04",
-  updated: "2026-11-08",
+  updated: "2026-12-12",
   readTime: 8,
   imageQuery: "greeting cards desk small business owner",
   seed: 1119,
@@ -101,12 +101,14 @@ Não invente fatos, prêmios ou números.</code></pre>
 
     <p>Para o seu serviço, isso vira uma linha no orçamento: pergunte ao cliente como ele envia. Se for pela API, peça que ele confira no painel da ferramenta o valor por mensagem de marketing para o Brasil e multiplique pelo número de contatos que autorizaram receber. Uma lista de 800 clientes vira 800 mensagens cobradas, e o envio fica por conta e risco da conta dele, não da sua.</p>
 
-    <h3>Cronograma sugerido para dezembro</h3>
+    <h3>Cronograma curto para quem começa agora (a partir de 12/12)</h3>
+
+    <p>Com o mês já andando, ofereça o pacote básico e deixe o completo para o cliente que consegue aprovar em um dia. Depois do dia 22, troque a proposta por um agradecimento de Ano-Novo ou de começo de janeiro.</p>
 
     <ol>
-      <li><strong>Até 5/12:</strong> briefing, aprovação do tom e da arte.</li>
-      <li><strong>Até 10/12:</strong> textos finais, versões curtas e aviso de horário especial aprovados.</li>
-      <li><strong>Entre 15 e 20/12:</strong> envio do agradecimento, antes da correria da última semana.</li>
+      <li><strong>Até terça, 15/12:</strong> briefing, aprovação do tom e da arte.</li>
+      <li><strong>Até quinta, 17/12:</strong> textos finais, versões curtas e aviso de horário especial aprovados.</li>
+      <li><strong>Entre 18 e 22/12:</strong> envio do agradecimento, antes da véspera.</li>
       <li><strong>Até 23/12:</strong> aviso de horário de 24, 25, 31 e 1º publicado nas redes e no perfil do Google.</li>
       <li><strong>Primeira semana de janeiro:</strong> relatório simples (quantos receberam, quantas respostas) e proposta para o ano.</li>
     </ol>
