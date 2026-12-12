@@ -97,7 +97,7 @@ export const article: Article = {
 
     <h2>Datas fortes do fim de ano sem exagerar</h2>
 
-    <p>Novembro e dezembro concentram campanhas. Se você tem promoção, combine a mensagem com um plano de preço e estoque, como mostram os guias de <a href="/artigos/black-friday-2026-desconto-sem-prejuizo-para-pequeno-negocio">Black Friday sem prejuízo</a> e de <a href="/artigos/natal-2026-como-planejar-estoque-promocoes-e-campanhas-com-ia-na-loja">Natal 2026 com IA</a>. Avise a lista com antecedência, uma vez, e deixe a segunda mensagem para quem demonstrou interesse.</p>
+    <p>Novembro e dezembro concentram campanhas. Se você tem promoção, combine a mensagem com um plano de preço e estoque, como mostram os guias de <a href="/artigos/black-friday-2026-desconto-sem-prejuizo-para-pequeno-negocio">Black Friday sem prejuízo</a> e de <a href="/artigos/natal-2026-como-planejar-estoque-promocoes-e-campanhas-com-ia-na-loja">Natal 2026 com IA</a>. Avise a lista com antecedência, uma vez, e deixe a segunda mensagem para quem demonstrou interesse. Quem escreve esse tipo de texto para outros negócios pode montar um <a href="/artigos/mensagens-e-cartoes-de-fim-de-ano-para-empresas-como-servico-pacote-preco-e-cuidados">kit de mensagens de fim de ano para empresas</a>.</p>
 
     <p>Também vale lembrar que o ecossistema muda. Nossa notícia sobre a <a href="/noticias/whatsapp-business-cobranca-mensagens-ia-outubro-2026">cobrança de mensagens no WhatsApp Business</a> mostra que o custo de uso da API vem sendo revisto, o que pesa para quem automatiza envios. Para quem fica no aplicativo comum, o cuidado principal continua sendo consentimento e relevância.</p>
 
