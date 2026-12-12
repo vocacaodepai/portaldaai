@@ -437,6 +437,9 @@ export const productSubcategories = [
   { slug: "cafeteira-espresso", label: "Cafeteira Espresso", category: "cozinha" },
   { slug: "cadeira-escritorio", label: "Cadeira de Escritório", category: "escritorio" },
   { slug: "colchao-inflavel", label: "Colchão Inflável", category: "viagem" },
+  { slug: "organizador-geladeira", label: "Organizador de Geladeira", category: "cozinha" },
+  { slug: "protetor-labial", label: "Protetor Labial", category: "saude-bem-estar" },
+  { slug: "toalha-secagem-automotiva", label: "Toalha de Secagem Automotiva", category: "automotivo" },
 ] as const;
 
 export type ProductSubcategory = (typeof productSubcategories)[number]["slug"];
