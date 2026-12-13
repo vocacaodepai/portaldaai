@@ -5,28 +5,44 @@ export const article: Article = {
   title: "Planejamento 2027 para pequeno negócio: metas e orçamento com IA",
   seoTitle: "Planejamento 2027 do pequeno negócio com IA",
   excerpt:
-    "Monte o planejamento de 2027 do seu negócio em uma tarde: diagnóstico, SWOT, metas SMART, orçamento em três cenários e calendário de revisões, com prompts de IA.",
+    "Planejamento 2027 em uma tarde: salário mínimo de R$ 1.743, teto do MEI de R$ 110 mil, feriados, metas SMART e orçamento em três cenários com IA.",
   metaDescription:
-    "Planejamento 2027 para pequeno negócio com IA: diagnóstico, SWOT, metas SMART, orçamento em três cenários, calendário trimestral e prompts prontos para usar hoje.",
+    "Planejamento 2027 para pequeno negócio com IA: salário mínimo de R$ 1.743, teto do MEI, feriados do ano, metas SMART e orçamento em três cenários.",
   category: "negocios",
   articleSubcategory: "lancamento-e-estrategia",
   date: "2026-10-22",
-  readTime: 6,
+  updated: "2026-12-13",
+  readTime: 8,
   imageQuery: "small business owner planning calendar notebook",
   seed: 536,
   kind: "guia",
   author: "Bruno Danello",
   keyPoints: [
-    "Planejar 2027 em outubro dá tempo de olhar o ano que passa, definir poucas metas SMART e montar um orçamento com cenários antes da correria do fim de ano.",
+    "Antes de montar o orçamento de 2027, atualize o salário mínimo (R$ 1.743), o teto do MEI (R$ 110 mil) e os feriados que caem em dia útil.",
     "A IA ajuda a organizar dados, apontar pontos fortes e fracos e simular cenários, mas as decisões e os números reais continuam sendo do dono do negócio.",
     "Um plano curto, com no máximo três metas, uma revisão por trimestre e um orçamento conservador vale mais do que um documento longo que ninguém abre.",
   ],
   content: `
     <p>Para fazer o planejamento de 2027 de um pequeno negócio, siga cinco passos: diagnostique 2026 com números reais, mapeie forças e fraquezas, escolha até três metas SMART, monte um orçamento com três cenários e marque revisões a cada trimestre. A IA acelera a organização, mas quem decide é você.</p>
-    <p>Outubro é um bom momento para isso. Ainda dá para corrigir o rumo do último trimestre, e o planejamento fica pronto antes de a Black Friday e o Natal consumirem a agenda. Neste guia você encontra o roteiro, um exemplo com números, prompts para usar com o assistente de IA e a lista de erros que fazem o plano morrer na gaveta. Os conceitos de metas e diagnóstico seguem materiais do Sebrae.</p>
+    <p>Dezembro ainda é um bom momento, porque os números de 2026 estão quase fechados e alguns valores de 2027 já são conhecidos. Neste guia você encontra o roteiro, um exemplo com números, prompts para o assistente de IA e os erros que fazem o plano morrer na gaveta. Os conceitos de metas e diagnóstico seguem materiais do Sebrae.</p>
 
-    <h2>Por que planejar em outubro e não em janeiro</h2>
-    <p>Em janeiro, o dono de negócio costuma estar cansado e ocupado com as vendas de início de ano. Planejar em outubro tem três vantagens: você ainda tem os números frescos de 2026, consegue testar uma hipótese no fim do ano e entra em janeiro executando, não pensando. Segundo o <a href="https://www.sebrae-sc.com.br/blog/planejamento-estrategico-pequenas-empresas" target="_blank" rel="noopener noreferrer">blog do Sebrae de Santa Catarina</a>, o planejamento estratégico ajuda a consolidar e a crescer o negócio, definindo metas, ações e pontos fortes e fracos.</p>
+    <h2>Números de 2027 para colocar no orçamento</h2>
+    <p>Comece pelos valores que mudam em 1º de janeiro. O salário mínimo passa de R$ 1.621 para R$ 1.743, valor <a href="https://www.infomoney.com.br/brasil/governo-confirma-salario-minimo-de-r-1-743-em-2027-veja-o-que-muda-com-o-novo-piso/" target="_blank" rel="noopener noreferrer">confirmado pelo Ministério do Planejamento em 11 de dezembro, segundo o InfoMoney</a>. A oficialização depende de um decreto, que a <a href="https://exame.com/brasil/salario-minimo-em-2027-tera-alta-de-r-122-com-inpc-de-novembro-entenda-o-valor/" target="_blank" rel="noopener noreferrer">Exame</a> espera no Diário Oficial até o fim do mês.</p>
+    <table>
+      <thead>
+        <tr><th>Item</th><th>Valor para 2027</th><th>Onde mexe no plano</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Salário mínimo</td><td>R$ 1.743</td><td>Folha, piso de quem não tem piso de categoria e pró-labore calculado pelo mínimo</td></tr>
+        <tr><td>INSS no DAS do MEI (5% do mínimo)</td><td>R$ 87,15, mais R$ 1 de ICMS e/ou R$ 5 de ISS</td><td>Custo fixo mensal</td></tr>
+        <tr><td>Teto de faturamento do MEI</td><td>R$ 110 mil no ano</td><td>Cenário otimista e decisão de migrar de regime</td></tr>
+        <tr><td>Empregados do MEI</td><td>Até 2</td><td>Plano de contratação</td></tr>
+      </tbody>
+    </table>
+    <p>O valor do DAS é uma conta nossa com a <a href="https://www8.receita.fazenda.gov.br/simplesnacional/noticias/NoticiaCompleta.aspx?id=c3b2044c-ff97-432a-b33c-ecf2a3df6dc3" target="_blank" rel="noopener noreferrer">regra de 5% que a Receita aplicou em 2026</a>, então confira na primeira guia do ano. O teto e o segundo empregado vêm da <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm" target="_blank" rel="noopener noreferrer">Lei Complementar nº 238/2026</a>, e quem abrir o MEI durante 2027 tem limite proporcional de R$ 9.166,67 por mês de atividade. Para cada empregado que ganha o mínimo, são R$ 122 a mais por mês antes de 13º, férias e encargos.</p>
+
+    <h2>Dá tempo de planejar em dezembro?</h2>
+    <p>Dá, desde que o plano seja curto. Em janeiro, o dono de negócio costuma estar cansado e ocupado com as vendas de início de ano, então vale fechar agora o diagnóstico e as metas e deixar para a primeira semana do ano só o ajuste com os números de dezembro. Segundo o <a href="https://www.sebrae-sc.com.br/blog/planejamento-estrategico-pequenas-empresas" target="_blank" rel="noopener noreferrer">blog do Sebrae de Santa Catarina</a>, o planejamento estratégico ajuda a consolidar e a crescer o negócio, definindo metas, ações e pontos fortes e fracos.</p>
     <p>O planejamento não precisa ser um documento de 40 páginas. Para quem trabalha sozinho ou com uma equipe pequena, duas páginas bastam: onde estou, para onde vou, quanto vou gastar e quando vou conferir. Se o seu negócio ainda está no começo, o <a href="/artigos/plano-de-negocios-com-ia-canvas-passo-a-passo">plano de negócios com IA em formato canvas</a> é um bom ponto de partida antes deste roteiro anual.</p>
 
     <h2>Passo 1: diagnóstico de 2026 com números reais</h2>
@@ -82,6 +98,9 @@ export const article: Article = {
       <li><strong>Julho a setembro:</strong> reforçar o que funcionou e cortar o que não funcionou.</li>
       <li><strong>Outubro a dezembro:</strong> preparar a época de pico e o próximo ciclo de planejamento.</li>
     </ul>
+    <h3>Feriados de 2027 que caem em dia útil</h3>
+    <p>Marque os feriados antes de definir metas mensais, porque eles mudam o número de dias de venda ou de atendimento. Pelas leis <a href="https://www.planalto.gov.br/ccivil_03/leis/2002/l10607.htm" target="_blank" rel="noopener noreferrer">10.607/2002</a>, <a href="https://www.planalto.gov.br/ccivil_03/leis/l6802.htm" target="_blank" rel="noopener noreferrer">6.802/1980</a> e <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm" target="_blank" rel="noopener noreferrer">14.759/2023</a>, os nacionais de segunda a sexta são 1º de janeiro (sexta), 21 de abril (quarta), 7 de setembro (terça), 12 de outubro (terça), 2 de novembro (terça) e 15 de novembro (segunda).</p>
+    <p>Em 2027, 1º de maio, 20 de novembro e 25 de dezembro caem no sábado, o que pesa para quem abre nesse dia. A Sexta-feira Santa (26 de março) depende de <a href="https://www.planalto.gov.br/ccivil_03/leis/l9093.htm" target="_blank" rel="noopener noreferrer">lei municipal</a>, e há ainda os feriados estaduais e da sua cidade. O Carnaval não está na lista nacional.</p>
     <p>Reserve 30 minutos por mês só para olhar os números, no mesmo dia. Para as datas de pico, os guias de <a href="/artigos/black-friday-2026-desconto-sem-prejuizo-para-pequeno-negocio">Black Friday sem prejuízo</a> e de <a href="/artigos/natal-2026-como-planejar-estoque-promocoes-e-campanhas-com-ia-na-loja">Natal com IA na loja</a> entram como exemplos de ações trimestrais. Para o marketing do ano, use o roteiro de <a href="/artigos/como-usar-ia-para-planejar-marketing-de-pequena-empresa">planejar marketing com IA</a>.</p>
 
     <h2>Erros comuns no planejamento anual</h2>

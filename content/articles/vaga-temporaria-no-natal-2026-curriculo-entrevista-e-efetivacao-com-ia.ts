@@ -11,19 +11,19 @@ export const article: Article = {
   category: "carreira",
   articleSubcategory: "curriculo-e-portfolio",
   date: "2026-11-11",
-  updated: "2026-11-16",
-  readTime: 8,
+  updated: "2026-12-13",
+  readTime: 9,
   imageQuery: "retail store christmas shop assistant",
   seed: 1176,
   kind: "guia",
   author: "Bruno Danello",
   keyPoints: [
-    "A Asserttem projeta cerca de 530 mil contratos temporários entre outubro e dezembro de 2026, com serviços, comércio e indústria contratando, então ainda dá tempo de se candidatar em novembro.",
+    "A Asserttem projeta cerca de 530 mil contratos temporários entre outubro e dezembro de 2026. Em meados de dezembro o que resta são reposições e vagas de última hora.",
     "Para temporário, o currículo ideal tem uma página, disponibilidade de horário em destaque e experiências de atendimento, estoque ou caixa contadas com fatos, e a IA ajuda a montar isso em minutos.",
     "Efetivação depende de desempenho visível no período: pontualidade, flexibilidade de escala e pedido claro de feedback na metade do contrato pesam mais do que o currículo.",
   ],
   content: `
-    <p>Vaga temporária no Natal 2026 ainda está aberta em boa parte do comércio, dos serviços e da logística, e novembro é o mês em que as lojas fecham as equipes de fim de ano. Com a IA, dá para montar um currículo de uma página adaptado a cada vaga, treinar a entrevista e chegar ao primeiro dia sabendo o que pesa na efetivação.</p>
+    <p>Vaga temporária no Natal 2026 ainda pode aparecer em meados de dezembro, como reposição ou reforço de última hora no comércio, nos serviços e na logística. Com a IA, dá para montar um currículo de uma página, treinar a entrevista e, para quem já foi contratado, preparar a conversa sobre efetivação antes de o contrato acabar.</p>
 
     <p>Este guia mostra o tamanho do mercado temporário em 2026, o que o recrutador de loja e de centro de distribuição procura, como usar a IA no currículo e na entrevista sem inventar nada, os direitos básicos do contrato e um plano para transformar o temporário em vaga fixa.</p>
 
@@ -94,6 +94,20 @@ Texto da vaga: [cole aqui o anúncio]</code></pre>
 
     <p>Agência que não aparece na lista, não informa CNPJ ou pede pagamento antecipado é sinal para parar e conferir. Na dúvida, use o guia de <a href="/artigos/pesquisa-salarial-com-ia-quanto-pagam-pela-sua-funcao-caged-vagas-e-faixa-realista">pesquisa salarial com IA</a> para ver se o valor oferecido faz sentido para a função: salário muito acima do mercado para vaga simples também é sinal de alerta.</p>
 
+    <h2>A loja quer efetivar você: o que diz a lei</h2>
+
+    <p>A <a href="https://viva.com.br/carreira-e-educacao/conseguiu-um-trabalho-temporario-veja-como-se-destacar-e-ser-efetivado.html" target="_blank" rel="noopener noreferrer">reportagem do Viva</a> cita efetivação média em torno de 20% dos temporários em 2025, então trate a vaga fixa como possibilidade e siga procurando outras. Se o convite vier, a <a href="https://www.planalto.gov.br/ccivil_03/leis/l6019.htm" target="_blank" rel="noopener noreferrer">Lei 6.019/1974</a> tem três pontos que vale conhecer antes de assinar.</p>
+
+    <ul>
+      <li><strong>A agência não pode impedir a contratação:</strong> pelo artigo 11, é nula a cláusula que proíba a empresa tomadora de contratar o temporário ao fim do prazo.</li>
+      <li><strong>Sem contrato de experiência:</strong> o artigo 10, parágrafo 4º, diz que ele não se aplica ao temporário contratado pela própria tomadora.</li>
+      <li><strong>Novo temporário na mesma empresa só depois de 90 dias:</strong> quem cumpriu o prazo máximo da lei só pode voltar à mesma tomadora por contrato temporário 90 dias após o fim do anterior (parágrafo 5º).</li>
+    </ul>
+
+    <p>Se a loja propuser um período de experiência depois do temporário, mostre o parágrafo 4º e, se precisar, procure o sindicato da categoria. Para organizar a conversa sem tom de cobrança, peça à IA um roteiro:</p>
+
+    <pre><code>Sou temporário numa loja e meu contrato termina em [data]. Quero perguntar ao gerente se há chance de efetivação. Escreva um roteiro curto, em tom cordial, usando só estes resultados meus: [cole aqui]. Inclua uma pergunta sobre o que pesa na decisão e uma sobre quando terei resposta.</code></pre>
+
     <h2>Exemplo: de temporária a efetivada em uma loja de calçados</h2>
 
     <p>Imagine a Juliana, 24 anos, de Campinas, contratada como vendedora temporária de 17 de novembro a 31 de dezembro, por uma agência, numa loja de calçados de shopping. São cerca de 6 semanas. Na primeira, ela pede ao gerente as duas metas que mais importam: vendas por dia e pontualidade na escala.</p>
@@ -105,7 +119,7 @@ Texto da vaga: [cole aqui o anúncio]</code></pre>
     <h2>Erros comuns de quem busca vaga temporária</h2>
 
     <ul>
-      <li><strong>Esperar dezembro:</strong> a maior parte das equipes de fim de ano fecha em outubro e novembro.</li>
+      <li><strong>Deixar a conversa sobre efetivação para o último dia:</strong> pergunte antes, quando o gerente ainda está montando a equipe de janeiro.</li>
       <li><strong>Mandar o mesmo currículo genérico para tudo:</strong> caixa, estoque e vendas pedem palavras diferentes.</li>
       <li><strong>Deixar a IA inventar experiência:</strong> na entrevista ou no primeiro dia, a diferença aparece.</li>
       <li><strong>Esconder a disponibilidade:</strong> para temporário, horário é o primeiro filtro.</li>
@@ -121,9 +135,9 @@ Texto da vaga: [cole aqui o anúncio]</code></pre>
         "Toda empresa de trabalho temporário precisa de registro prévio no Ministério do Trabalho e Emprego, feito pelo sistema SIRETT. O ministério publica na página de trabalho temporário uma lista das empresas registradas, em planilha. Procure o CNPJ que aparece no contrato. Agência fora da lista, sem CNPJ ou que cobra taxa para começar é sinal de alerta.",
     },
     {
-      question: "Ainda dá tempo de conseguir vaga temporária de Natal em novembro?",
+      question: "Ainda dá tempo de conseguir vaga temporária de Natal em dezembro?",
       answer:
-        "Sim. Muitas lojas e centros de distribuição fecham as equipes de fim de ano em outubro e novembro, mas ainda há reposições e vagas de última hora até dezembro. Para aumentar as chances, cadastre o currículo em agências de trabalho temporário, nos sites das redes e no Portal Emprega Brasil, e responda rápido quando chamarem.",
+        "Dá para tentar. A maior parte das equipes de fim de ano é montada em outubro e novembro, e em dezembro aparecem reposições e reforços de última hora. Cadastre o currículo em agências de trabalho temporário, nos sites das redes e no Portal Emprega Brasil, informe que pode começar na hora e responda rápido quando chamarem.",
     },
     {
       question: "Quanto tempo dura o contrato de trabalho temporário?",
@@ -143,7 +157,7 @@ Texto da vaga: [cole aqui o anúncio]</code></pre>
     {
       question: "Qual a chance de ser efetivado depois do temporário?",
       answer:
-        "Depende da empresa e do movimento depois das festas, e não há garantia. O que está ao seu alcance é mostrar desempenho visível: pontualidade, flexibilidade na escala, bom atendimento e pedido de feedback na metade do contrato. Perguntar diretamente ao gestor se há chance de efetivação também ajuda a saber onde focar.",
+        "Depende da empresa e do movimento depois das festas, e não há garantia. O que está ao seu alcance é mostrar desempenho visível: pontualidade, flexibilidade na escala, bom atendimento e pedido de feedback na metade do contrato. Perguntar diretamente ao gestor se há chance de efetivação também ajuda a saber onde focar. Se a própria loja contratar você, a Lei 6.019/1974 não permite contrato de experiência.",
     },
   ],
 };

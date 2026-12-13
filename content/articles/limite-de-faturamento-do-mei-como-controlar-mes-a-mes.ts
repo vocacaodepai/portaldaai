@@ -90,7 +90,7 @@ export const article: Article = {
 
     <p><strong>Limpar lançamentos.</strong> Se você tem um extrato com descrições bagunçadas, cole as linhas (sem CPF, sem número de conta) e peça para separar o que é receita do negócio do que é transferência pessoal. Ela erra, então revise linha por linha. O guia de <a href="/artigos/conciliacao-bancaria-com-ia-pequeno-negocio-guia">conciliação bancária com IA</a> traz o método completo.</p>
 
-    <p><strong>Projetar o ano.</strong> Com a média dos últimos meses, a IA monta uma projeção simples do faturamento até dezembro. É uma conta de ritmo, não uma previsão, e o texto sobre <a href="/artigos/como-fazer-previsao-de-vendas-planejamento-financeiro-com-ia">previsão de vendas</a> explica como lidar com sazonalidade.</p>
+    <p><strong>Projetar o ano.</strong> Com a média dos últimos meses, a IA monta uma projeção simples do faturamento até dezembro. É uma conta de ritmo, não uma previsão, e o texto sobre <a href="/artigos/como-fazer-previsao-de-vendas-planejamento-financeiro-com-ia">previsão de vendas</a> explica como lidar com sazonalidade. Para transformar a projeção em metas e orçamento, veja o <a href="/artigos/planejamento-2027-do-pequeno-negocio-metas-orcamento-e-calendario-com-ia">planejamento 2027 do pequeno negócio</a>.</p>
 
     <p><strong>Criar alertas.</strong> Peça fórmulas para a planilha mudar de cor quando o acumulado passar de 70% e de 90% do limite.</p>
 
