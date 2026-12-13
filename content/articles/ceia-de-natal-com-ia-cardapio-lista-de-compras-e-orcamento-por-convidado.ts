@@ -11,7 +11,8 @@ export const article: Article = {
   category: "iniciantes",
   articleSubcategory: "vida-pratica",
   date: "2026-11-24",
-  readTime: 8,
+  updated: "2026-12-13",
+  readTime: 9,
   imageQuery: "christmas dinner table family",
   seed: 1278,
   kind: "guia",
@@ -23,7 +24,7 @@ export const article: Article = {
   ],
   content: `
     <p>Para montar a ceia de Natal com IA, você informa o número de convidados, o orçamento, as restrições alimentares e o que a família não abre mão, e pede um cardápio com lista de compras e divisão de tarefas. O resultado sai em minutos e serve de rascunho: preços, quantidades e segurança do alimento você confere com a sua realidade.</p>
-    <p>Faltando pouco mais de um mês para o dia 24, este é o melhor momento para planejar sem correria e sem pagar caro por compra de última hora. O guia abaixo traz prompts prontos, uma conta de orçamento por pessoa e os cuidados com as sobras.</p>
+    <p>Faltam menos de duas semanas para o dia 24, então vale fechar o cardápio agora e deixar a última ida ao mercado só para os frescos. O guia abaixo traz prompts prontos, uma conta de orçamento por pessoa e os cuidados com o que for preparado antes e com as sobras.</p>
 
     <h2>O que a IA faz bem na ceia e o que ela não resolve</h2>
     <p>Uma IA como ChatGPT, Gemini ou Claude é boa para organizar: sugere pratos que combinam, ajusta porções para o número de pessoas, separa a lista por seção do mercado e distribui tarefas entre os parentes. É um trabalho de planejamento, o mesmo tipo de tarefa que aparece no guia de <a href="/artigos/como-usar-ia-para-planejar-refeicoes-e-economizar-no-mercado">planejar refeições e economizar no mercado</a>.</p>
@@ -76,7 +77,7 @@ export const article: Article = {
     <p>Para não perder o controle, registre cada compra em uma planilha de duas colunas: o que foi e quanto custou. Quem ainda não tem o hábito pode seguir <a href="/artigos/como-usar-ia-para-organizar-financas-pessoais">o guia de finanças pessoais com IA</a> e, se quiser ir além do básico, aprender as fórmulas com <a href="/artigos/aprender-planilhas-do-zero-com-ia-formulas-erros-e-exercicios">planilhas do zero com IA</a>.</p>
     <p>Duas regras ajudam a segurar o gasto sem estresse:</p>
     <ul>
-      <li>Compre o não perecível já, quando houver promoção, e deixe carnes frescas e hortifruti para a semana do Natal. Na Black Friday, vale seguir os cuidados do guia sobre <a href="/artigos/comprar-na-black-friday-comparar-precos-evitar-golpe-e-arrependimento">comparar preços e evitar golpe</a>.</li>
+      <li>Compre o não perecível nesta semana e deixe carnes frescas e hortifruti para os dias 22 e 23. Se aparecer oferta boa demais pela internet, o roteiro para <a href="/artigos/comprar-na-black-friday-comparar-precos-evitar-golpe-e-arrependimento">comparar preços e evitar golpe</a> vale também no Natal.</li>
       <li>Combine o "cada um leva um prato" com tempo. Cobrar tarefa de última hora vira briga, e a IA ajuda a escrever a mensagem educada para o grupo da família.</li>
     </ul>
 
@@ -100,7 +101,10 @@ export const article: Article = {
         <tr><td>Sobras na geladeira</td><td>Consumir em até cinco dias</td></tr>
       </tbody>
     </table>
-    <p>A página da Anvisa não traz um tempo em horas para o alimento ficar fora da geladeira nem regras de reaquecimento, então não vou inventar um número aqui. Na dúvida, siga a lógica da própria orientação: quanto menos tempo o prato fica entre 5 ºC e 60 ºC, melhor. Informações gerais da agência sobre o tema estão na <a href="https://www.gov.br/anvisa/pt-br/assuntos/alimentos" target="_blank" rel="noopener noreferrer">seção de alimentos da Anvisa</a>.</p>
+    <h3>Dá para adiantar pratos na véspera?</h3>
+    <p>Dá, com um cuidado. Em <a href="https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2022/vai-preparar-a-ceia-fique-de-olho-nessas-dicas" target="_blank" rel="noopener noreferrer">orientação de 2022 sobre a ceia</a>, a Anvisa diz que alimentos servidos quentes devem ser consumidos logo após o preparo e que, se for preciso preparar antes, o prato vai para a geladeira e é esquentado na hora de servir. Os cinco dias valem para o alimento preparado e guardado sob refrigeração, então o que ficou pronto no dia 23 já chega à mesa do dia 25 com parte do prazo gasta.</p>
+    <p>A mesma orientação pede para não misturar crus e cozidos: lave facas e tábuas usadas na carne crua antes de usar no que já está pronto e guarde cada um em recipiente próprio e fechado. No mercado, confira a validade, a temperatura dos resfriados e congelados e se a embalagem está sem furo, rasgo, amassado ou umidade. O cuidado pesa mais quando há criança, grávida, idoso ou pessoa doente à mesa, porque a agência avisa que para esses grupos as consequências de uma intoxicação podem ser mais sérias.</p>
+    <p>Nenhuma das duas orientações da agência traz um tempo em horas para o alimento ficar fora da geladeira. Na dúvida, siga a lógica da própria orientação: quanto menos tempo o prato fica entre 5 ºC e 60 ºC, melhor.</p>
     <div class="callout-box callout-warn"><span class="callout-label">Atenção</span><p>A IA pode sugerir tempos de forno e de conservação que parecem corretos, mas que não vêm de fonte oficial. Para carne de ave e peças grandes, siga a embalagem e a orientação da Anvisa, e na dúvida cozinhe mais.</p></div>
 
     <h2>Erros comuns ao planejar a ceia com IA</h2>
@@ -118,7 +122,7 @@ export const article: Article = {
     <pre><code>Sobraram de ontem: peru assado, farofa, arroz com passas, salpicão e pudim. Sugira 4 refeições simples para o almoço e o jantar de hoje e amanhã, usando só esses itens mais arroz, ovos e salada. Lembre-me do prazo máximo de consumo das sobras: cinco dias na geladeira, conforme a Anvisa.</code></pre>
     <p>Esse é o tipo de tarefa em que a IA brilha: criar variação a partir do que já existe. Para montar um hábito de uso no dia a dia, o <a href="/artigos/como-configurar-primeiro-assistente-de-ia-pessoal">guia do primeiro assistente de IA pessoal</a> mostra como deixar o aplicativo pronto, e o texto sobre <a href="/artigos/prompt-engineering-como-escrever-comandos-que-funcionam">como escrever comandos que funcionam</a> ajuda a pedir melhor.</p>
     <p>Se a data é de viagem e não de mesa cheia, o caminho é outro: veja como <a href="/artigos/planejar-viagem-com-ia-roteiro-orcamento-e-checagem-antes-de-reservar">planejar viagem com IA</a>. E para quem organiza festa de outro tipo no fim do ano, o <a href="/artigos/como-usar-ia-para-planejar-festa-de-aniversario-com-orcamento">planejamento de festa com orçamento</a> usa a mesma lógica.</p>
-    <p>Comece hoje pelos números: convidados, teto e restrições. Cole o primeiro prompt, ajuste o cardápio e ainda em novembro você já sabe o que comprar em promoção. Para mais guias do dia a dia, passe pela categoria <a href="/categoria/iniciantes">Iniciantes</a>.</p>
+    <p>Comece hoje pelos números: convidados, teto e restrições. Cole o primeiro prompt, ajuste o cardápio e feche a lista antes da última ida ao mercado. Para mais guias do dia a dia, passe pela categoria <a href="/categoria/iniciantes">Iniciantes</a>.</p>
   `,
   faq: [
     {
@@ -135,6 +139,11 @@ export const article: Article = {
       question: "Quanto tempo as sobras da ceia duram na geladeira?",
       answer:
         "A Anvisa, em notícia de dezembro de 2024, informa que o prazo máximo de consumo do alimento preparado e guardado sob refrigeração é de cinco dias, com a geladeira abaixo de 5 ºC. O que você não for comer nesse prazo deve ir para o congelador, em potes datados.",
+    },
+    {
+      question: "Posso preparar a ceia de Natal na véspera?",
+      answer:
+        "Parte dela, sim. A Anvisa orienta guardar na geladeira, abaixo de 5 ºC, o prato preparado com antecedência e esquentar na hora de servir. Mantenha crus e cozidos em recipientes separados e fechados, e conte o prazo de até cinco dias sob refrigeração para o que foi feito antes.",
     },
     {
       question: "A IA pode errar a quantidade de comida?",

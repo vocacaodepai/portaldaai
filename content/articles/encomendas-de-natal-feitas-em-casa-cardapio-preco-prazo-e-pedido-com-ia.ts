@@ -24,11 +24,11 @@ export const article: Article = {
   content: `
     <p>Encomendas de Natal feitas em casa são uma das rendas extras mais procuradas de dezembro, e funcionam quando você trata a cozinha como um pequeno negócio: cardápio curto, preço calculado pela ficha técnica, data limite para pedir, sinal no Pix e entrega combinada por horário. A IA entra para organizar pedidos, escrever o cardápio e montar a planilha de produção.</p>
 
-    <p>Em 2026, o Natal cai numa sexta-feira e a véspera, numa quinta. Isso concentra quase toda a entrega em dois dias, 23 e 24 de dezembro, e é aí que a encomenda caseira ganha ou perde dinheiro. Este guia mostra como montar a oferta agora, em meados de novembro, para fechar os pedidos com calma.</p>
+    <p>Em 2026, o Natal cai numa sexta-feira e a véspera, numa quinta. Isso concentra quase toda a entrega em dois dias, 23 e 24 de dezembro, e é aí que a encomenda caseira ganha ou perde dinheiro. Este guia mostra como montar a oferta com data limite de pedido, para produzir sem correria.</p>
 
     <h2>Vale a pena vender encomendas de Natal feitas em casa?</h2>
 
-    <p>Vale para quem já cozinha bem um ou dois pratos e tem cliente por perto: vizinhos, colegas de trabalho, grupo da igreja, clientes de quem já vende bolo ou marmita no resto do ano. A demanda existe porque muita família quer ceia boa sem passar o dia 24 na cozinha.</p>
+    <p>Vale para quem já cozinha bem um ou dois pratos e tem cliente por perto: vizinhos, colegas de trabalho, grupo da igreja, clientes de quem já vende bolo ou marmita no resto do ano. A demanda existe porque muita família quer ceia boa sem passar o dia 24 na cozinha. Para o lado de quem compra, há o guia da <a href="/artigos/ceia-de-natal-com-ia-cardapio-lista-de-compras-e-orcamento-por-convidado">ceia de Natal com cardápio e orçamento por convidado</a>.</p>
 
     <p>Não vale para quem quer começar do zero com um cardápio de quinze itens. O gargalo é forno, geladeira e horas no dia, não vontade. Uma cozinha doméstica dá conta de um volume limitado de tortas, assados ou panetones por dia, e cada pedido a mais que você aceita sem caber na geladeira vira risco de estragar comida e reputação.</p>
 

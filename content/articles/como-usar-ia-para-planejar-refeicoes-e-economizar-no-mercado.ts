@@ -127,7 +127,7 @@ Não sugira comprar nada.</code></pre>
 
     <div class="callout-box callout-tip">
       <span class="callout-label">Dica</span>
-      <p>Peça para a IA marcar no cardápio o "dia de sobras": uma refeição por semana montada só com o que restou dos outros dias. Além de economizar, ela deixa a geladeira vazia antes da compra seguinte, o que facilita ver o que realmente falta.</p>
+      <p>Peça para a IA marcar no cardápio o "dia de sobras": uma refeição por semana montada só com o que restou dos outros dias. Além de economizar, ela deixa a geladeira vazia antes da compra seguinte, o que facilita ver o que realmente falta. Em dezembro, o mesmo método serve para planejar a <a href="/artigos/ceia-de-natal-com-ia-cardapio-lista-de-compras-e-orcamento-por-convidado">ceia de Natal com IA</a>.</p>
     </div>
 
     <h2>Vale pagar por app ou plano de IA para isso?</h2>
