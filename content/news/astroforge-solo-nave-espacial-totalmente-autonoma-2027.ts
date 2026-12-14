@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "astroforge-solo-nave-espacial-totalmente-autonoma-2027",
+  noindex: true,
   title: "AstroForge vai lançar em 2027 a primeira missão espacial totalmente autônoma, pilotada por IA",
   author: "Bruno Danello",
   summary:
