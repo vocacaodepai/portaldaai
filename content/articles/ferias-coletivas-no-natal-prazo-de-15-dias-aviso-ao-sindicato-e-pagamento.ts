@@ -11,7 +11,7 @@ export const article: Article = {
   category: "negocios",
   articleSubcategory: "gestao-e-operacao",
   date: "2026-11-07",
-  updated: "2026-11-30",
+  updated: "2026-12-14",
   readTime: 10,
   imageQuery: "closed shop door holiday sign",
   seed: 1148,
@@ -20,12 +20,12 @@ export const article: Article = {
   keyPoints: [
     "Férias coletivas podem ser dadas em até dois períodos por ano, nenhum com menos de 10 dias corridos, e precisam ser avisadas com pelo menos 15 dias de antecedência.",
     "Microempresas e empresas de pequeno porte estão dispensadas de comunicar o Ministério do Trabalho, mas continuam tendo de avisar o sindicato da categoria e afixar o aviso para a equipe.",
-    "Para parar a partir de 21/12/2026, o aviso deve sair até 06/12; entre 08/12 e 13/12, o primeiro início possível passa a ser 28/12, com folga no domingo e sem feriado local.",
+    "O prazo para parar em 21/12/2026 terminou em 06/12: aviso enviado em 14/12 permite começar em 29/12, e de 15 a 20/12, em 04/01/2027, com folga no domingo e sem feriado local.",
   ],
   content: `
     <p>Férias coletivas no Natal são a forma legal de fechar a loja ou o escritório no fim do ano e mandar toda a equipe descansar ao mesmo tempo. A regra exige aviso com pelo menos 15 dias de antecedência, comunicação ao sindicato e pagamento das férias com o adicional de um terço antes de o descanso começar.</p>
 
-    <p>Para parar já em 21/12/2026, o aviso precisa sair até 06/12, um domingo, então a decisão fica para a primeira semana de dezembro. Este guia mostra as regras que valem para o pequeno negócio, um calendário para o recesso de 2026, as datas possíveis para quem perder esse prazo, a conta do pagamento em reais e como usar a IA nos avisos e na planilha. Confira tudo com o seu contador antes de comunicar a equipe.</p>
+    <p>O prazo para parar em 21/12/2026 terminou em 06/12. Quem avisar em 14/12 pode começar em 29/12, e quem avisar de 15 a 20/12, só em 04/01/2027. Mais abaixo, uma tabela mostra cada caso, junto com as regras para o pequeno negócio, a conta do pagamento em reais e o uso da IA nos avisos e na planilha. Confira tudo com o seu contador antes de comunicar a equipe.</p>
 
     <h2>O que são férias coletivas e quando valem a pena</h2>
 
@@ -66,9 +66,9 @@ export const article: Article = {
 
     <p>Se você não sabe o porte da sua empresa, olhe o enquadramento no cartão do CNPJ ou pergunte ao contador. Quem cresceu neste ano pode ter mudado de faixa, tema do guia sobre <a href="/artigos/de-mei-para-microempresa-quando-migrar-simples-nacional-e-contador">quando migrar de MEI para microempresa</a>. O MEI com empregado também é tratado pela LC 123, e quem está nessa situação encontra as regras de contratação no texto sobre <a href="/artigos/mei-com-dois-empregados-e-teto-de-r-140-mil-o-que-muda-com-a-lc-238">MEI com dois empregados</a>.</p>
 
-    <h2>Calendário pronto para o fim de 2026</h2>
+    <h2>Calendário de quem avisou até 06/12</h2>
 
-    <p>O Natal de 2026 cai numa sexta-feira, e o Ano-Novo também. Um desenho comum para quem quer parar duas semanas é este:</p>
+    <p>O Natal de 2026 cai numa sexta-feira, e o Ano-Novo também. Quem avisou a equipe e o sindicato no prazo e vai parar duas semanas segue estas datas:</p>
 
     <ul class="checklist">
       <li><strong>Até 06/12 (domingo):</strong> aviso aos funcionários afixado e comunicação enviada ao sindicato. Na prática, faça na sexta, 04/12, para não depender de fim de semana.</li>
@@ -80,7 +80,7 @@ export const article: Article = {
 
     <p>Se a empresa preferir parar só de 24/12 a 02/01, atenção: o início numa quinta, véspera de feriado, esbarra na regra dos dois dias antes do feriado. Ajuste a data de início com o contador antes de publicar o aviso.</p>
 
-    <h3>Perdeu o prazo de 06/12? Veja a primeira data possível</h3>
+    <h3>Ainda dá tempo? Veja a primeira data possível</h3>
 
     <p>O aviso atrasado não impede as férias coletivas, mas empurra o início. A tabela soma os 15 dias de antecedência e pula as datas barradas pelo artigo 134, que proíbe começar nos dois dias antes de feriado ou do descanso semanal. Ela considera folga no domingo e só os feriados nacionais de 25/12 e 01/01.</p>
 
@@ -121,9 +121,11 @@ export const article: Article = {
 
     <p>A IA não substitui o contador, mas tira da sua frente o trabalho chato: a planilha de quem tem quantos dias, o texto do aviso e o comunicado ao sindicato. Use dados mínimos e evite colar CPF e salário de todo mundo numa ferramenta aberta, como explica o guia sobre <a href="/artigos/colar-dados-da-empresa-no-chatgpt-o-que-o-funcionario-pode-fazer">o que pode ou não colar no ChatGPT</a>. Trocar nome por "Funcionário 1, 2, 3" já resolve.</p>
 
-    <pre><code>Monte uma planilha de férias coletivas de 21/12/2026 a 03/01/2027 (14 dias). Colunas: funcionário, data de admissão, meses trabalhados no período aquisitivo, dias de direito, dias de férias usados, dias de licença remunerada, salário, valor das férias, 1/3, total. Use estes dados: Funcionário 1, admitido em 10/03/2024, R$ 2.000; Funcionário 2, admitido em 02/08/2026, R$ 1.800. Mostre as fórmulas.</code></pre>
+    <p>Os três pedidos abaixo usam uma parada de 04 a 13/01/2027, que ainda cabe em um aviso enviado até 20/12. Troque pelas suas datas.</p>
 
-    <pre><code>Escreva um aviso de férias coletivas para afixar na loja, em linguagem simples e respeitosa. Empresa: Utilidades Bom Lar. Período: 21/12/2026 a 03/01/2027. Volta: 04/01/2027. Pagamento até 18/12/2026. Inclua um contato para dúvidas. Até 120 palavras.</code></pre>
+    <pre><code>Monte uma planilha de férias coletivas de 04/01/2027 a 13/01/2027 (10 dias). Colunas: funcionário, data de admissão, meses trabalhados no período aquisitivo, dias de direito, dias de férias usados, dias de licença remunerada, salário, valor das férias, 1/3, total. Use estes dados: Funcionário 1, admitido em 10/03/2024, R$ 2.000; Funcionário 2, admitido em 02/08/2026, R$ 1.800. Mostre as fórmulas.</code></pre>
+
+    <pre><code>Escreva um aviso de férias coletivas para afixar na loja, em linguagem simples e respeitosa. Empresa: Utilidades Bom Lar. Período: 04/01/2027 a 13/01/2027. Volta: 14/01/2027. Pagamento até 30/12/2026. Inclua um contato para dúvidas. Até 120 palavras.</code></pre>
 
     <pre><code>Redija um e-mail formal ao sindicato dos comerciários informando as férias coletivas de todos os empregados da empresa, com razão social, CNPJ (deixe campo em branco), período, setores abrangidos e um parágrafo informando que a empresa é ME e está dispensada da comunicação ao Ministério do Trabalho pela LC 123/2006, art. 51, V.</code></pre>
 
@@ -141,7 +143,7 @@ export const article: Article = {
       <li><strong>Não reservar o caixa.</strong> Férias, 13º e fornecedores de dezembro chegam juntos. Organize os vencimentos com a <a href="/artigos/contas-a-pagar-e-a-receber-em-planilha-vencimentos-coloridos-e-rotina-semanal-com-ia">planilha de contas a pagar e a receber</a>.</li>
     </ul>
 
-    <p>Antes de parar, aproveite a última semana para contar o estoque com a loja vazia, como sugere o guia do <a href="/artigos/inventario-de-fim-de-ano-na-loja-contagem-recontagem-e-divergencias-com-ia">inventário de fim de ano</a>. Defina as datas, mande os números para o contador e envie o aviso até 04/12 se quiser parar em 21/12. Para mais guias práticos de gestão, veja a categoria de <a href="/categoria/negocios">IA para negócios</a> do Portal da AI.</p>
+    <p>Antes de parar, aproveite a última semana para contar o estoque com a loja vazia, como sugere o guia do <a href="/artigos/inventario-de-fim-de-ano-na-loja-contagem-recontagem-e-divergencias-com-ia">inventário de fim de ano</a>. Defina as datas, mande os números para o contador e envie o aviso logo, porque a data do envio decide o primeiro dia de férias possível. Para mais guias práticos de gestão, veja a categoria de <a href="/categoria/negocios">IA para negócios</a> do Portal da AI.</p>
   `,
   faq: [
     {
@@ -160,7 +162,7 @@ export const article: Article = {
         "Cada período de férias coletivas precisa ter pelo menos 10 dias corridos, e a empresa pode dar no máximo dois períodos por ano. Uma parada mais curta, de três a cinco dias entre o Natal e o Ano-Novo, costuma ser tratada como recesso remunerado, sem descontar do saldo de férias dos funcionários.",
     },
     {
-      question: "Perdi o prazo de 06/12. Ainda posso dar férias coletivas no fim do ano?",
+      question: "Ainda posso dar férias coletivas no fim do ano de 2026?",
       answer:
         "Pode, com início mais tarde. Com aviso em 07/12, a primeira data possível é 22/12. Entre 08/12 e 13/12, passa para 28/12. Em 14/12, para 29/12. De 15/12 a 20/12, só em 04/01/2027. O cálculo considera folga no domingo, os feriados de 25/12 e 01/01 e nenhum feriado local.",
     },

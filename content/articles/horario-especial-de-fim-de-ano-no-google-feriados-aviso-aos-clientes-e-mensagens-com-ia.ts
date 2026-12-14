@@ -11,7 +11,7 @@ export const article: Article = {
   category: "negocios",
   articleSubcategory: "vendas-e-marketing",
   date: "2026-11-02",
-  updated: "2026-11-30",
+  updated: "2026-12-14",
   readTime: 8,
   imageQuery: "shop window open sign evening",
   coverImage: {
@@ -91,6 +91,17 @@ export const article: Article = {
 
     <p>O último item é o que mais confunde. Se o horário principal do dia estiver configurado de outro jeito, o horário especial pode não aparecer no perfil. Os rótulos mudam um pouco conforme a versão da interface, então confira o nome exato na sua tela.</p>
 
+    <h2>Meados de dezembro: o que conferir agora</h2>
+
+    <p>Quem ainda não cadastrou nada tem tempo. Comece por 24 e 25/12, que vêm primeiro, e depois faça 31/12 e 1º de janeiro. Quem já cadastrou deve abrir o perfil e rever estes pontos:</p>
+
+    <ul class="checklist">
+      <li>Cada data em que a rotina muda está lá, com o horário certo ou marcada como fechado.</li>
+      <li>O dia aparece como aberto no horário principal, para o aviso especial poder ser exibido.</li>
+      <li>Se a equipe mudou de ideia sobre algum dia, o perfil, o cartaz e as mensagens dizem a mesma coisa.</li>
+      <li>Uma busca pelo nome da loja no celular mostra o horário que você espera.</li>
+    </ul>
+
     <h2>Avisar quem já compra de você</h2>
 
     <p>O Google cobre quem pesquisa, mas o cliente fiel está no WhatsApp e no Instagram. Aqui a IA entra como redatora: você informa as datas e o tom da loja, e ela entrega mensagens prontas para cada canal. Para a lista de transmissão, siga as regras do guia de <a href="/artigos/campanha-de-whatsapp-opt-in-lista-e-mensagens-com-ia-sem-risco-de-banimento">campanha de WhatsApp com opt-in</a>, e para o dia a dia veja o <a href="/artigos/whatsapp-business-para-pequeno-negocio-catalogo-etiquetas-e-respostas">WhatsApp Business para pequeno negócio</a>.</p>
@@ -106,7 +117,7 @@ Inclua uma frase convidando a comprar os presentes antes do dia 23.</code></pre>
 
     <h2>E se a loja estender o horário em dezembro?</h2>
 
-    <p>O horário especial não serve só para fechar: serve também para abrir mais. Se a sua loja vai ficar aberta até mais tarde nos sábados de dezembro (5, 12 e 19) ou nos dias antes do Natal, cadastre essas datas do mesmo jeito, com o horário ampliado. Assim, quem pesquisa no celular na hora do almoço já vê que dá para passar depois do trabalho.</p>
+    <p>O horário especial não serve só para fechar: serve também para abrir mais. Se a sua loja vai ficar aberta até mais tarde no sábado, 19/12, ou nos dias antes do Natal, cadastre essas datas do mesmo jeito, com o horário ampliado. Assim, quem pesquisa no celular na hora do almoço já vê que dá para passar depois do trabalho.</p>
 
     <p>Combine a mudança com a divulgação: o guia sobre <a href="/artigos/cliente-da-black-friday-como-fazer-voltar-depois-da-promocao-com-ia">como fazer o cliente da Black Friday voltar</a> ajuda a convidar quem comprou em novembro, e o texto sobre <a href="/artigos/instagram-para-pequeno-negocio-com-ia-calendario-reels-e-legendas">Instagram para pequeno negócio</a> mostra como divulgar o horário ampliado em um post e nos stories. Lembre que equipe maior por mais horas é custo, então faça a conta antes de estender.</p>
 

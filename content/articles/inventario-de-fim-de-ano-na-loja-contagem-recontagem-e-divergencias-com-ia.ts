@@ -11,7 +11,8 @@ export const article: Article = {
   category: "negocios",
   articleSubcategory: "gestao-e-operacao",
   date: "2026-11-02",
-  readTime: 8,
+  updated: "2026-12-14",
+  readTime: 9,
   imageQuery: "shop owner counting stock shelves clipboard",
   coverImage: {
     url: "/images/covers/inventario-de-fim-de-ano-na-loja-contagem-recontagem-e-divergencias-com-ia.webp",
@@ -110,6 +111,18 @@ export const article: Article = {
 
     <p>Defina na equipe o que pode entrar em chats de IA, como sugere a <a href="/artigos/politica-de-uso-de-ia-na-pequena-empresa-regras-simples-para-a-equipe">política de uso de IA na pequena empresa</a>. Códigos e quantidades costumam ser seguros; dados de clientes e fornecedores, não.</p>
 
+    <h2>Inventário de 31/12: a loja do Simples precisa registrar?</h2>
+
+    <p>Se a loja é microempresa ou empresa de pequeno porte no Simples Nacional e contribui com ICMS, a Resolução CGSN 140/2018 pede o Livro Registro de Inventário, com os estoques existentes no término de cada ano-calendário. A regra está transcrita nesta <a href="https://netcpa.com.br/colunas/icms-sn-livros-obrigatorios/1099" target="_blank" rel="noopener noreferrer">coluna da NetCPA sobre livros obrigatórios no Simples</a>, consultada em 14/12/2026. Antes de contar, pergunte ao contador em que formato e até quando ele precisa dos números e se o seu estado pede algo a mais. Se você é MEI, confirme com ele o que vale no seu caso.</p>
+
+    <p>Na prática, leve uma lista com código, descrição, unidade, quantidade e custo de cada item, com a data a que os números se referem. Guarde junto as folhas de contagem.</p>
+
+    <h2>Contou em janeiro? Como chegar ao saldo de 31/12</h2>
+
+    <p>O dia 31/12/2026 cai numa quinta-feira. Se a contagem ficar para janeiro, desfaça o que aconteceu depois da virada: pegue a quantidade contada, some o que saiu e subtraia o que entrou entre 1º de janeiro e o momento da contagem. Devolução de cliente conta como entrada. Avaria e devolução ao fornecedor contam como saída.</p>
+
+    <p>Num exemplo ilustrativo, você conta 44 cadernos em 4 de janeiro. Desde o dia 1º, vendeu 6 e recebeu 10. O saldo em 31/12 era 44 + 6 - 10, ou seja, 40 cadernos.</p>
+
     <h2>Erros comuns</h2>
 
     <p>O primeiro é contar com o sistema funcionando, porque as vendas durante a contagem desfazem a comparação. O segundo é deixar quem contou conferir a própria contagem. O terceiro é ajustar o saldo sem investigar, o que esconde o problema. O quarto é esquecer o estoque de produtos com validade, que pede um controle à parte, como em <a href="/artigos/controle-de-validade-e-perdas-no-comercio-de-alimentos-pvps-planilha-e-ia">controle de validade e perdas</a>.</p>
@@ -123,6 +136,11 @@ export const article: Article = {
     <p>Se o resultado trouxer prejuízo de perdas, converse com a equipe sem caça às bruxas: o objetivo é achar o processo que falha. Para ver como a IA entra em outras rotinas da loja, passe pela <a href="/categoria/negocios">categoria de negócios</a> e comece o próximo ciclo com uma contagem rotativa de poucos itens por semana.</p>
   `,
   faq: [
+    {
+      question: "Loja do Simples Nacional precisa de livro de inventário?",
+      answer:
+        "A microempresa e a empresa de pequeno porte do Simples que contribuem com ICMS precisam do Livro Registro de Inventário, pela Resolução CGSN 140/2018, com os estoques existentes no fim de cada ano-calendário. Confirme com o contador o formato, o prazo e as exigências do seu estado.",
+    },
     {
       question: "O que é inventário de estoque?",
       answer:
