@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "worldline-protocolo-comercio-universal-pagamentos-agentes-ia",
+  noindex: true,
   title: "Worldline se torna uma das primeiras na Europa a aceitar pagamentos iniciados por agentes de IA",
   author: "Bruno Danello",
   summary:

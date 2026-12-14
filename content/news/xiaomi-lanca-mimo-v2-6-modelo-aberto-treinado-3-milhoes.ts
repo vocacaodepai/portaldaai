@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "xiaomi-lanca-mimo-v2-6-modelo-aberto-treinado-3-milhoes",
+  noindex: true,
   title: "Xiaomi lança o MiMo-V2.6, novo modelo aberto que treinou por apenas US$ 3 milhões",
   author: "Bruno Danello",
   summary:

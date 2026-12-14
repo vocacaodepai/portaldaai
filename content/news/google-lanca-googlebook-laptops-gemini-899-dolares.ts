@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "google-lanca-googlebook-laptops-gemini-899-dolares",
+  noindex: true,
   title: "Google lança o Googlebook, nova categoria de laptop construída em torno do Gemini, a partir de US$ 899",
   author: "Bruno Danello",
   summary:

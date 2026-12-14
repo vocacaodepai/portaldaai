@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "xai-colossus-2-dobra-chips-nvidia-memphis",
+  noindex: true,
   title: "xAI planeja dobrar número de chips Nvidia no supercomputador Colossus 2, em Memphis, até o fim do ano",
   author: "Bruno Danello",
   summary:
