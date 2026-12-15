@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "modular-capta-250-milhoes-camada-unificada-computacao-ia",
+  noindex: true,
   title: "Modular capta US$ 250 milhões para escalar 'camada de computação unificada' e desafiar domínio da Nvidia",
   author: "Bruno Danello",
   summary:

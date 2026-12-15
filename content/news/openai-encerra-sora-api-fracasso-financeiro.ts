@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "openai-encerra-sora-api-fracasso-financeiro",
+  noindex: true,
   title: "OpenAI encerra a API do Sora após acordo bilionário fracassado com a Disney e prejuízo diário de US$ 1 milhão",
   author: "Bruno Danello",
   summary:

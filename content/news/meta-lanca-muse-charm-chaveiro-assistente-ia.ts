@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "meta-lanca-muse-charm-chaveiro-assistente-ia",
+  noindex: true,
   title: "Meta lança o Muse Charm, um chaveiro dedicado ao seu assistente de IA",
   author: "Bruno Danello",
   summary:

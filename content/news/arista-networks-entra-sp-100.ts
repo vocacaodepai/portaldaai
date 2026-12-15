@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "arista-networks-entra-sp-100",
+  noindex: true,
   title: "Arista Networks entra no índice S&P 100 no lugar da Nike",
   author: "Bruno Danello",
   summary:

@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "biren-technology-1-bilhao-nova-captacao",
+  noindex: true,
   title: "Fabricante chinesa de chips de IA Biren avalia captar mais US$ 1 bilhão",
   author: "Bruno Danello",
   summary:

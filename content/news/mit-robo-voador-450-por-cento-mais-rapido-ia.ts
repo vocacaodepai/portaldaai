@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "mit-robo-voador-450-por-cento-mais-rapido-ia",
+  noindex: true,
   title: "Robô voador do MIT fica 450% mais rápido com novo sistema de controle por IA",
   author: "Bruno Danello",
   summary:

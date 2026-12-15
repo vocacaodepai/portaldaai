@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "bytedance-lucro-cai-gastos-ia",
+  noindex: true,
   title: "Lucro da ByteDance cai para US$ 20 bilhões no semestre com gastos em IA",
   author: "Bruno Danello",
   summary:

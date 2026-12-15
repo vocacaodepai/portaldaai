@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "firecrawl-captacao-75-milhoes-alexandria-agentes-ia",
+  noindex: true,
   title: "Firecrawl capta US$ 75 milhões em rodada série B e lança biblioteca de dados para agentes de IA",
   author: "Bruno Danello",
   summary:

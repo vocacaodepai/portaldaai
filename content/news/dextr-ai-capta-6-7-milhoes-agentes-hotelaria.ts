@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "dextr-ai-capta-6-7-milhoes-agentes-hotelaria",
+  noindex: true,
   title: "Dextr AI capta US$ 6,7 milhões para expandir agentes de IA que automatizam operações de hotéis",
   author: "Bruno Danello",
   summary:

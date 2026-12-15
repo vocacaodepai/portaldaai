@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "bernie-sanders-projeto-lei-banir-superinteligencia",
+  noindex: true,
   title: "Bernie Sanders propõe lei para banir a 'superinteligência' artificial",
   author: "Bruno Danello",
   summary:

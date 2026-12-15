@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "factory-triplica-avaliacao-5-bilhoes-codificacao-autonoma",
+  noindex: true,
   title: "Startup de codificação autônoma Factory triplica avaliação para US$ 5 bilhões",
   author: "Bruno Danello",
   summary:

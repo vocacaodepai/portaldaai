@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "pony-ai-verne-zagreb-robotaxi-sem-operador-europa",
+  noindex: true,
   title: "Pony.ai e Verne lançam robotáxi totalmente sem operador de segurança na Europa",
   author: "Bruno Danello",
   summary:

@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "openevidence-capta-250-milhoes-15-bilhoes-oncologia",
+  noindex: true,
   title: "OpenEvidence capta US$ 250 milhões, chega a US$ 15 bilhões e anuncia entrada em desenvolvimento de medicamentos oncológicos",
   author: "Bruno Danello",
   summary:

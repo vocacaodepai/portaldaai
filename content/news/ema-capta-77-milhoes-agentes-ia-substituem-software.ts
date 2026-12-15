@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "ema-capta-77-milhoes-agentes-ia-substituem-software",
+  noindex: true,
   title: "Startup Ema capta US$ 77 milhões apostando que agentes de IA vão substituir softwares corporativos",
   author: "Bruno Danello",
   summary:

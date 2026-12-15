@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "cohere-ceo-chama-orgao-padroes-ia-de-cartel",
+  noindex: true,
   title: "CEO da Cohere chama proposta de órgão de padrões da IA de 'cartel'",
   author: "Bruno Danello",
   summary:

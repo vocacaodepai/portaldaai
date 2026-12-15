@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "opentext-cohere-parceria-ia-agentica-setores-regulados",
+  noindex: true,
   title: "OpenText e Cohere firmam parceria para levar IA agêntica a setores regulados",
   author: "Bruno Danello",
   summary:

@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "a16z-lanca-academia-alternativa-faculdade-ia-grandes-empresas",
+  noindex: true,
   title: "a16z lança 'academia' de dois anos sem faculdade para formar talento em IA, com Anthropic, Google, Meta e OpenAI como parceiros",
   author: "Bruno Danello",
   summary:

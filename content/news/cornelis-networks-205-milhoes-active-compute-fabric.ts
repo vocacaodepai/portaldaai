@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "cornelis-networks-205-milhoes-active-compute-fabric",
+  noindex: true,
   title: "Cornelis Networks capta US$ 205 milhões para desafiar a Nvidia em redes de IA",
   author: "Bruno Danello",
   summary:

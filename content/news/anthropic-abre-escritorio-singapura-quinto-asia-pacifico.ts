@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "anthropic-abre-escritorio-singapura-quinto-asia-pacifico",
+  noindex: true,
   title: "Anthropic vai abrir escritório em Singapura em outubro, o quinto na Ásia-Pacífico",
   author: "Bruno Danello",
   summary:

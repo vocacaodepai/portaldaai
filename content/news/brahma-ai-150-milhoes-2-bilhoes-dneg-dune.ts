@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "brahma-ai-150-milhoes-2-bilhoes-dneg-dune",
+  noindex: true,
   title: "Brahma AI, ligada ao estúdio de efeitos de 'Duna', capta US$ 150 milhões e vale US$ 2 bilhões",
   author: "Bruno Danello",
   summary:

@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "sakana-ai-contrata-schmidhuber-conselheiro-cientifico",
+  noindex: true,
   title: "Sakana AI contrata Jürgen Schmidhuber, 'pai' da IA moderna, como conselheiro científico-chefe",
   author: "Bruno Danello",
   summary:
