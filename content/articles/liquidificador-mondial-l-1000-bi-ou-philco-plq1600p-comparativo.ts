@@ -87,10 +87,10 @@ export const article: Article = {
       <figcaption>Foto oficial: Philco</figcaption>
     </figure>
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/dp/B0B6QCGDY3?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
+      <a href="https://www.amazon.com.br/dp/B0B3Y6518Y?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
     </div>
-    <p>O <a href="https://www.amazon.com.br/dp/B0B6QCGDY3?tag=portaldaai-20" rel="sponsored noopener noreferrer">Philco PLQ1600P</a> chega com 1.200 W e 6 lâminas de aço inox, segundo a loja oficial. Em vez de só girar o seletor, ele tem botões de gelo, pulsar e turbo, que facilitam quem bate gelo ou grãos com frequência. A tampa tem dosador e o aparelho guarda o fio.</p>
-    <p>O contraponto é o histórico curto: cerca de 140 avaliações com nota 4,2 no anúncio de 110 V. Isso não condena o modelo, mas dá menos segurança sobre durabilidade do que a base do Mondial.</p>
+    <p>O <a href="https://www.amazon.com.br/dp/B0B3Y6518Y?tag=portaldaai-20" rel="sponsored noopener noreferrer">Philco PLQ1600P</a> chega com 1.200 W e 6 lâminas de aço inox, segundo a loja oficial. Em vez de só girar o seletor, ele tem botões de gelo, pulsar e turbo, que facilitam quem bate gelo ou grãos com frequência. A tampa tem dosador e o aparelho guarda o fio.</p>
+    <p>O contraponto é o histórico curto: cerca de 140 avaliações com nota 4,2 no anúncio de 110 V, que está sem estoque no momento; os botões do Philco levam ao anúncio de 220 V. Isso não condena o modelo, mas dá menos segurança sobre durabilidade do que a base do Mondial.</p>
 
     <h2>O que muda no uso do dia a dia</h2>
     <p>Para vitamina de banana, suco de laranja com cenoura e molho de tomate, os dois entregam o serviço sem drama. A potência extra do Philco ajuda quando a jarra vai cheia de gelo ou de fruta congelada, e o botão de turbo dá um empurrão final.</p>
@@ -107,7 +107,7 @@ export const article: Article = {
     <p><em>Observação: esta faixa é o preço consultado na internet como um todo (lojas, comparadores de preço e site do fabricante), não apenas na Amazon. O valor do dia aparece ao clicar no botão de compra.</em></p>
 
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/dp/B0B6QCGDY3?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
+      <a href="https://www.amazon.com.br/dp/B0B3Y6518Y?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
     </div>
 
     <h2>Gelo, grãos e preparos pesados</h2>
@@ -135,7 +135,7 @@ export const article: Article = {
       <a href="https://www.amazon.com.br/dp/B07FWR743B?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
     </div>
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/dp/B0B6QCGDY3?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
+      <a href="https://www.amazon.com.br/dp/B0B3Y6518Y?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
     </div>
   `,
   faq: [
