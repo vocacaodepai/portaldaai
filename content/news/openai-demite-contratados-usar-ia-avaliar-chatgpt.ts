@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "openai-demite-contratados-usar-ia-avaliar-chatgpt",
+  noindex: true,
   title: "OpenAI demite prestadores de serviço flagrados usando IA para avaliar respostas do ChatGPT",
   author: "Bruno Danello",
   summary:

@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "higgsfield-integra-claude-opus-5-5-motion-design-after-effects",
+  noindex: true,
   title: "Higgsfield integra Claude Opus 5.5 para criar motion design editável",
   summary:
     "A ferramenta de vídeo com IA passa a usar o modelo da Anthropic para montar projeto completo de After Effects, com camadas e animação prontas para editar.",

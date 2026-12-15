@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "muse-meta-modelo-openai-disfarcado-azure-muse-special",
+  noindex: true,
   title: "Pesquisador encontra indícios de que o Muse, da Meta, usa em segredo um modelo da OpenAI por trás dos bastidores",
   author: "Bruno Danello",
   summary:

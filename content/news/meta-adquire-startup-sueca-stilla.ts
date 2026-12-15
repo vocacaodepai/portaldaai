@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "meta-adquire-startup-sueca-stilla",
+  noindex: true,
   title: "Meta compra a startup sueca Stilla.ai para reforçar IA de vendas",
   author: "Bruno Danello",
   summary:

@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "ia-quase-provoca-interceptacao-navio-chines-eua",
+  noindex: true,
   title: "Relatório de IA com erro quase levou militares dos EUA a interceptar navio chinês no Oriente Médio",
   author: "Bruno Danello",
   summary:

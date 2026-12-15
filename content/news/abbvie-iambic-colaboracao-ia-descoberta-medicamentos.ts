@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "abbvie-iambic-colaboracao-ia-descoberta-medicamentos",
+  noindex: true,
   title: "AbbVie e Iambic fecham parceria para acelerar descoberta de medicamentos com IA",
   author: "Bruno Danello",
   summary:

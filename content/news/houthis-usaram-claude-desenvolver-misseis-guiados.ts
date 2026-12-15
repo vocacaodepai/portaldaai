@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "houthis-usaram-claude-desenvolver-misseis-guiados",
+  noindex: true,
   title: "Grupo do Iêmen tentou usar o Claude para desenvolver mísseis guiados",
   author: "Bruno Danello",
   summary:

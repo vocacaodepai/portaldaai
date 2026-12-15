@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "rei-charles-iii-lideres-ia-dumfries-house",
+  noindex: true,
   title: "Rei Charles III reúne líderes de IA e alerta sobre 'perigos existenciais'",
   author: "Bruno Danello",
   summary:

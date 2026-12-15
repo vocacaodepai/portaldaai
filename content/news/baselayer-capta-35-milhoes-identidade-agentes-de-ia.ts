@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "baselayer-capta-35-milhoes-identidade-agentes-de-ia",
+  noindex: true,
   title: "Startup capta US$ 35 milhões para criar 'identidade digital' de agentes de IA e evitar fraudes",
   author: "Bruno Danello",
   summary:

@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "dymocks-tutoria-fecha-centros-sydney-recomenda-ia",
+  noindex: true,
   title: "Rede australiana de tutoria fecha centros em Sydney e recomenda que pais usem IA no lugar",
   author: "Bruno Danello",
   summary:

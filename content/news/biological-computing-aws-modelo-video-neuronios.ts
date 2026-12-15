@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "biological-computing-aws-modelo-video-neuronios",
+  noindex: true,
   title: "Startup usa medições de neurônios biológicos reais para acelerar modelo de vídeo por IA em parceria com a AWS",
   author: "Bruno Danello",
   summary:

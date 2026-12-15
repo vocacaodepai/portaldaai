@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "microsoft-google-modelos-codificacao-ia",
+  noindex: true,
   title: "Microsoft e Google se unem em modelos de codificação por IA",
   author: "Bruno Danello",
   summary:

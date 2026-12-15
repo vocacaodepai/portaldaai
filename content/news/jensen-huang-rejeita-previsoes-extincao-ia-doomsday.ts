@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "jensen-huang-rejeita-previsoes-extincao-ia-doomsday",
+  noindex: true,
   title: "Jensen Huang diz que chance de a IA acabar com a humanidade até 2030 é '0%' e chama previsões de 'irresponsáveis'",
   author: "Bruno Danello",
   summary:

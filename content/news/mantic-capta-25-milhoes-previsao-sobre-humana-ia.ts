@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "mantic-capta-25-milhoes-previsao-sobre-humana-ia",
+  noindex: true,
   title: "Startup britânica Mantic capta US$ 25 milhões para IA de previsão 'sobre-humana' depois de vencer competição de humanos",
   author: "Bruno Danello",
   summary:

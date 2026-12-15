@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "mirendil-negocia-1-bilhao-avaliacao-5-bilhoes",
+  noindex: true,
   title: "Startup de ex-pesquisadores da Anthropic negocia captar US$ 1 bilhão a uma avaliação de US$ 5 bilhões",
   author: "Bruno Danello",
   summary:

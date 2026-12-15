@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "bessemer-5-75-bilhoes-dois-fundos-ia",
+  noindex: true,
   title: "Bessemer capta US$ 5,75 bilhões em dois novos fundos dedicados a investir em IA",
   author: "Bruno Danello",
   summary:

@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "claude-calcula-amplitude-nove-loops-fisica-teorica-recorde",
+  noindex: true,
   title: "Claude calcula amplitude de espalhamento de nove loops e supera recorde de física teórica de 2023",
   author: "Bruno Danello",
   summary:

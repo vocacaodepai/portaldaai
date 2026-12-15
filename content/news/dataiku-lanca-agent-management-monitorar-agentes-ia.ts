@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "dataiku-lanca-agent-management-monitorar-agentes-ia",
+  noindex: true,
   title: "Dataiku lança produto para inventariar e monitorar agentes de IA espalhados por diferentes plataformas",
   author: "Bruno Danello",
   summary:

@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "claude-lidera-26-por-cento-pesquisa-proxima-versao",
+  noindex: true,
   title: "Anthropic diz que o Claude já lidera 26% da pesquisa que cria sua próxima versão",
   author: "Bruno Danello",
   summary:

@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "pesquisa-sanoma-professores-europeus-ia-63-por-cento",
+  noindex: true,
   title: "Pesquisa mostra que 63% dos professores europeus já usam IA, mas querem ferramentas feitas para educação",
   author: "Bruno Danello",
   summary:

@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "openai-libera-avaliacoes-seguranca-terceiros-durante-treinamento",
+  noindex: true,
   title: "OpenAI vai permitir que terceiros avaliem segurança de modelos já durante o treinamento",
   author: "Bruno Danello",
   summary:

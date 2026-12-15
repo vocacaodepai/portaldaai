@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "canada-alemanha-300-milhoes-lawzero-bengio",
+  noindex: true,
   title: "Canadá e Alemanha investem até US$ 300 milhões na ONG de IA segura de Bengio",
   author: "Bruno Danello",
   summary:

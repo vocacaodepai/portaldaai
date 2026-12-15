@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "ando-capta-20-milhoes-chat-equipe-agentes-de-ia",
+  noindex: true,
   title: "Ando sai da toca com US$ 20 milhões para criar um chat de equipe onde agentes de IA participam como membros",
   author: "Bruno Danello",
   summary:

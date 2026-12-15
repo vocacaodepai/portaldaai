@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "google-deepmind-gemini-4-lancamento-antecipado-kavukcuoglu",
+  noindex: true,
   title: "Novo chefe do Google DeepMind quer lançar o Gemini 4 bem antes do previsto",
   author: "Bruno Danello",
   summary:

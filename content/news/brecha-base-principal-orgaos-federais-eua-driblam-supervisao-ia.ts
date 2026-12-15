@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "brecha-base-principal-orgaos-federais-eua-driblam-supervisao-ia",
+  noindex: true,
   title: "Prazo de conformidade em IA do governo dos EUA vira alvo de crítica por 'brecha' que esvazia a fiscalização",
   author: "Bruno Danello",
   summary:

@@ -2,6 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "alphabet-intrinsic-core-codigo-aberto-robotica-roscon",
+  noindex: true,
   title: "Alphabet abre o código do Intrinsic Core, sua plataforma de robótica industrial",
   author: "Bruno Danello",
   summary:
