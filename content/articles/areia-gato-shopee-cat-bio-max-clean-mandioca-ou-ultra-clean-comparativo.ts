@@ -3,9 +3,9 @@ import type { Article } from "@/lib/types";
 export const article: Article = {
   slug: "areia-gato-shopee-cat-bio-max-clean-mandioca-ou-ultra-clean-comparativo",
   title: "Areia de gato Cat Bio na Shopee: Max Clean, Mandioca ou Ultra Clean?",
-  seoTitle: "Areia Cat Bio: Max Clean, Mandioca ou Ultra Clean",
+  seoTitle: "Areia para gato Cat Bio: qual escolher entre as 3",
   excerpt: "Comparamos as areias higiênicas biodegradáveis Cat Bio Max Clean, Mandioca e Ultra Clean vendidas na Shopee, com tamanho do grão, ingredientes, torrão, controle de odor e qual escolher.",
-  metaDescription: "Cat Bio Max Clean, Mandioca ou Ultra Clean: comparativo de areia biodegradável para gatos vendida na Shopee, com grãos, ingredientes, formação de torrão, odor e qual comprar.",
+  metaDescription: "Qual areia para gato Cat Bio escolher? Max Clean, Mandioca ou Ultra Clean comparadas: grão, ingredientes, torrão, odor e rastro em casa, com a nossa indicação.",
   category: "ai-indica",
   productCategory: "pet",
   productSubcategory: "areia-gato",

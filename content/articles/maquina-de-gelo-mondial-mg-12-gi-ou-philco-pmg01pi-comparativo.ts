@@ -114,10 +114,10 @@ export const article: Article = {
       <figcaption>Mondial MG-12-GI. Foto: Mondial (imagem oficial do produto)</figcaption>
     </figure>
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/dp/B0CXY7Y623?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
+      <a href="https://www.amazon.com.br/dp/B0CXY7Q9FV?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
     </div>
     <p>A MG-12-GI é a máquina de gelo mais conhecida da Mondial e a que tem o ciclo mais curto no papel: a marca anuncia 9 cubos a cada 8 minutos e, na ficha técnica, um tempo de preparo de 8 a 12 minutos, conforme a água e o ambiente. A produção chega a 12 kg por dia, com escolha entre cubo pequeno e grande antes de cada ciclo. O reservatório leva 1,3 litro, e o painel digital avisa quando falta água ou quando o cesto encheu.</p>
-    <p>Dois detalhes ajudam no uso: a tampa com visor, para acompanhar a produção sem abrir, e a válvula de saída de água, que facilita esvaziar a máquina antes de guardar. Vem com cesto e pá. Na Amazon, a média é de 4,6 de 5 tanto na versão de 127 V (link acima, mais de 600 avaliações) quanto na de 220 V (<a href="https://www.amazon.com.br/dp/B0CXY7Q9FV?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">anúncio 220 V</a>, mais de 500). O que pesa contra é o reservatório menor que o da Philco: em festa, você vai completar a água com mais frequência.</p>
+    <p>Dois detalhes ajudam no uso: a tampa com visor, para acompanhar a produção sem abrir, e a válvula de saída de água, que facilita esvaziar a máquina antes de guardar. Vem com cesto e pá. Na Amazon, a média é de 4,6 de 5 tanto na versão de 220 V (<a href="https://www.amazon.com.br/dp/B0CXY7Q9FV?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">anúncio 220 V</a>, o link dos botões desta página, mais de 500 avaliações) quanto na de 127 V (mais de 600). O anúncio de 127 V está sem estoque no momento; se a sua tomada é de 127 V, confira na Amazon se ele voltou antes de comprar. O que pesa contra é o reservatório menor que o da Philco: em festa, você vai completar a água com mais frequência.</p>
 
     <h2>Philco PMG01PI: reservatório maior e função limpeza</h2>
     <figure>
@@ -141,7 +141,7 @@ export const article: Article = {
     </ul>
     <p>Para guardar o gelo no churrasco, a <a href="/artigos/caixa-termica-mor-26-litros-ou-soprano-tropical-32-litros-comparativo">caixa térmica Mor 26 L ou Soprano 32 L</a> e o <a href="/artigos/termolar-supertermo-5-litros-garrafao-termico-shopee-vale-a-pena">garrafão térmico Termolar de 5 litros</a> seguram a temperatura por horas. Para a carne, veja a <a href="/artigos/churrasqueira-eletrica-apartamento-philco-pcq10a-britania-bcq10a-comparativo">churrasqueira elétrica para apartamento</a> e o <a href="/artigos/kit-churrasco-tramontina-plenus-ou-tradicional-madeira-comparativo">kit churrasco Tramontina</a>.</p>
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/dp/B0CXY7Y623?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
+      <a href="https://www.amazon.com.br/dp/B0CXY7Q9FV?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
     </div>
 
     <h2>Variação de preço</h2>
@@ -161,7 +161,7 @@ export const article: Article = {
     <p>A Mondial MG-12-GI Turbo Ice Premium leva a nossa nota de 8,2 e a indicação principal: ciclo mais curto, dois tamanhos de cubo, válvula para esvaziar, cesto e pá na caixa e média de 4,6 de 5 nas duas voltagens. A Philco PMG01PI fica com 7,7: tem o reservatório maior e função limpeza, mas o ciclo pode ser mais longo e a versão de 220 V é mal avaliada. Para ter gelo no churrasco de domingo e nas festas de fim de ano sem depender da forminha, a Mondial é a escolha mais segura.</p>
     <p>Se você vai receber muita gente, dá para pedir a uma IA o cálculo de gelo, bebida e carne por convidado, como mostramos em <a href="/artigos/amigo-secreto-e-lista-de-presentes-de-natal-com-ia-sorteio-orcamento-e-planilha">organizar as festas de fim de ano com IA</a>.</p>
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/dp/B0CXY7Y623?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
+      <a href="https://www.amazon.com.br/dp/B0CXY7Q9FV?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
     </div>
   `,
   faq: [
