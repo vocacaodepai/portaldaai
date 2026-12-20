@@ -3,7 +3,7 @@ import type { Article } from "@/lib/types";
 export const article: Article = {
   slug: "alucinacao-de-ia-como-checar-se-a-resposta-esta-certa",
   title: "Alucinação de IA: como checar se a resposta está certa",
-  seoTitle: "Alucinação de IA: como checar se a resposta está certa",
+  seoTitle: "Alucinação de IA: o que é e como checar em 5 passos",
   excerpt:
     "Alucinação de IA é quando o chatbot inventa fatos, leis e links com ar de certeza. Veja por que acontece, os sinais de alerta e como checar em 5 passos.",
   metaDescription:
@@ -11,6 +11,7 @@ export const article: Article = {
   category: "iniciantes",
   articleSubcategory: "conceitos",
   date: "2026-10-08",
+  updated: "2026-12-20",
   readTime: 9,
   imageQuery: "magnifying glass checking document",
   coverImage: {
@@ -141,6 +142,14 @@ suposição, diga como eu poderia conferir em fonte oficial.</code></pre>
     <p>Em saúde, use para montar a lista de perguntas da consulta, nunca para trocar o diagnóstico. Em direito, a revisão de documentos ganha velocidade, como mostra o texto sobre <a href="/artigos/ia-para-contratos-revisar-documentos-juridicos-mais-rapido">IA para contratos</a>, mas a cláusula que vai valer precisa de advogado. Em finanças, o guia sobre <a href="/artigos/como-usar-ia-para-investir-na-bolsa-sem-complicar">investir na bolsa com IA</a> e o de <a href="/artigos/como-usar-ia-para-organizar-financas-pessoais">organizar finanças pessoais</a> servem de apoio, com a conferência dos números feita por você.</p>
 
     <div class="callout-box callout-bad"><span class="callout-label">Nunca faça</span><p>Não cole a resposta de um chatbot em petição, laudo, contrato, declaração de imposto ou receita sem que um profissional da área leia e assine.</p></div>
+
+    <h2>IA com busca na web também erra: o que conferir nas fontes</h2>
+
+    <p>Ferramentas que pesquisam na internet e mostram links ao lado da resposta alucinam menos em fato recente, mas o risco muda de lugar. O erro passa a ser a fonte que não diz o que a resposta afirma: o link existe, abre, e o trecho citado é outro assunto ou outra versão da regra.</p>
+
+    <p>Faça uma conferência rápida em três pontos. Abra o link e use Ctrl+F para procurar o número, o nome ou o termo que a resposta citou. Veja a data da página, porque lei, preço e regra de plano mudam. E confirme quem publicou: site do órgão, da empresa ou do autor vale mais que um blog que repete a informação sem fonte.</p>
+
+    <p>Se a página não sustentar a frase, trate a frase como não confirmada, mesmo que a resposta venha com três links. Quantidade de links não substitui a leitura de um deles.</p>
 
     <h2>Erros comuns de quem usa IA sem checar</h2>
 

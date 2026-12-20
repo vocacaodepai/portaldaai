@@ -11,6 +11,7 @@ export const article: Article = {
   category: "carreira",
   articleSubcategory: "entrevistas-e-recolocacao",
   date: "2026-10-17",
+  updated: "2026-12-20",
   readTime: 7,
   imageQuery: "video call interview headset home office",
   seed: 388,
@@ -54,6 +55,20 @@ export const article: Article = {
     <p>Exemplo curto, para uma vaga de atendimento: "Na loja onde trabalhei, os pedidos atrasavam nas segundas. Minha tarefa era reduzir as reclamações. Montei uma planilha de prioridades e combinei horários de separação com o estoque. Em dois meses, as reclamações da semana caíram de cerca de 12 para 4" (números ilustrativos). Substitua pelos fatos da sua história. Nunca invente resultado: a checagem de referências é comum, e o texto sobre <a href="/artigos/sindrome-do-impostor-usar-ia-nao-te-torna-menos-capaz">síndrome do impostor</a> ajuda a reconhecer o que você realmente fez.</p>
 
     <p>Cuide também da forma. Olhe para a câmera, não para a sua própria imagem na tela, fale um pouco mais devagar que na conversa do dia a dia e faça uma pausa curta antes de começar cada resposta. Se o sistema mostra um cronômetro, treine com ele: terminar uma resposta com dez segundos de sobra transmite mais segurança do que ser cortado no meio da frase. Se houver chance de regravar, use no máximo uma vez, para não perder o tom natural.</p>
+
+    <h2>Na hora de gravar: o roteiro dos últimos 10 minutos</h2>
+
+    <p>Quem trava na gravação costuma tropeçar em detalhe prático, não em conteúdo. Antes de apertar o botão, faça esta revisão curta:</p>
+
+    <ul class="checklist">
+      <li>Feche outros aplicativos e silencie as notificações do celular ou do computador.</li>
+      <li>Deixe água por perto e as cinco histórias anotadas em tópicos, fora do enquadramento da câmera.</li>
+      <li>Leia a primeira pergunta com calma e só comece quando souber a frase de abertura.</li>
+      <li>Se errar no meio, termine a ideia em vez de recomeçar a cada tropeço: pequenas pausas passam despercebidas.</li>
+      <li>Ao final, confira se o envio foi confirmado na plataforma e guarde a mensagem de confirmação.</li>
+    </ul>
+
+    <p>Treine essa sequência uma vez antes do dia. Quem já fez o ensaio completo, com cronômetro e envio simulado, chega mais tranquilo e responde mais perto do que realmente faria numa conversa.</p>
 
     <h2>Treinando com um assistente de IA</h2>
 
