@@ -99,10 +99,10 @@ export const article: Article = {
       <figcaption>Foto oficial: Tramontina</figcaption>
     </figure>
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/dp/B0776X8VRQ?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Tramontina AP1500T na Amazon agora ↗</a>
+      <a href="https://www.amazon.com.br/dp/B0776SYTRT?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Tramontina AP1500T na Amazon agora ↗</a>
     </div>
-    <p>O <a href="https://www.amazon.com.br/dp/B0776X8VRQ?tag=portaldaai-20" rel="sponsored noopener noreferrer">AP1500T</a> sobe para 1500 W e 11.000 rpm, com o mesmo corte de 28 cm e o mesmo fio de nylon. A potência extra ajuda quando o mato é mais alto, o capim é mais grosso ou o terreno está sem cuidado há tempo, e o motor sofre menos para manter a rotação.</p>
-    <p>Ele pesa 2,66 kg, apenas 80 g a mais que o AP1000T, e as páginas da Amazon que consultamos mostram mais de 4 mil avaliações com nota de 4,7 de 5 para a versão de 220 V. Em contrapartida, consome mais energia e custa mais, e para grama baixa a diferença de corte não aparece.</p>
+    <p>O <a href="https://www.amazon.com.br/dp/B0776SYTRT?tag=portaldaai-20" rel="sponsored noopener noreferrer">AP1500T</a> sobe para 1500 W e 11.000 rpm, com o mesmo corte de 28 cm e o mesmo fio de nylon. A potência extra ajuda quando o mato é mais alto, o capim é mais grosso ou o terreno está sem cuidado há tempo, e o motor sofre menos para manter a rotação.</p>
+    <p>Ele pesa 2,66 kg, apenas 80 g a mais que o AP1000T, e as páginas da Amazon que consultamos mostram mais de 4 mil avaliações com nota de 4,7 de 5 para o AP1500T. Em contrapartida, consome mais energia e custa mais, e para grama baixa a diferença de corte não aparece.</p>
 
     <h2>Tramontina APB1000T: o bipartido que cabe no armário</h2>
     <figure>
@@ -157,7 +157,7 @@ export const article: Article = {
     </table>
     <p>Essa faixa é o preço consultado na internet como um todo (lojas, comparadores de preço e site do fabricante), não apenas na Amazon. O APB1000T e o AP1000T costumam sair mais em conta, e o AP1000T tem o melhor custo-benefício para a maioria, por unir preço, avaliações e potência suficiente. O AP1500T vale o acréscimo só para quem tem mato denso. O preço do dia aparece ao clicar no botão de compra.</p>
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/dp/B0776X8VRQ?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Tramontina AP1500T na Amazon agora ↗</a>
+      <a href="https://www.amazon.com.br/dp/B0776SYTRT?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Tramontina AP1500T na Amazon agora ↗</a>
     </div>
     <div class="buy-btn">
       <a href="https://www.amazon.com.br/dp/B0DXLD751D?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Tramontina APB1000T na Amazon agora ↗</a>

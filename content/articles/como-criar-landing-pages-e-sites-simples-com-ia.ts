@@ -10,7 +10,7 @@ export const article: Article = {
     "Landing page com IA: como criar sites simples sem programar, quais ferramentas usar (preços verificados), prompts prontos e checklist antes de publicar.",
   category: "ferramentas",
   date: "2026-09-19",
-  updated: "2026-09-27",
+  updated: "2026-12-20",
   readTime: 8,
   imageQuery: "website builder landing page",
   coverImage: {
@@ -113,6 +113,18 @@ Briefing:
       <li><strong>Não testar no celular.</strong> A maior parte dos cliques vem do Instagram e do WhatsApp, ou seja, do celular. Abra no seu, no 4G, antes de divulgar.</li>
       <li><strong>Assinar 48 meses no primeiro dia.</strong> Comece no gratuito, valide que a página traz contato e só depois pague por domínio próprio.</li>
     </ul>
+
+    <h2>Como saber se a página está funcionando</h2>
+
+    <p>Sem medir, você não sabe se o problema é o texto, o botão ou a falta de visita. Comece com três números simples, anotados toda semana: quantas pessoas abriram a página, quantas clicaram no botão principal e quantas realmente entraram em contato.</p>
+
+    <ul>
+      <li><strong>Visitas:</strong> o painel da própria ferramenta ou o Google Analytics mostram de onde elas vieram.</li>
+      <li><strong>Cliques no botão:</strong> se muita gente chega e poucos clicam, o título ou a oferta não está claro. Mude uma coisa por vez, para saber o que fez diferença.</li>
+      <li><strong>Contatos:</strong> se há cliques, mas ninguém escreve, confira se o link do WhatsApp abre com a mensagem certa e se o formulário envia de verdade.</li>
+    </ul>
+
+    <p>Use um link diferente para cada origem (um na bio do Instagram, outro na assinatura de e-mail) para descobrir qual canal traz contato. Mexa na página só depois de algumas semanas de dados: ajustar todo dia impede de ver o que funcionou.</p>
 
     <h2>Quando não usar IA para fazer a página</h2>
 
