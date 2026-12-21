@@ -7,7 +7,7 @@ export const article: Article = {
   excerpt:
     "Ask Gemini no Google Chat busca em Gmail, Drive e Agenda, cria rascunhos e agenda reuniões. Veja quem tem acesso, como abrir e os limites de uso hoje.",
   metaDescription:
-    "Ask Gemini no Google Chat: o que a ferramenta faz, em quais planos do Workspace aparece, como abrir com Ctrl+G, o que mudou no painel lateral e quais limites valem.",
+    "Ask Gemini no Google Chat: o que faz, quais planos do Workspace têm, como abrir com Ctrl+G e os limites de uso que valem desde 01/10/2026.",
   category: "ferramentas",
   date: "2026-10-21",
   readTime: 7,

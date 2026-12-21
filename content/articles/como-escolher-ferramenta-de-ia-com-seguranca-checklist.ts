@@ -3,7 +3,7 @@ import type { Article } from "@/lib/types";
 export const article: Article = {
   slug: "como-escolher-ferramenta-de-ia-com-seguranca-checklist",
   title: "Como escolher ferramenta de IA com segurança: checklist",
-  seoTitle: "Como escolher ferramenta de IA com segurança: checklist",
+  seoTitle: "Como escolher ferramenta de IA com segurança (10 min)",
   excerpt:
     "Como escolher ferramenta de IA com segurança: checklist de 10 minutos para checar quem está por trás, o uso dos seus dados, o cancelamento e o preço real.",
   metaDescription:

@@ -131,7 +131,7 @@ export const article: Article = {
       <figcaption>Philco PBE11. Foto: Philco (imagem oficial do produto)</figcaption>
     </figure>
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/dp/B0CXQ5RKSY?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
+      <a href="https://s.shopee.com.br/LpkUMOZz8" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Shopee ↗</a>
     </div>
     <p>O PBE11 também gela por compressor, que a Philco chama de turbo compressor, com gás R600a e sem CFC. A ficha oficial informa 1,1 litro de água gelada por hora, temperatura entre 6 e 12 °C (varia com a temperatura do ambiente), vazão de 2 litros por minuto nas duas torneiras, bandeja coletora removível e sistema perfurador de garrafão: você encaixa o galão com a tampa e o bebedouro fura o lacre, sem derramar e sem a água ter contato com a mão.</p>
     <p>O visual é mais moderno que o do IBBL, com painel de luzes e acionamento por botão, e as medidas do anúncio (42,6 x 27 x 29 cm) o colocam como o mais estreito dos três. A média na Amazon é de 4,3 de 5 em cerca de 150 avaliações na versão de 127 V, a mais baixa entre os dois com compressor. A garantia é de 360 dias.</p>
@@ -166,7 +166,7 @@ export const article: Article = {
     <p>O Cadence Aguô é o que costuma sair mais em conta, com folga. Em custo-benefício entre os modelos com compressor, o IBBL Compact compensa a diferença para o PBE11 pela vazão maior, pela água gelada por hora e pela nota mais alta dos compradores; o PBE11 vale quando aparece bem abaixo do IBBL e o perfurador de garrafão pesa na sua escolha.</p>
     <p><em>Observação: esta faixa é o preço consultado na internet como um todo (lojas, comparadores de preço e site do fabricante), não apenas na Amazon. O valor do dia aparece ao clicar no botão de compra.</em></p>
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/dp/B0CXQ5RKSY?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
+      <a href="https://s.shopee.com.br/LpkUMOZz8" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Shopee ↗</a>
     </div>
 
     <h2>Veredito: qual bebedouro de mesa comprar</h2>
