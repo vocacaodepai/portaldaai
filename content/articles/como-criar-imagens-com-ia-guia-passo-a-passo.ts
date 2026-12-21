@@ -3,11 +3,11 @@ import type { Article } from "@/lib/types";
 export const article: Article = {
   slug: "como-criar-imagens-com-ia-guia-passo-a-passo",
   title: "Como criar imagens com IA: guia passo a passo para iniciantes",
-  seoTitle: "Como criar imagens com IA: guia passo a passo",
+  seoTitle: "Como criar imagens com IA: passo a passo e prompts",
   excerpt:
     "Como criar imagens com IA sem saber desenhar: ferramentas gratuitas, o prompt certo e os erros que estragam o resultado. Passo a passo simples.",
   metaDescription:
-    "Como criar imagens com IA do zero: ferramentas gratuitas e pagas, prompt em português, exemplo prático e os erros mais comuns de quem está começando.",
+    "Como criar imagens com IA do zero: ferramentas gratuitas, prompt em português com exemplo pronto e os erros que estragam o resultado de quem começa.",
   category: "iniciantes",
   articleSubcategory: "apps-e-tarefas",
   date: "2026-09-29",
