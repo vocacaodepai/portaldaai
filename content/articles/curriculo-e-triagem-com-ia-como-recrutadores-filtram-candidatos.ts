@@ -37,7 +37,7 @@ export const article: Article = {
 
     <p>Na prática, há duas etapas em que a tecnologia atua. A primeira é a ordenação das candidaturas que chegam a uma vaga. O <a href="https://www.gupy.io/blog-do-emprego/etapas-do-recrutamento" target="_blank" rel="noopener noreferrer">blog da Gupy sobre as etapas do recrutamento</a> explica que a ordenação inicial analisa os campos Habilidades e Experiência do currículo e verifica se a pessoa atende aos requisitos mínimos definidos pela empresa. Essa ordenação, segundo o texto, é o ponto de partida e influencia a posição inicial na vaga.</p>
 
-    <p>A segunda é a busca ativa, em que o recrutador procura perfis. É aí que entram ferramentas como o agente do LinkedIn, tema da próxima seção. Em ambos os casos, o que a tecnologia lê é texto: cargos, tempo, habilidades, formação e resultados. O que está confuso, vazio ou desatualizado perde espaço.</p>
+    <p>A segunda é a busca ativa, em que o recrutador procura perfis. É aí que entram ferramentas como o agente do LinkedIn, tema da próxima seção. Em ambos os casos, o que a tecnologia lê é texto: cargos, tempo, habilidades, formação e resultados. O que está confuso, vazio ou desatualizado perde espaço. Se você acha que uma decisão automatizada te prejudicou, o texto sobre <a href="/artigos/decisao-automatizada-lgpd-como-pedir-revisao-de-uma-ia">decisão automatizada e a LGPD</a> explica como pedir revisão.</p>
 
     <p>Se você ainda não conhece o cenário geral de vagas, o levantamento sobre <a href="/artigos/vagas-de-ia-no-brasil-quais-cargos-contratando-2026">vagas de IA no Brasil</a> e o texto sobre <a href="/artigos/empregos-que-a-ia-vai-transformar-como-se-preparar">empregos que a IA vai transformar</a> ajudam a escolher onde investir o seu tempo.</p>
 
@@ -72,7 +72,7 @@ export const article: Article = {
 
     <h2>Prompts para adaptar o currículo sem inventar</h2>
 
-    <p>A IA generativa ajuda a comparar currículo e vaga, desde que você proíba invenções. Cole o texto sem dados sensíveis desnecessários (CPF, endereço completo) e confira cada linha do resultado. Mais ideias de ferramentas estão no guia <a href="/artigos/melhores-ias-para-criar-curriculo-e-carta-de-apresentacao">melhores IAs para criar currículo e carta de apresentação</a>.</p>
+    <p>A IA generativa ajuda a comparar currículo e vaga, desde que você proíba invenções. Cole o texto sem dados sensíveis desnecessários (CPF, endereço completo) e confira cada linha do resultado. Mais ideias de ferramentas estão no guia <a href="/artigos/melhores-ias-para-criar-curriculo-e-carta-de-apresentacao">melhores IAs para criar currículo e carta de apresentação</a>, e o passo a passo para usar as palavras da vaga sem inventar nada está em <a href="/artigos/adaptar-curriculo-para-cada-vaga-com-ia-palavras-da-vaga-sem-inventar">adaptar o currículo para cada vaga com IA</a>.</p>
 
     <pre><code>Compare meu currículo com a descrição da vaga abaixo. Liste: 1) requisitos obrigatórios que meu currículo já comprova, 2) requisitos que aparecem na vaga e que eu citei com outras palavras, 3) lacunas reais. Não invente experiência. Se algo não estiver no currículo, aponte como lacuna. Vaga: [cole] Currículo: [cole]</code></pre>
 

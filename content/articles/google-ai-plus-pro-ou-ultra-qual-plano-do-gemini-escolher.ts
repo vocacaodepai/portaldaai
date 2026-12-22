@@ -5,11 +5,12 @@ export const article: Article = {
   title: "Google AI Plus, Pro ou Ultra: qual plano do Gemini escolher",
   seoTitle: "Google AI Plus, Pro ou Ultra: qual plano escolher",
   excerpt:
-    "Compare os planos Google AI Plus, Pro e Ultra no Brasil: preços em reais verificados em 11/10/2026, limites do Gemini, armazenamento e para quem cada um compensa.",
+    "Compare os planos Google AI Plus, Pro e Ultra no Brasil: preços em reais conferidos em 22/12/2026, limites do Gemini, armazenamento e para quem cada um compensa.",
   metaDescription:
-    "Google AI Plus, Pro ou Ultra? Veja preços em reais, limites do Gemini, armazenamento e a oferta para estudantes, e descubra qual plano compensa para o seu uso.",
+    "Google AI Plus, Pro ou Ultra? Veja os preços em reais conferidos em dezembro de 2026, limites do Gemini e armazenamento, e descubra qual plano compensa para o seu uso.",
   category: "ferramentas",
   date: "2026-10-11",
+  updated: "2026-12-22",
   readTime: 7,
   imageQuery: "subscription plans comparison smartphone app",
   coverImage: {
@@ -23,16 +24,16 @@ export const article: Article = {
   kind: "guia",
   author: "Bruno Danello",
   keyPoints: [
-    "No Brasil, a página oficial mostrava em 11/10/2026 três planos pagos: Google AI Plus a R$ 24,99, AI Pro a R$ 96,99 e AI Ultra a partir de R$ 779,90 por mês.",
+    "No Brasil, a página oficial mostrava em 22/12/2026 (os mesmos valores de 11/10) três planos pagos: Google AI Plus a R$ 24,99, AI Pro a R$ 96,99 e AI Ultra a partir de R$ 779,90 por mês.",
     "A maior diferença entre eles é o limite de uso do Gemini, o armazenamento e os recursos extras, como créditos para vídeo no Flow e o acesso antecipado no Ultra.",
     "Para a maioria das pessoas, o plano gratuito ou o Plus resolve, e o Pro só compensa quando o limite, o espaço ou os recursos de Gmail e Docs fazem diferença no trabalho.",
   ],
   content: `
-    <p>O Google AI Plus é o plano certo para quem já bateu no limite do Gemini gratuito e quer mais espaço por pouco dinheiro, o AI Pro serve para quem usa IA todos os dias no trabalho ou nos estudos, e o Ultra é para uso intenso e profissional. No Brasil, os preços verificados em 11/10/2026 são R$ 24,99, R$ 96,99 e a partir de R$ 779,90 por mês.</p>
+    <p>O Google AI Plus é o plano certo para quem já bateu no limite do Gemini gratuito e quer mais espaço por pouco dinheiro, o AI Pro serve para quem usa IA todos os dias no trabalho ou nos estudos, e o Ultra é para uso intenso e profissional. No Brasil, os preços conferidos em 22/12/2026 são R$ 24,99, R$ 96,99 e a partir de R$ 779,90 por mês, os mesmos de outubro.</p>
     <p>Este guia compara os três, explica o que muda de verdade na prática e mostra quando vale ficar no gratuito. Todos os preços e limites vêm das páginas oficiais do Google e podem mudar, então confirme antes de assinar. A comparação com outros assistentes está nos guias do final.</p>
 
     <h2>O que cada plano do Google AI oferece no Brasil?</h2>
-    <p>A <a href="https://gemini.google/br/subscriptions/" rel="noopener noreferrer" target="_blank">página de assinaturas do Gemini para o Brasil</a> lista quatro opções, verificadas em 11/10/2026. Ela mostra o plano sem custo e três planos pagos, com limites de uso medidos em comparação com o gratuito ou com o Pro.</p>
+    <p>A <a href="https://gemini.google/br/subscriptions/" rel="noopener noreferrer" target="_blank">página de assinaturas do Gemini para o Brasil</a> lista quatro opções, conferidas de novo em 22/12/2026 (valores e créditos iguais aos de 11/10/2026). Ela mostra o plano sem custo e três planos pagos, com limites de uso medidos em comparação com o gratuito ou com o Pro.</p>
     <table>
       <thead>
         <tr><th>Plano</th><th>Preço por mês</th><th>Uso do Gemini</th><th>Armazenamento</th></tr>
@@ -49,7 +50,7 @@ export const article: Article = {
     <h2>Google AI Plus: quando vale pagar R$ 24,99</h2>
     <p>O Plus é a porta de entrada. Ele dobra o limite em relação ao plano gratuito, dá acesso ao modelo 3.1 Pro conforme a página e acrescenta 400 GB de armazenamento. Quem já paga por espaço extra no Google, para fotos e arquivos, pode encontrar aqui um bom custo-benefício, porque o plano junta espaço e mais IA.</p>
     <p>Vale para quem usa o Gemini algumas vezes por semana para resumir textos, escrever e-mails e estudar, e ocasionalmente esbarra no limite do plano grátis. Para esse perfil, o guia de <a href="/artigos/ia-gratis-ou-paga-o-que-vale-a-pena">IA grátis ou paga</a> ajuda a decidir sem pagar à toa. Se o seu uso é leve, o plano gratuito, que inclui geração de imagens, Deep Research e Gemini Live segundo a página, pode bastar.</p>
-    <p>A página também traz uma oferta para estudantes: o Google Gemini Student dá um ano do Plus sem custo, com promoção que a página diz estar perto de expirar. Quem se encaixa deve ler as regras na página e na área de ofertas para estudantes antes de se inscrever.</p>
+    <p>Em outubro, a página trazia uma oferta para estudantes, com um ano do Plus sem custo. Na conferência de 22/12/2026 essa oferta não aparece mais na página de assinaturas. Se você é estudante, procure a oferta na página do Google antes de pagar e só conte com ela se estiver ativa para a sua conta.</p>
 
     <h2>Google AI Pro: para quem usa IA todo dia</h2>
     <p>O Pro, a R$ 96,99, quadruplica o limite do gratuito e traz 5 TB de espaço, 1.000 créditos do Flow e YouTube Premium Lite, de acordo com a página brasileira. A <a href="https://one.google.com/about/google-ai-plans/" rel="noopener noreferrer" target="_blank">página internacional dos planos Google AI</a> também descreve recursos de IA no Gmail, Docs e Sheets, mas ela é voltada a outros países, então o que vale no Brasil deve ser conferido na página local.</p>
