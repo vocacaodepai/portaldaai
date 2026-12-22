@@ -143,6 +143,8 @@ Termine com 3 ações concretas para o próximo mês, cada uma com o valor que e
       <li>Anotei 3 ações para o mês e marquei o próximo sábado</li>
     </ul>
 
+    <p>Dois temas pedem um guia próprio: a <a href="/artigos/fatura-do-cartao-com-ia-assinaturas-esquecidas-rotativo-e-o-que-nao-enviar">fatura do cartão, com as assinaturas esquecidas e o rotativo</a>, e a <a href="/artigos/reserva-de-emergencia-para-quem-tem-renda-variavel-orcamento-com-ia-e-inss">reserva de emergência para quem tem renda variável</a>.</p>
+
     <p>Quando o mês começa a sobrar, dois caminhos se abrem. O primeiro é usar a mesma técnica para gastos grandes planejados, como o guia de <a href="/artigos/como-usar-ia-para-planejar-viagens-sem-perder-horas-pesquisando">planejar viagens com IA</a> faz com o orçamento de férias. O segundo é olhar para o lado da renda: as <a href="/artigos/10-formas-de-ganhar-dinheiro-com-inteligencia-artificial">formas reais de ganhar dinheiro com IA</a> listam serviços que dá para começar sem investimento, sem promessa de valor fixo.</p>
 
     <h2>Erros comuns de quem começa</h2>
