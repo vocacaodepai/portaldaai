@@ -20,6 +20,7 @@ export const article: Article = {
     credit: "StartupStockPhotos / Pixabay",
     creditUrl: "https://pixabay.com/photos/student-typing-keyboard-text-849825/",
   },
+  updated: "2026-12-23",
   seed: 199,
   kind: "guia",
   author: "Bruno Danello",
@@ -41,6 +42,11 @@ export const article: Article = {
     <p>Antes de começar, escreva um parágrafo sobre você e guarde para colar nos prompts. Troque nomes de empresas, chefes e colegas por termos genéricos, como &quot;minha empresa&quot; e &quot;meu gestor&quot;. Essa higiene simples evita expor dados que não precisam sair do seu controle, tema do texto sobre <a href="/artigos/ia-e-privacidade-o-que-voce-entrega-sem-perceber">privacidade ao usar IA</a>.</p>
 
     <p>Faça sessões curtas, de 20 a 30 minutos, com um objetivo por conversa. Ao final de cada uma, peça um resumo de cinco linhas com as decisões e as próximas ações e cole em um documento seu. Assim você constrói um diário de carreira que mostra a evolução do seu pensamento e evita repetir a mesma discussão toda vez que abrir um chat novo.</p>
+
+    <h2>Modelo de parágrafo de contexto para colar nos prompts</h2>
+    <p>Quem pula essa etapa costuma receber conselho genérico. Preencha o modelo abaixo uma vez, guarde num bloco de notas e cole no começo de cada conversa. Leva uns cinco minutos e muda bastante a resposta.</p>
+    <pre><code>Meu contexto: trabalho como [cargo] há [X] anos em [área], na cidade de [cidade]. Hoje ganho cerca de [faixa, se quiser informar]. O que mais me incomoda é [motivo]. O que eu faria de graça é [atividade]. Tenho [N] horas livres por semana e [limite, como orçamento ou família] que preciso respeitar. Não cite nem invente dados de salário: se precisar de um número, diga que preciso conferir em fonte atual.</code></pre>
+    <p>A última frase importa: ela reduz o risco de a IA inventar faixa salarial. Se mesmo assim aparecer um valor, trate como hipótese e confirme em anúncio de vaga ou conversa com alguém da área.</p>
 
     <h2>Os 7 prompts</h2>
     <h3>1. Diagnóstico de habilidades</h3>
