@@ -11,6 +11,7 @@ export const article: Article = {
   category: "iniciantes",
   articleSubcategory: "apps-e-tarefas",
   date: "2026-10-17",
+  updated: "2026-12-24",
   readTime: 6,
   imageQuery: "smartphone voice message headphones desk",
   seed: 384,
@@ -28,7 +29,7 @@ export const article: Article = {
 
     <h2>O que é a transcrição de mensagens de voz do WhatsApp</h2>
 
-    <p>É um recurso do próprio aplicativo que converte fala em texto. O <a href="https://blog.whatsapp.com/introducing-voice-message-transcripts?lang=pt" target="_blank" rel="noopener noreferrer">blog oficial do WhatsApp</a> anunciou a novidade em 21 de novembro de 2024, com liberação gradual e, no início, apenas alguns idiomas. Na página, consultada em 17/10/2026, a empresa descreve dois caminhos: um menu nas configurações, que liga ou desliga o recurso e define o idioma, e a opção de transcrever uma mensagem específica segurando-a.</p>
+    <p>É um recurso do próprio aplicativo que converte fala em texto. O <a href="https://blog.whatsapp.com/introducing-voice-message-transcripts?lang=pt" target="_blank" rel="noopener noreferrer">blog oficial do WhatsApp</a> anunciou a novidade em 21 de novembro de 2024, com liberação gradual e, no início, apenas alguns idiomas. Na página, consultada em 24/12/2026, a empresa descreve dois caminhos: um menu nas configurações, que liga ou desliga o recurso e define o idioma, e a opção de transcrever uma mensagem específica segurando-a.</p>
 
     <p>A Central de Ajuda do WhatsApp trata de pontos como idiomas aceitos, requisitos de aparelho (no iPhone, a página cita a Siri) e conversas em que a transcrição não funciona. Como essa lista muda com o tempo, vale conferir na <a href="https://faq.whatsapp.com/1165411581043811/?locale=pt_BR&cms_platform=iphone" target="_blank" rel="noopener noreferrer">Central de Ajuda</a> se o seu idioma e o seu aparelho entram.</p>
 
@@ -73,7 +74,7 @@ export const article: Article = {
 
     <h2>Quando juntar a transcrição com uma IA</h2>
 
-    <p>A transcrição responde "o que ele disse". Uma IA responde "e o que eu faço com isso". A <a href="https://support.google.com/gemini/answer/14903178?hl=pt-BR" target="_blank" rel="noopener noreferrer">página de ajuda do Gemini</a> informa (conferido em 17/10/2026) que o aplicativo aceita até 10 arquivos por comando e, no caso de áudios, até 10 minutos somados, subindo para 3 horas para assinantes do Google AI Pro ou Ultra. Dá para mandar um áudio de reunião e pedir um resumo.</p>
+    <p>A transcrição responde "o que ele disse". Uma IA responde "e o que eu faço com isso". A <a href="https://support.google.com/gemini/answer/14903178?hl=pt-BR" target="_blank" rel="noopener noreferrer">página de ajuda do Gemini</a> informa (conferido em 24/12/2026) que o aplicativo aceita até 10 arquivos por comando e, no caso de áudios, até 10 minutos somados, subindo para 3 horas para assinantes do Google AI Pro ou Ultra. Dá para mandar um áudio de reunião e pedir um resumo.</p>
 
     <p>Prompts que funcionam bem para áudio:</p>
 
@@ -90,6 +91,15 @@ export const article: Article = {
     <p>Esse tipo de rotina combina com o atendimento organizado. O guia de <a href="/artigos/como-automatizar-atendimento-no-whatsapp-com-ia">automatizar atendimento no WhatsApp com IA</a> mostra o passo seguinte, e o texto sobre a <a href="/artigos/meta-ai-no-whatsapp-o-que-faz-privacidade-e-como-usar">Meta AI no WhatsApp</a> explica o que o assistente do aplicativo faz e o que não faz.</p>
 
     <p>Há ainda um uso que ajuda quem estuda ou trabalha por áudio: depois de ler a transcrição, peça à IA uma lista de pendências com responsável e prazo. Se a pessoa disse "te mando até sexta", o assistente destaca a data. Isso evita a clássica conversa em que ninguém lembra quem ficou de fazer o quê. Sempre volte ao áudio quando o prazo ou o valor for decisivo.</p>
+
+    <h2>Qual caminho escolher: um roteiro de bolso</h2>
+
+    <ul>
+      <li><strong>Áudio curto de conhecido:</strong> use a transcrição do WhatsApp e leia. É rápido e fica no aparelho.</li>
+      <li><strong>Áudio longo com várias informações:</strong> leia a transcrição só para decidir se o assunto é seu. Se for, ouça o áudio ou envie-o a um assistente, ciente de que ele sai do aparelho.</li>
+      <li><strong>Áudio com dado sensível (saúde, documento, senha):</strong> não envie a nenhuma IA. Ouça ou peça que a pessoa escreva.</li>
+      <li><strong>Áudio com número que importa (valor, prazo, endereço):</strong> confirme ouvindo o trecho, mesmo com o texto na tela.</li>
+    </ul>
 
     <h2>Erros comuns</h2>
 
@@ -127,7 +137,7 @@ export const article: Article = {
     {
       question: "O Gemini consegue resumir um áudio do WhatsApp?",
       answer:
-        "Sim, dentro de limites. A página de ajuda do Gemini, conferida em 17/10/2026, informa até 10 minutos de áudio somados por comando, e até 3 horas para quem tem Google AI Pro ou Ultra. Peça o resumo e confira números e nomes no áudio original.",
+        "Sim, dentro de limites. A página de ajuda do Gemini, conferida em 24/12/2026, informa até 10 minutos de áudio somados por comando, e até 3 horas para quem tem Google AI Pro ou Ultra. Peça o resumo e confira números e nomes no áudio original.",
     },
   ],
 };

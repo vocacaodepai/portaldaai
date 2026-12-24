@@ -28,7 +28,7 @@ export const article: Article = {
   keyPoints: [
     "Pela ficha oficial da Arno, a Genio S Basic e a Genio S Plus têm o mesmo coração: 15 bar de pressão, reservatório removível de 0,8 litro, quatro níveis de temperatura, função XL, espresso boost e alerta de limpeza.",
     "A diferença que aparece na ficha é de acabamento: a Plus traz grelha da bandeja em inox e outras cores. Por isso a nossa indicação é a Genio S Basic, que costuma custar menos e entrega as mesmas bebidas.",
-    "As duas são muito bem avaliadas na Amazon: 4,7 de 5 na Basic grafite e 4,8 de 5 em mais de 3,4 mil avaliações na Plus vermelha. Nenhuma é bivolt: confira a voltagem do anúncio.",
+    "A Basic grafite tem 4,7 de 5 na Amazon, e a Plus costuma aparecer entre as mais bem avaliadas da linha. Nenhuma é bivolt: confira a voltagem do anúncio.",
   ],
   content: `
     <div class="callout-box">
@@ -45,7 +45,7 @@ export const article: Article = {
         <tr>
           <th>Critério</th>
           <th>Genio S Basic (DGS5 grafite)</th>
-          <th>Genio S Plus (DGS3 vermelha)</th>
+          <th>Genio S Plus (DGS6 cinza)</th>
         </tr>
       </thead>
       <tbody>
@@ -92,7 +92,7 @@ export const article: Article = {
         <tr>
           <td>Avaliação na Amazon</td>
           <td>4,7 de 5 (mais de 360, versão 220 V)</td>
-          <td>4,8 de 5 (mais de 3,4 mil, versão 127 V)</td>
+          <td>Veja a média atual no anúncio (versão 127 V)</td>
         </tr>
         <tr>
           <td>Nossa nota</td>
@@ -117,13 +117,13 @@ export const article: Article = {
     <h2>Genio S Plus: mesmo motor, acabamento melhor</h2>
     <figure>
       <img src="/images/products/dolce-gusto-genio-s-plus-dgs3.jpg" alt="Cafeteira de cápsula Nescafé Dolce Gusto Genio S Plus vermelha da Arno, com painel circular no topo e grelha da bandeja em inox" />
-      <figcaption>Genio S Plus DGS3. Foto: Arno (imagem oficial do produto)</figcaption>
+      <figcaption>Genio S Plus (versão vermelha). Foto: Arno (imagem oficial do produto)</figcaption>
     </figure>
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/dp/B08J88JX19?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
+      <a href="https://www.amazon.com.br/dp/B0BMW92ZBT?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
     </div>
-    <p>A Plus repete a base técnica da Basic: 15 bar, reservatório de 0,8 litro, quatro temperaturas, XL e espresso boost. A ficha da Arno destaca ainda o modo eco, que desliga a máquina depois de um minuto parada, e lista no conteúdo da caixa a bandeja coletora com grelha em inox, mais resistente a risco e mancha que a grelha comum. Ela também sai em cores com mais presença, como a vermelha deste anúncio, além de preta e cinza.</p>
-    <p>É uma das cafeteiras mais avaliadas da Amazon Brasil: a versão vermelha de 127 V tem média de 4,8 de 5 em mais de 3,4 mil notas. O texto de divulgação da Plus fala em mais de 45 bebidas, e o da Basic em mais de 30, mas como as duas usam o mesmo sistema de cápsulas, essa diferença é de catálogo e de época do texto, não de capacidade da máquina.</p>
+    <p>A Plus repete a base técnica da Basic: 15 bar, reservatório de 0,8 litro, quatro temperaturas, XL e espresso boost. A ficha da Arno destaca ainda o modo eco, que desliga a máquina depois de um minuto parada, e lista no conteúdo da caixa a bandeja coletora com grelha em inox, mais resistente a risco e mancha que a grelha comum. Ela também sai em cores com mais presença, como a vermelha da foto. O anúncio linkado aqui é o da cor cinza, em 127 V.</p>
+    <p>É uma das cafeteiras mais bem avaliadas da Amazon Brasil, com a versão vermelha de 127 V acima de 4,8 de 5 quando conferimos. O texto de divulgação da Plus fala em mais de 45 bebidas, e o da Basic em mais de 30, mas como as duas usam o mesmo sistema de cápsulas, essa diferença é de catálogo e de época do texto, não de capacidade da máquina.</p>
 
     <h2>Qual escolher para a sua rotina</h2>
     <ul class="checklist">
@@ -144,7 +144,7 @@ export const article: Article = {
     <p>A Basic é a que costuma sair mais em conta e, como entrega as mesmas funções, tem o melhor custo-benefício. A Plus compensa quando aparece com preço igual ou muito próximo da Basic, ou para quem faz questão da grelha inox e da cor.</p>
     <p><em>Observação: esta faixa é o preço consultado na internet como um todo (lojas, comparadores de preço e site do fabricante), não apenas na Amazon. O valor do dia aparece ao clicar no botão de compra.</em></p>
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/dp/B08J88JX19?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
+      <a href="https://www.amazon.com.br/dp/B0BMW92ZBT?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
     </div>
 
     <h2>O custo que vem depois: as cápsulas</h2>

@@ -7,28 +7,31 @@ export const article: Article = {
   excerpt:
     "Calcule quanto sobra de um produto digital de R$ 27, R$ 47 ou R$ 97 na Hotmart depois das taxas e veja como usar IA para criar e validar o produto.",
   metaDescription:
-    "Produto digital na Hotmart: a taxa é 9,9% + R$ 2,49 por venda (verificado em 16/10/2026). Veja a conta de R$ 27, R$ 47 e R$ 97 e como criar com IA.",
+    "Produto digital na Hotmart: a taxa é 9,9% + R$ 2,49 por venda (verificado em 24/12/2026). Veja a conta de R$ 27, R$ 47 e R$ 97 e como criar com IA.",
   category: "monetizacao",
   articleSubcategory: "produtos-digitais",
   date: "2026-10-16",
+  updated: "2026-12-24",
   readTime: 7,
   imageQuery: "laptop checkout payment online sales",
   seed: 344,
   kind: "guia",
   author: "Bruno Danello",
   keyPoints: [
-    "Na página oficial da Hotmart, verificada em 16/10/2026, a taxa padrão para produtor é 9,9% mais R$ 2,49 por venda, sem mensalidade nem taxa de adesão.",
+    "Na página oficial da Hotmart, verificada em 24/12/2026, a taxa padrão para produtor é 9,9% mais R$ 2,49 por venda, sem mensalidade nem taxa de adesão.",
     "Como parte da taxa é fixa, o produto barato perde proporcionalmente mais: num item de R$ 27 a taxa come cerca de 19% do preço, e num de R$ 97, cerca de 12%.",
     "A IA ajuda a criar, organizar e validar o produto, mas a conta só fecha se você somar reembolso, impostos e custo de divulgação antes de definir o preço.",
   ],
   content: `
-    <p>Para vender um produto digital na Hotmart, você paga 9,9% do valor mais R$ 2,49 por venda, sem mensalidade e sem taxa de adesão. Essa era a tarifa padrão para produtores na página oficial da plataforma, verificada em 16/10/2026. Num produto de R$ 47, sobram cerca de R$ 39,86 antes de impostos, reembolsos e anúncios.</p>
+    <p>Para vender um produto digital na Hotmart, você paga 9,9% do valor mais R$ 2,49 por venda, sem mensalidade e sem taxa de adesão. Essa era a tarifa padrão para produtores na página oficial da plataforma, verificada em 24/12/2026. Num produto de R$ 47, sobram cerca de R$ 39,86 antes de impostos, reembolsos e anúncios.</p>
 
     <p>A conta parece simples, mas é nela que muita gente erra: o valor fixo por venda pesa mais em produto barato, e o tráfego pago pode comer o que sobrou. Este guia mostra a conta completa para três faixas de preço, onde a IA ajuda a criar o produto e como decidir o preço sem se enganar. Se você ainda não escolheu o que vender, comece pelo texto sobre <a href="/artigos/como-validar-ideia-de-negocio-com-ia-antes-de-investir">validar uma ideia de negócio com IA</a>.</p>
 
     <h2>Quanto a Hotmart cobra de quem vende</h2>
 
-    <p>Segundo a <a href="https://hotmart.com/pt-br" target="_blank" rel="noopener noreferrer">página oficial da Hotmart</a>, conferida em 16/10/2026, a taxa padrão é de 9,9% mais R$ 2,49 por venda, e a empresa informa que o percentual cai conforme o faturamento acumulado cresce. A página cita também uma faixa de 8,9% mais R$ 2,49 e uma faixa sob medida para volumes maiores, sem deixar claro a que faturamento cada uma corresponde. Para quem está começando, o prudente é usar a taxa padrão na conta.</p>
+    <p>Segundo a <a href="https://hotmart.com/pt-br" target="_blank" rel="noopener noreferrer">página oficial da Hotmart</a>, conferida de novo em 24/12/2026, a taxa de entrada é de 9,9% mais R$ 2,49 por venda, e o percentual cai conforme o faturamento cresce. A página mostra três degraus: 9,9% + R$ 2,49 para quem está começando; 8,9% + R$ 2,49 a partir de R$ 40 mil por mês; e condições sob medida, negociadas com a empresa, a partir de R$ 80 mil por mês. Uma nota na página explica que o faturamento considerado é o mensal, acumulado em 12 meses. Para quem está começando, a taxa de entrada é a que vale na conta.</p>
+
+    <p>Na prática, a faixa de 8,9% só interessa depois de um volume que a maioria dos primeiros produtos não chega perto de alcançar. Antes disso, a diferença de um ponto percentual é pequena: num produto de R$ 47, ela representa menos de R$ 0,50 por venda.</p>
 
     <p>A plataforma aceita cursos, e-books, mentorias, comunidades, clubes de assinatura, eventos online e outros formatos digitais. O <a href="https://hotmart.com/pt-br/blog/como-criar-imagem-atraente-pagina-produto" target="_blank" rel="noopener noreferrer">guia do blog da Hotmart</a> lembra ainda que o produtor pode dividir a venda com afiliados, que recebem uma comissão definida por você. Isso aumenta o alcance, mas reduz a sua margem, então entre na conta antes de decidir.</p>
 
@@ -123,7 +126,7 @@ export const article: Article = {
       <li><strong>Prometer resultado financeiro ao comprador.</strong> Descreva o que o material ensina, não o que ele garante.</li>
     </ul>
 
-    <div class="callout-box callout-warn"><span class="callout-label">Atenção</span><p>Taxas, prazos de saque e regras mudam. Os valores deste texto foram conferidos na página oficial em 16/10/2026. Antes de fixar o preço, abra a área do produtor e veja a tarifa que vale para a sua conta.</p></div>
+    <div class="callout-box callout-warn"><span class="callout-label">Atenção</span><p>Taxas, prazos de saque e regras mudam. Os valores deste texto foram conferidos na página oficial em 24/12/2026. Antes de fixar o preço, abra a área do produtor e veja a tarifa que vale para a sua conta.</p></div>
 
     <p>Produto digital é um bom jeito de começar a vender sem estoque, desde que a conta feche antes do lançamento. Pegue uma caneta, escolha um preço de teste e refaça a tabela deste artigo com os seus números. Para mais ideias de renda com IA, veja a categoria de <a href="/categoria/monetizacao">monetização</a>.</p>
   `,
@@ -131,7 +134,7 @@ export const article: Article = {
     {
       question: "Quanto a Hotmart cobra por venda?",
       answer:
-        "Na página oficial, verificada em 16/10/2026, a taxa padrão para produtores é de 9,9% mais R$ 2,49 por venda aprovada, sem mensalidade nem taxa de adesão. A empresa informa que o percentual cai conforme o faturamento acumulado cresce. Confira a tarifa da sua conta na área do produtor.",
+        "Na página oficial, verificada em 24/12/2026, a taxa padrão para produtores é de 9,9% mais R$ 2,49 por venda aprovada, sem mensalidade nem taxa de adesão. A empresa informa que o percentual cai conforme o faturamento acumulado cresce. Confira a tarifa da sua conta na área do produtor.",
     },
     {
       question: "Quanto sobra de um produto de R$ 47 na Hotmart?",
