@@ -57,6 +57,7 @@ export const article: Article = {
     <p>O que você controla de fato é o comportamento: não iniciar conversas com ela se não quiser, não marcar @Meta AI em grupos, não enviar dados sensíveis e usar as opções de apagar ou arquivar a conversa do próprio app. A Meta também aponta controles de privacidade para quem usa o assistente, listados na Central de Ajuda do WhatsApp. Para um passo a passo parecido em outra plataforma, veja <a href="/artigos/apagar-historico-do-gemini-e-usar-chat-temporario">como apagar o histórico do Gemini</a>.</p>
 
     <h2>Como usar a Meta AI de forma útil no dia a dia</h2>
+    <p>Quem recebe muito áudio tem outro recurso do aplicativo, que não depende da Meta AI: a <a href="/artigos/transcricao-de-audio-no-whatsapp-como-ativar-e-quando-usar-ia">transcrição de mensagens de voz</a>, gerada no próprio aparelho.</p>
     <p>Quem usa o WhatsApp para trabalho pode aproveitar a assistente para tarefas leves. Algumas ideias que não exigem enviar dados de clientes:</p>
     <ul class="checklist">
       <li>Pedir ajuda para redigir uma resposta educada a um cliente, sem colar o nome nem o pedido real.</li>
