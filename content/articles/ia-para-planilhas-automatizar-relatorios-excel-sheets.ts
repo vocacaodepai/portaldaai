@@ -10,7 +10,7 @@ export const article: Article = {
     "IA para planilhas: veja como automatizar relatórios no Excel e no Google Sheets com Copilot, Gemini e ChatGPT, o que cada plano libera e prompts para copiar.",
   category: "ferramentas",
   date: "2026-09-13",
-  updated: "2026-09-27",
+  updated: "2026-12-25",
   readTime: 9,
   imageQuery: "spreadsheet data analysis screen",
   seed: 22,
@@ -96,6 +96,24 @@ export const article: Article = {
     <p>Depois: ela criou a aba "Resumo" com fórmulas geradas pelo Gemini no Sheets (plano Business Standard do Workspace; valor na página oficial) e salvou o prompt de resumo executivo. O fechamento passou a levar cerca de 20 minutos: exportar o PDV, colar na aba de dados, rodar o prompt, conferir três números na calculadora e enviar. São umas 4,5 horas por mês de volta, mais de 50 horas por ano, o que costuma pagar a assinatura com folga.</p>
 
     <p>O mesmo esquema serve para o <a href="/artigos/como-usar-ia-para-gerenciar-estoque-pequeno-comercio">controle de estoque no pequeno comércio</a> e para quem quer <a href="/artigos/como-usar-ia-para-reduzir-custos-operacionais-pequenos-negocios">reduzir custos operacionais</a> sem contratar. Em casa, o princípio é idêntico: uma planilha de gastos com uma aba de resumo, como no guia de <a href="/artigos/como-usar-ia-para-organizar-financas-pessoais">finanças pessoais com IA</a>.</p>
+
+    <h2>Como conferir o relatório antes de enviar</h2>
+
+    <p>A conferência cabe em cinco minutos se virar rotina. Faça sempre na mesma ordem, de preferência com a planilha original aberta ao lado do resumo da IA.</p>
+
+    <ol>
+      <li><strong>Total contra a fonte.</strong> Some a coluna principal por fora (na calculadora ou em uma célula separada) e compare com o total do resumo. Se divergir em centavos, olhe o arredondamento; se divergir em reais, procure linha duplicada ou total no meio dos dados.</li>
+      <li><strong>Contagem de linhas.</strong> Peça à IA quantos registros ela leu e compare com o número de linhas da aba. Linha faltando costuma ser filtro esquecido ligado.</li>
+      <li><strong>Período certo.</strong> Confirme que a primeira e a última data do resumo batem com o mês pedido. Erro de fuso e de formato de data (dia e mês trocados) é comum em arquivo exportado de sistema.</li>
+      <li><strong>Um item na unha.</strong> Escolha um produto ou cliente, filtre a planilha e recalcule o número dele à mão. Se esse bate, o método está certo.</li>
+      <li><strong>Frase por frase.</strong> No resumo em texto, cada número citado precisa existir na aba. O que não existe na planilha sai do texto.</li>
+    </ol>
+
+    <p>Um prompt de auditoria ajuda a achar o que escapou:</p>
+
+    <pre><code>Releia a aba "Vendas" e o resumo que você escreveu. Liste: 1) quantas linhas você considerou; 2) a primeira e a última data; 3) qualquer número do resumo que você calculou por estimativa em vez de somar das células; 4) linhas que ignorou e por quê. Não corrija nada, só me mostre a lista.</code></pre>
+
+    <p>Se a resposta trouxer item no ponto 3, ali está o risco: peça a fórmula daquele número e confira você mesmo. Para uma rotina semanal, anote os resultados da conferência em uma aba "Histórico" com a data. Em pouco tempo você sabe em quais relatórios a IA costuma errar e onde pode confiar mais.</p>
 
     <h2>Erros comuns e quando não usar</h2>
 

@@ -11,6 +11,7 @@ export const article: Article = {
   category: "iniciantes",
   articleSubcategory: "estudos",
   date: "2026-10-30",
+  updated: "2026-12-25",
   readTime: 8,
   imageQuery: "student whiteboard explaining notebook desk",
   seed: 920,
@@ -86,6 +87,17 @@ Minha explicação: [cole aqui]</code></pre>
     </table>
 
     <p>Para concursos e provas amplas, combine a técnica com o plano do artigo <a href="/artigos/como-usar-ia-para-estudar-para-provas-e-concursos">como usar IA para estudar para provas e concursos</a>. Quem se prepara para o Enem encontra um cronograma em <a href="/artigos/enem-2026-com-ia-plano-de-estudos-e-redacao-ate-a-prova">Enem 2026 com IA</a>.</p>
+
+    <h2>Variação para exercícios: explique a resolução, não o resultado</h2>
+
+    <p>Em matemática, física e contabilidade, explicar o conceito não basta: o erro costuma aparecer na hora de resolver. Nesse caso, resolva um exercício no papel, depois escreva em palavras por que cada passo foi dado e mande só essa explicação para a IA, sem o gabarito.</p>
+
+    <pre><code>Resolvi um exercício e vou explicar o raciocínio passo a passo. Não diga se o resultado final está certo. Aponte apenas o primeiro passo em que meu raciocínio parece frágil ou sem justificativa e me pergunte por que fiz aquilo. Depois que eu responder, diga se a justificativa fecha.
+
+Exercício: [enunciado]
+Minha explicação: [cole aqui]</code></pre>
+
+    <p>Parar no primeiro passo frágil evita o vício de corrigir tudo de uma vez e ler a correção sem pensar. Anote o tipo de falha que se repete (sinal trocado, unidade esquecida, fórmula escolhida sem motivo) em uma lista curta. Essa lista vira o seu roteiro de revisão na véspera da prova, bem mais útil do que reler o caderno inteiro.</p>
 
     <h2>Use os modos de estudo que já existem</h2>
 
