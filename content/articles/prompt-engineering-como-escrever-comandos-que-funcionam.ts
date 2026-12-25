@@ -10,7 +10,7 @@ export const article: Article = {
     "Prompt engineering sem jargão: aprenda a estrutura de um bom prompt, seis técnicas que mudam a resposta do ChatGPT, Claude e Gemini, e copie exemplos prontos.",
   category: "ferramentas",
   date: "2026-09-03",
-  updated: "2026-09-27",
+  updated: "2026-12-25",
   readTime: 8,
   imageQuery: "typing keyboard writing text",
   coverImage: {
@@ -111,6 +111,25 @@ Evite: "oportunidade única", "imperdível", superlativos e informação
 que não esteja nos dados acima.</code></pre>
 
     <p>A última restrição ("informação que não esteja nos dados") é a mais importante de todas. Sem ela, a IA inventa piscina e academia. Quem vende algo com IA na rotina, como mostra o guia sobre <a href="/artigos/como-usar-ia-para-vender-mais-no-seu-negocio-local">vender mais no negócio local</a>, precisa dessa trava em todo prompt.</p>
+
+    <h2>A resposta veio ruim: o que ajustar primeiro</h2>
+
+    <p>Antes de reescrever tudo, olhe o defeito da resposta. Cada sintoma costuma apontar para uma parte do prompt que faltou, e consertar só essa parte resolve na maioria das vezes.</p>
+
+    <table>
+      <thead>
+        <tr><th>Sintoma na resposta</th><th>O que provavelmente faltou</th><th>Ajuste de uma linha</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Texto genérico, serve para qualquer um</td><td>Contexto e público</td><td>"O leitor é dono de loja de bairro e nunca usou IA"</td></tr>
+        <tr><td>Longo demais, com introdução</td><td>Formato</td><td>"Máximo 120 palavras, sem introdução, comece pela resposta"</td></tr>
+        <tr><td>Tom errado (frio ou exagerado)</td><td>Persona e exemplo</td><td>"Escreva no tom deste texto meu:" e cole um parágrafo</td></tr>
+        <tr><td>Detalhe inventado</td><td>Restrição</td><td>"Use só os dados abaixo. Se faltar algo, pergunte"</td></tr>
+        <tr><td>Esqueceu parte do pedido</td><td>Etapas</td><td>Numere as tarefas ou peça uma de cada vez</td></tr>
+      </tbody>
+    </table>
+
+    <p>Na conversa, corrija como corrigiria um colega: "ficou bom, mas tire o terceiro parágrafo e troque 'prezado' por 'olá'". Ajuste pontual costuma render mais do que apagar tudo e começar de novo. O caso do detalhe inventado merece cuidado extra, e o guia sobre <a href="/artigos/alucinacao-de-ia-como-checar-se-a-resposta-esta-certa">como checar se a resposta da IA está certa</a> mostra um roteiro de conferência. Se a dúvida é qual ferramenta usar para cada tarefa, o comparativo <a href="/artigos/chatgpt-claude-gemini-qual-ia-escolher">ChatGPT, Claude ou Gemini</a> ajuda a decidir.</p>
 
     <h2>Erros comuns em prompts (e quando prompt nenhum resolve)</h2>
 
