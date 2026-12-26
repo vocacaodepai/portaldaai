@@ -11,6 +11,7 @@ export const article: Article = {
   category: "monetizacao",
   articleSubcategory: "conteudo-e-midia",
   date: "2026-10-11",
+  updated: "2026-12-26",
   readTime: 7,
   imageQuery: "youtube creator studio microphone laptop",
   coverImage: {
@@ -49,7 +50,8 @@ export const article: Article = {
         <tr><td>Análise do canal</td><td>Sim, cerca de 1 mês</td><td>Sim, cerca de 1 mês</td></tr>
       </tbody>
     </table>
-    <p>Regras mudam, então confira sempre a página oficial antes de planejar. Para quem foca em vídeos curtos, o guia de <a href="/artigos/como-ganhar-dinheiro-criando-videos-curtos-com-ia">vídeos curtos com IA</a> detalha o fluxo de produção.</p>
+    <div class="callout-box callout-warn"><span class="callout-label">Prazo para quem já monetiza</span><p>Na conferência de 26/12/2026, a mesma página do YouTube informava que novos termos do Programa de Parcerias passam a valer em 1º de fevereiro de 2027, e que o canal precisa aceitá-los no YouTube Studio até 31 de janeiro de 2027 para manter a monetização completa. Quem está começando um canal em 2027 deve ler esses termos antes de planejar.</p></div>
+    <p>Regras mudam, então confira sempre a página oficial antes de planejar.</p> Para quem foca em vídeos curtos, o guia de <a href="/artigos/como-ganhar-dinheiro-criando-videos-curtos-com-ia">vídeos curtos com IA</a> detalha o fluxo de produção.</p>
 
     <h2>O que a política de conteúdo inautêntico diz sobre IA?</h2>
     <p>Esta é a parte que decide a vida do canal. A <a href="https://support.google.com/youtube/answer/1311392" rel="noopener noreferrer" target="_blank">política de monetização do YouTube</a> informa que, em 15 de julho de 2025, a antiga política de conteúdo repetitivo passou a se chamar conteúdo inautêntico, cobrindo material repetitivo ou produzido em massa. Segundo a página, esse tipo de conteúdo já não era elegível.</p>

@@ -11,7 +11,7 @@ export const article: Article = {
   category: "futuro",
   articleSubcategory: "regulacao-e-etica",
   date: "2026-09-19",
-  updated: "2026-09-27",
+  updated: "2026-12-26",
   readTime: 9,
   imageQuery: "privacy data security laptop",
   seed: 50,
@@ -37,7 +37,7 @@ export const article: Article = {
 
     <h2>Onde fica a chave que desliga o treino em cada ferramenta</h2>
 
-    <p>O caminho muda de tempos em tempos, então o que vale é saber o nome do ajuste e conferir na central de ajuda oficial. O que segue foi conferido nas páginas das empresas em 27/09/2026.</p>
+    <p>O caminho muda de tempos em tempos, então o que vale é saber o nome do ajuste e conferir na central de ajuda oficial. O que segue foi conferido nas páginas das empresas em 27/09/2026 (Gemini e Claude) e em 26/12/2026 (ChatGPT).</p>
 
     <h3>Gemini (Google)</h3>
 
@@ -49,7 +49,7 @@ export const article: Article = {
 
     <h3>ChatGPT (OpenAI)</h3>
 
-    <p>O ajuste fica na área de controles de dados da conta. A página de ajuda da OpenAI não abriu na nossa conferência, então confirme o caminho exato na central de ajuda oficial. O chat temporário existe e não entra no histórico.</p>
+    <p>Segundo a <a href="https://help.openai.com/en/articles/7730893-data-controls-faq" rel="noopener noreferrer">página de controles de dados da OpenAI</a>, o ajuste se chama "Improve the model for everyone" (melhorar o modelo para todos) e fica em Configurações, na área Data controls. Desligado, as suas conversas deixam de ser usadas para melhorar os modelos. O chat temporário não aparece no histórico, não cria nem atualiza memórias e não é usado no treino, mas pode ser guardado por até 30 dias por motivo de segurança. Nos planos Business, Enterprise e Edu, a OpenAI informa que não usa o conteúdo para treinar por padrão.</p>
 
     <table>
       <thead>
@@ -58,7 +58,7 @@ export const article: Article = {
       <tbody>
         <tr><td>Gemini</td><td>Manter atividade (Atividade nos apps Gemini)</td><td>Chat temporário</td><td>27/09/2026</td></tr>
         <tr><td>Claude</td><td>Melhoria do modelo (configurações de privacidade)</td><td>Chat incógnito</td><td>27/09/2026</td></tr>
-        <tr><td>ChatGPT</td><td>Controles de dados</td><td>Chat temporário</td><td>consulte a página oficial</td></tr>
+        <tr><td>ChatGPT</td><td>Melhorar o modelo para todos (Controles de dados)</td><td>Chat temporário</td><td>26/12/2026</td></tr>
       </tbody>
     </table>
 
@@ -132,7 +132,7 @@ Texto: [cole aqui]</code></pre>
     {
       question: "O ChatGPT usa minhas conversas para treinar a IA?",
       answer:
-        "Em contas pessoais, o uso das conversas para melhorar o modelo costuma vir ligado por padrão e pode ser desativado na área de controles de dados. Como o caminho exato muda com o tempo, confira na central de ajuda oficial da OpenAI. O chat temporário é uma alternativa para conversas que você não quer no histórico.",
+        "Em contas pessoais, pode usar, a menos que você desligue o ajuste \"Improve the model for everyone\" em Configurações, Data controls. O chat temporário não entra no treino nem no histórico, mas a OpenAI informa que pode guardá-lo por até 30 dias por segurança. Os caminhos mudam, então confirme na central de ajuda oficial.",
     },
     {
       question: "Como desligar o uso das conversas para treino no Gemini?",

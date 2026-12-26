@@ -5,12 +5,12 @@ export const article: Article = {
   title: "ChatGPT, Claude ou Gemini: qual IA escolher para cada uso",
   seoTitle: "ChatGPT, Claude ou Gemini: qual IA escolher",
   excerpt:
-    "ChatGPT, Claude ou Gemini: compare o que cada IA faz melhor, quanto custam os planos pagos (com preço verificado) e teste as três com os mesmos prompts.",
+    "ChatGPT, Claude ou Gemini: compare o que cada IA faz melhor, quanto custam os planos pagos (preços de dezembro de 2026) e teste as três com os mesmos prompts.",
   metaDescription:
     "ChatGPT, Claude ou Gemini: veja qual IA escolher para escrever, analisar documentos e trabalhar no Google, com preços verificados e prompts de teste.",
   category: "ferramentas",
   date: "2026-09-01",
-  updated: "2026-09-27",
+  updated: "2026-12-26",
   readTime: 8,
   imageQuery: "computer screen chatbot conversation",
   seed: 3,
@@ -18,7 +18,7 @@ export const article: Article = {
   author: "Bruno Danello",
   keyPoints: [
     "ChatGPT, Claude e Gemini resolvem as mesmas tarefas básicas; a diferença aparece em documentos longos, integração com o Google e ecossistema de extras.",
-    "Os planos pagos ficam na faixa de US$ 17 a US$ 20 por mês (Claude e Gemini verificados em 27/09/2026); para o ChatGPT, consulte a página oficial.",
+    "Os planos de entrada do ChatGPT e do Claude ficam em US$ 17 a US$ 20 por mês, e o Google AI Plus custa R$ 24,99 (tudo verificado em 26/12/2026).",
     "Teste as três com a mesma tarefa real do seu dia antes de assinar qualquer plano: o gratuito de cada uma dá conta de decidir.",
   ],
   content: `
@@ -60,24 +60,24 @@ export const article: Article = {
 
     <h3>Para quem o Gemini serve melhor</h3>
 
-    <p>Donos de pequeno negócio que já usam o Google Workspace, estudantes com tudo no Drive e quem quer o plano pago mais barato de entrada: a página oficial lista o Google AI Plus a US$ 4,99 por mês (verificado em 27/09/2026), com o dobro de uso do gratuito.</p>
+    <p>Donos de pequeno negócio que já usam o Google Workspace, estudantes com tudo no Drive e quem quer o plano pago mais barato de entrada: a página oficial lista o Google AI Plus a R$ 24,99 por mês (verificado em 26/12/2026), com o dobro de uso do gratuito.</p>
 
     <h2>Quanto custa cada uma: tabela de planos</h2>
 
-    <p>Todas têm plano gratuito bom o bastante para decidir. Os valores abaixo foram conferidos nas páginas oficiais em 27/09/2026 e são cobrados em dólar, então o valor em reais muda com o câmbio e com o IOF do seu cartão. Para o ChatGPT, a OpenAI não nos deixou verificar a página de preços na data, então consulte a página oficial antes de assinar.</p>
+    <p>Todas têm plano gratuito bom o bastante para decidir. Os valores abaixo foram conferidos nas páginas oficiais em 26/12/2026. ChatGPT e Claude cobram em dólar, então o valor em reais muda com o câmbio e com o IOF do seu cartão (veja o <a href="/artigos/chatgpt-plus-vale-a-pena-review-2026">review do ChatGPT Plus</a> para o detalhe da cobrança no Brasil). O Gemini aparece em reais na página de assinaturas.</p>
 
     <table>
       <thead>
         <tr><th>Ferramenta</th><th>Gratuito</th><th>Plano pago de entrada</th><th>Plano avançado</th></tr>
       </thead>
       <tbody>
-        <tr><td>ChatGPT (OpenAI)</td><td>Sim</td><td>Consulte a página oficial</td><td>Consulte a página oficial</td></tr>
+        <tr><td>ChatGPT (OpenAI)</td><td>Sim</td><td>Plus: US$ 20/mês</td><td>Pro: US$ 100, US$ 200 ou US$ 500/mês, conforme o nível</td></tr>
         <tr><td>Claude (Anthropic)</td><td>Sim</td><td>Pro: US$ 17/mês no anual ou US$ 20 no mensal</td><td>Max: a partir de US$ 100/mês</td></tr>
-        <tr><td>Gemini (Google)</td><td>Sim</td><td>Google AI Plus: US$ 4,99/mês; Google AI Pro: US$ 19,99/mês</td><td>Google AI Ultra: a partir de US$ 99,99/mês</td></tr>
+        <tr><td>Gemini (Google)</td><td>Sim</td><td>Google AI Plus: R$ 24,99/mês; Google AI Pro: R$ 96,99/mês</td><td>Google AI Ultra: a partir de R$ 779,90/mês</td></tr>
       </tbody>
     </table>
 
-    <p>Fontes: <a href="https://claude.com/pricing" rel="noopener noreferrer">página de preços do Claude</a> e <a href="https://gemini.google/subscriptions/" rel="noopener noreferrer">página de assinaturas do Gemini</a>. Antes de pagar, leia o artigo <a href="/artigos/ia-gratis-ou-paga-o-que-vale-a-pena">IA grátis ou paga: o que vale a pena</a>, que mostra quando o limite do plano gratuito começa a atrapalhar de verdade.</p>
+    <p>Fontes: <a href="https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus" rel="noopener noreferrer">página do ChatGPT Plus</a> e <a href="https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers" rel="noopener noreferrer">níveis do ChatGPT Pro</a>, <a href="https://claude.com/pricing" rel="noopener noreferrer">página de preços do Claude</a> e <a href="https://gemini.google/subscriptions/" rel="noopener noreferrer">página de assinaturas do Gemini</a>. Para comparar só os planos do Google, veja <a href="/artigos/google-ai-plus-pro-ou-ultra-qual-plano-do-gemini-escolher">Google AI Plus, Pro ou Ultra</a>. Antes de pagar, leia o artigo <a href="/artigos/ia-gratis-ou-paga-o-que-vale-a-pena">IA grátis ou paga: o que vale a pena</a>, que mostra quando o limite do plano gratuito começa a atrapalhar de verdade.</p>
 
     <div class="callout-box callout-tip"><span class="callout-label">Dica</span><p>Assine um plano só depois de bater no limite do gratuito duas vezes na mesma semana. Se isso não acontece, o plano pago vai pagar por capacidade que você não usa.</p></div>
 
@@ -147,7 +147,7 @@ Mostre as contas que você fez.
     {
       question: "Quanto custa o Claude Pro e o Gemini pago?",
       answer:
-        "Segundo as páginas oficiais, verificadas em 27/09/2026, o Claude Pro custa US$ 17 por mês no plano anual ou US$ 20 no mensal, e o Google AI Plus custa US$ 4,99 por mês, com o Google AI Pro a US$ 19,99. A cobrança é em dólar, então o valor em reais varia com o câmbio e o IOF. Para o ChatGPT, consulte a página oficial da OpenAI.",
+        "Segundo as páginas oficiais, verificadas em 26/12/2026, o Claude Pro custa US$ 17 por mês no plano anual ou US$ 20 no mensal, e o ChatGPT Plus custa US$ 20 por mês. O Google AI Plus custa R$ 24,99 por mês e o Google AI Pro, R$ 96,99. Claude e ChatGPT cobram em dólar, então o valor em reais varia com o câmbio e o IOF.",
     },
     {
       question: "Posso usar ChatGPT, Claude e Gemini ao mesmo tempo?",
