@@ -59,7 +59,7 @@ O que pretendo fazer: [DESCREVA]</code></pre>
 
     <p>O portal informa que a formalização é gratuita e que o CCMEI é o documento que prova o registro como MEI. O cadastro é feito online pelo <a href="https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/quero-ser-mei" target="_blank" rel="noopener noreferrer">Portal do Empreendedor</a>, na área "Quero ser MEI". Tenha em mãos CPF, dados pessoais, endereço, a ocupação principal e as secundárias. A própria página avisa que o portal pode ficar instável durante a implantação do CNPJ alfanumérico; se travar, tente em outro horário.</p>
 
-    <p>Desconfie de sites que cobram para abrir MEI: o cadastro oficial não tem custo. Guarde o CCMEI em PDF no celular e na nuvem, porque ele serve para abrir conta, pedir crédito e emitir nota. Se você ainda não escolheu o nome do negócio, o guia sobre <a href="/artigos/nome-e-marca-do-pequeno-negocio-busca-no-inpi-dominio-e-ia">nome e marca com busca no INPI</a> ajuda a evitar problemas.</p>
+    <p>Desconfie de sites que cobram para abrir MEI: o cadastro oficial não tem custo. Guarde o CCMEI em PDF no celular e na nuvem, porque ele serve para abrir conta, pedir crédito e emitir nota. Sobre o alvará de funcionamento, o texto <a href="/artigos/alvara-para-mei-dispensa-ccmei-e-o-que-a-prefeitura-ainda-cobra">alvará para MEI: dispensa, CCMEI e o que a prefeitura ainda cobra</a> explica o que o CCMEI resolve. Se você ainda não escolheu o nome do negócio, o guia sobre <a href="/artigos/nome-e-marca-do-pequeno-negocio-busca-no-inpi-dominio-e-ia">nome e marca com busca no INPI</a> ajuda a evitar problemas.</p>
 
     <h2>Quanto custa ser MEI em 2026</h2>
 

@@ -91,7 +91,7 @@ export const article: Article = {
     </ul>
 
     <h2>Vale a pena começar agora?</h2>
-    <p>Vale se você gosta de um tema, aguenta produzir por meses sem retorno e aceita que a IA é ferramenta de apoio. Não vale se a ideia é lucrar rápido com volume. Teste com 5 vídeos em um único nicho, veja quais prendem a atenção e só então invista em equipamento ou assinatura. O guia de <a href="/artigos/ia-para-criadores-de-conteudo-videos-textos-e-artes">IA para criadores de conteúdo</a> reúne ferramentas para cada etapa.</p>
+    <p>Vale se você gosta de um tema, aguenta produzir por meses sem retorno e aceita que a IA é ferramenta de apoio. Não vale se a ideia é lucrar rápido com volume. Teste com 5 vídeos em um único nicho, veja quais prendem a atenção e só então invista em equipamento ou assinatura. O guia de <a href="/artigos/ia-para-criadores-de-conteudo-videos-textos-e-artes">IA para criadores de conteúdo</a> reúne ferramentas para cada etapa. Quando o canal começar a render, o texto sobre o <a href="/artigos/carne-leao-youtube-adsense-como-declarar-ganhos">Carnê-Leão do YouTube e AdSense</a> mostra como calcular e declarar o imposto.</p>
     <p>Quer mais caminhos para monetizar conteúdo? Veja a categoria <a href="/categoria/monetizacao">Monetização com IA</a> e escolha um método para validar esta semana.</p>
   `,
   faq: [

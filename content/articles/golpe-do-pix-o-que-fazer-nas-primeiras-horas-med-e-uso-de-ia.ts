@@ -86,7 +86,7 @@ o golpista falou comigo. Não faça acusações sem prova.</code></pre>
 
     <h2>Tipos de golpe que a IA tornou mais convincentes</h2>
     <p>Golpistas passaram a usar voz sintética, vídeo falso e mensagens escritas com mais capricho. Um filho que pede dinheiro por áudio ou um chefe que manda Pix urgente pode ser uma imitação. O guia sobre <a href="/artigos/deepfakes-ia-identificar-conteudo-falso-proteger-reputacao">deepfakes e conteúdo falso</a> mostra sinais de alerta, e o texto sobre <a href="/artigos/ganhar-dinheiro-com-clonagem-de-voz-usando-ia">clonagem de voz</a> explica por que a tecnologia está ao alcance de qualquer pessoa. A defesa mais simples é combinar uma palavra de segurança com a família e ligar de volta para um número que você já conhecia antes de enviar qualquer valor.</p>
-    <p>Para quem tem comércio, o risco inclui o QR Code adulterado e o comprovante falso. O <a href="/artigos/pix-automatico-para-pequeno-negocio-cobrar-mensalidades-com-ia">guia do Pix Automático para pequeno negócio</a> trata de cobrança recorrente, e vale conferir sempre o recebimento no extrato, não no comprovante enviado pelo cliente.</p>
+    <p>Para quem tem comércio, o risco inclui o QR Code adulterado e o comprovante falso, que tem guia próprio: <a href="/artigos/comprovante-de-pix-falso-como-conferir-antes-de-entregar">como conferir um comprovante de Pix antes de entregar o produto</a>. O <a href="/artigos/pix-automatico-para-pequeno-negocio-cobrar-mensalidades-com-ia">guia do Pix Automático para pequeno negócio</a> trata de cobrança recorrente, e vale conferir sempre o recebimento no extrato, não no comprovante enviado pelo cliente.</p>
 
     <h2>Erros comuns depois do golpe</h2>
     <ul>
