@@ -128,6 +128,8 @@ export const article: Article = {
 
     <p><strong>Compartilhar o vídeo "para alertar".</strong> Cada compartilhamento aumenta o alcance e, no caso de conteúdo íntimo, pode ser crime. Alerte com um print borrado ou só com texto.</p>
 
+    <p><strong>Não saber como agir com imagem íntima falsa.</strong> Se o conteúdo é nu ou cena íntima criada com IA, o passo a passo para tirar do ar e denunciar está em <a href="/artigos/foto-intima-falsa-feita-com-ia-como-tirar-do-ar-e-denunciar">foto íntima falsa feita com IA</a>.</p>
+
     <p><strong>Achar que detector online resolve.</strong> Detectores erram nos dois sentidos e alguns guardam o arquivo enviado. Use como sinal a mais, nunca como veredito.</p>
 
     <p><strong>Confiar em quem "parece" a pessoa.</strong> Voz, rosto e jeito de falar já não são prova de identidade; canal conhecido e confirmação por segundo caminho, sim. Se os termos deste guia ainda soam estranhos, o <a href="/artigos/dicionario-de-inteligencia-artificial-termos-essenciais">dicionário de inteligência artificial</a> explica cada um em uma linha.</p>

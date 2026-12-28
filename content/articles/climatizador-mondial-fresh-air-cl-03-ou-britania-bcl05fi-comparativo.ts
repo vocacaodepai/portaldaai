@@ -129,11 +129,11 @@ export const article: Article = {
       <figcaption>Britânia BCL05FI. Foto: Britânia (imagem oficial do produto)</figcaption>
     </figure>
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/dp/B09H19SMJ3?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
+      <a href="https://www.amazon.com.br/dp/B09H1V54F8?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
     </div>
     <p>O BCL05FI é vendido pela Britânia como 5 em 1: além de climatizar, ventilar, filtrar e umidificar, tem gerador de íons. A loja oficial lista reservatório de 3,2 litros, dupla caixa de gelo, filtro de ar tipo colmeia, três velocidades, função vento natural, modo sleep, aviso sonoro, timer de até 7 horas e autonomia de até 8 horas. A marca também cita a função Vírus Protect.</p>
     <p>Na prática, os extras são de conforto: o modo sleep e o vento natural alternam a velocidade, o que incomoda menos quem dorme perto do aparelho, e a alça ajuda a carregar. O formato é um pouco mais estreito que o do Mondial, bom para encaixar ao lado da cama.</p>
-    <p>O lado fraco é o mesmo de todo climatizador desse tamanho, com uma nota média um pouco menor e preço de mercado mais alto. Quem mora em região de 220 V deve usar a <a href="https://www.amazon.com.br/dp/B09H1V54F8?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">versão do BCL05FI em 220 V</a>, já que nenhum dos dois é bivolt.</p>
+    <p>O lado fraco é o mesmo de todo climatizador desse tamanho, com uma nota média um pouco menor e preço de mercado mais alto. Os botões desta página levam à <a href="https://www.amazon.com.br/dp/B09H1V54F8?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">versão do BCL05FI em 220 V</a>. Nenhum dos dois é bivolt, então em casa de 127 V confira no anúncio qual voltagem está disponível antes de comprar.</p>
 
     <h2>Como tirar mais frescor de qualquer um dos dois</h2>
     <ul class="checklist">
@@ -146,7 +146,7 @@ export const article: Article = {
     </ul>
     <p>Um <a href="/artigos/intelbras-mibo-mtu-1001-sensor-temperatura-umidade-vale-a-pena">sensor de temperatura e umidade</a> ajuda a entender quando o climatizador está rendendo e quando o ar já está úmido demais. E quem quer ligar o aparelho antes de chegar em casa pode usar uma <a href="/artigos/positivo-smart-plug-wifi-vale-a-pena">tomada inteligente Wi-Fi</a>, desde que o modelo volte a ligar sozinho quando recebe energia; teste antes de confiar nisso.</p>
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/dp/B09H19SMJ3?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
+      <a href="https://www.amazon.com.br/dp/B09H1V54F8?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
     </div>
 
     <h2>Variação de preço</h2>

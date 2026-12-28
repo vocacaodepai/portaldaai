@@ -10,7 +10,7 @@ export const article: Article = {
     "Landing page com IA: como criar sites simples sem programar, quais ferramentas usar (preços verificados), prompts prontos e checklist antes de publicar.",
   category: "ferramentas",
   date: "2026-09-19",
-  updated: "2026-12-20",
+  updated: "2026-12-28",
   readTime: 8,
   imageQuery: "website builder landing page",
   coverImage: {
@@ -25,7 +25,7 @@ export const article: Article = {
   author: "Bruno Danello",
   keyPoints: [
     "Uma landing page com IA sai em uma tarde: você descreve o negócio, a ferramenta gera estrutura, texto e layout, e você revisa antes de publicar.",
-    "Há opção gratuita (Google Sites, plano Free do Framer) e opção paga a partir de R$ 10,99 por mês na Hostinger, preço promocional verificado em 27/09/2026.",
+    "Há opção gratuita (Google Sites, plano Free do Framer) e opção paga a partir de R$ 10,99 por mês na Hostinger, preço promocional reconferido em 28/12/2026.",
     "O que faz a página vender não é o visual gerado, e sim um objetivo único, uma chamada para ação clara e um texto que soa como o seu negócio.",
   ],
   content: `
@@ -47,12 +47,12 @@ export const article: Article = {
 
     <table>
       <thead>
-        <tr><th>Ferramenta</th><th>Para quem</th><th>Preço (verificado em 27/09/2026)</th></tr>
+        <tr><th>Ferramenta</th><th>Para quem</th><th>Preço (reconferido em 28/12/2026)</th></tr>
       </thead>
       <tbody>
         <tr><td>Google Sites</td><td>Página institucional simples, sem venda, com conta Google</td><td>Gratuito; a <a href="https://support.google.com/sites/answer/6372878" rel="noopener noreferrer">ajuda do Google</a> mostra o passo a passo de criar e publicar</td></tr>
         <tr><td>Framer</td><td>Landing page com visual moderno, geração por IA e domínio framer.app no gratuito</td><td>Plano Free (US$ 0), Basic US$ 10/mês e Pro US$ 30/mês, segundo a <a href="https://www.framer.com/pricing/" rel="noopener noreferrer">página de preços do Framer</a></td></tr>
-        <tr><td>Hostinger (criador com IA)</td><td>Quem quer domínio próprio, e-mail e hospedagem no mesmo lugar, cobrando em reais</td><td>A partir de R$ 10,99/mês no plano Premium, preço promocional para contrato de 48 meses, segundo a <a href="https://www.hostinger.com/br/criador-de-sites" rel="noopener noreferrer">página do criador de sites da Hostinger</a>; a renovação é mais cara</td></tr>
+        <tr><td>Hostinger (criador com IA)</td><td>Quem quer domínio próprio, e-mail e hospedagem no mesmo lugar, cobrando em reais</td><td>A partir de R$ 10,99/mês no plano Premium, preço promocional para contrato de 48 meses (R$ 527,52 pagos no início), segundo a <a href="https://www.hostinger.com/br/criador-de-sites" rel="noopener noreferrer">página do criador de sites da Hostinger</a>; depois do período, a renovação do Premium sai a R$ 38,99/mês e o domínio grátis vale só no primeiro ano</td></tr>
       </tbody>
     </table>
 
@@ -97,7 +97,7 @@ Briefing:
 
     <h2>Exemplo brasileiro: a página de uma nutricionista em uma tarde</h2>
 
-    <p>Considere uma nutricionista em Belo Horizonte que atende online e quer parar de depender só do Instagram. Objetivo da página: agendar a primeira consulta pelo WhatsApp. Ela escreve o briefing em 15 minutos, gera o texto com o prompt acima em 10 minutos e monta a página no plano Free do Framer em duas horas, com domínio gratuito da ferramenta. Custo: R$ 0. Se preferir o domínio próprio e e-mail profissional, o plano Premium da Hostinger sai a R$ 10,99 por mês na promoção de 48 meses (verificado em 27/09/2026), ou seja, cerca de R$ 527 pagos de uma vez pelo período inteiro.</p>
+    <p>Considere uma nutricionista em Belo Horizonte que atende online e quer parar de depender só do Instagram. Objetivo da página: agendar a primeira consulta pelo WhatsApp. Ela escreve o briefing em 15 minutos, gera o texto com o prompt acima em 10 minutos e monta a página no plano Free do Framer em duas horas, com domínio gratuito da ferramenta. Custo: R$ 0. Se preferir o domínio próprio e e-mail profissional, o plano Premium da Hostinger sai a R$ 10,99 por mês na promoção de 48 meses (reconferido em 28/12/2026), ou seja, R$ 527,52 pagos de uma vez pelo período inteiro. Passados os 48 meses, o mesmo plano renova a R$ 38,99 por mês, então vale decidir antes se a página continua dando retorno.</p>
 
     <p>A conta que importa vem depois. Se ela publica o link na bio do Instagram, recebe 200 visitas por mês e 5% viram conversa no WhatsApp, são 10 contatos. Se fecha 4 consultas a R$ 180, são R$ 720 por mês vindos de uma página que custou uma tarde. Os percentuais são hipotéticos e variam com o público e com o tráfego; a estrutura da conta (visitas, taxa de contato, taxa de fechamento, ticket) é o que vale acompanhar. O guia de <a href="/artigos/ia-para-redes-sociais-criar-agendar-analisar-posts">IA para redes sociais</a> mostra como alimentar essa página com posts constantes, e o de <a href="/artigos/como-usar-ia-para-vender-mais-no-seu-negocio-local">vender mais no negócio local com IA</a> cobre o lado do atendimento.</p>
 
@@ -138,7 +138,7 @@ Briefing:
     {
       question: "Dá para criar uma landing page com IA de graça?",
       answer:
-        "Sim. O Google Sites é gratuito com conta Google e serve para página institucional simples. O Framer tem plano Free com geração por IA e domínio da própria ferramenta. Para ter domínio próprio (.com.br) e e-mail profissional, o caminho mais comum é um plano pago, como o da Hostinger a partir de R$ 10,99 por mês na promoção de 48 meses, verificado em 27/09/2026.",
+        "Sim. O Google Sites é gratuito com conta Google e serve para página institucional simples. O Framer tem plano Free com geração por IA e domínio da própria ferramenta. Para ter domínio próprio (.com.br) e e-mail profissional, o caminho mais comum é um plano pago, como o da Hostinger a partir de R$ 10,99 por mês na promoção de 48 meses (reconferido em 28/12/2026). O domínio grátis da Hostinger vale só no primeiro ano.",
     },
     {
       question: "Quanto tempo leva para fazer um site simples com IA?",

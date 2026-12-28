@@ -33,7 +33,7 @@ export const article: Article = {
   content: `
     <div class="callout-box">
       <span class="callout-label">Transparência Amazon</span>
-      <p>Como Associado da Amazon, o Portal da AI ganha com compras qualificadas feitas pelos links deste comparativo, sem custo adicional para você. Isso não muda a nota nem a ordem das indicações. O preço do dia aparece na página do produto.</p>
+      <p>Como Associado da Amazon, o Portal da AI ganha com compras qualificadas feitas pelos links da Amazon deste comparativo, e o link da Shopee também pode render comissão ao site, sem custo adicional para você. Isso não muda a nota nem a ordem das indicações. O preço do dia aparece na página do produto.</p>
     </div>
 
     <p>Furadeira de impacto é a ferramenta que resolve quase todo furo em parede de casa: bucha para prateleira, suporte de TV, varão de cortina, armário de banheiro. A parafusadeira a bateria aperta parafuso muito bem, mas sofre em tijolo e concreto, e é aí que o impacto faz diferença. Entre as opções de marca conhecida mais vendidas na Amazon Brasil, duas aparecem sempre: a Black+Decker TM500 e a Makita M0801B. A TM500 é a compra mais simples e completa para quem fura de vez em quando; a M0801B é a escolha de quem quer mais folga para furo grande e uso frequente.</p>
@@ -115,10 +115,10 @@ export const article: Article = {
       <figcaption>Makita M0801B. Foto: Makita (imagem oficial do produto)</figcaption>
     </figure>
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/dp/B09K31S9HH?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
+      <a href="https://s.shopee.com.br/2VuQEfphqX" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Shopee ↗</a>
     </div>
     <p>A M0801B é da linha MT, a de entrada da Makita, mas tem números de ferramenta mais robusta. A ficha da marca lista 550 W, 0 a 2.900 rpm, 0 a 43.500 impactos por minuto, mandril de 13 mm e capacidade de 16 mm em concreto, 20 mm em madeira e 13 mm em metal. Tem velocidade variável no gatilho, rotação reversível (útil para soltar broca presa e para desparafusar) e dupla isolação. Pesa 1,7 kg e acompanha chave do mandril e punho lateral.</p>
-    <p>O punho lateral parece detalhe, mas é o que dá controle quando a broca trava num ponto mais duro do concreto. A média na Amazon é de 4,3 de 5 em mais de 1.000 avaliações na versão de 220 V, e de 4,6 de 5 na de 127 V, com menos notas. O ponto contra é que ela não traz brocas nem maleta, e costuma custar mais que a TM500. Os anúncios da Amazon citam 500 W, enquanto a ficha oficial da Makita fala em 550 W: vale o número do fabricante.</p>
+    <p>O punho lateral parece detalhe, mas é o que dá controle quando a broca trava num ponto mais duro do concreto. A média na Amazon é de 4,3 de 5 em mais de 1.000 avaliações na versão de 220 V, e de 4,6 de 5 na de 127 V, com menos notas. O ponto contra é que ela não traz brocas nem maleta, e costuma custar mais que a TM500. Alguns anúncios citam 500 W, enquanto a ficha oficial da Makita fala em 550 W: vale o número do fabricante. O botão da M0801B leva a um anúncio da Shopee, que vende o mesmo modelo em 127 V ou 220 V; escolha a voltagem da sua tomada antes de pagar.</p>
 
     <h2>Qual escolher para o seu tipo de serviço</h2>
     <ul class="checklist">
@@ -139,7 +139,7 @@ export const article: Article = {
     <p>A TM500 é a que costuma sair mais em conta, e no kit TM500KB9 ainda vem com brocas e maleta, o que dá a ela o melhor custo-benefício para uso doméstico. A M0801B compensa a diferença para quem vai furar com frequência, precisa de furo maior que 10 mm ou quer punho lateral e reversão.</p>
     <p><em>Observação: esta faixa é o preço consultado na internet como um todo (lojas, comparadores de preço e site do fabricante), não apenas na Amazon. O valor do dia aparece ao clicar no botão de compra.</em></p>
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/dp/B09K31S9HH?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
+      <a href="https://s.shopee.com.br/2VuQEfphqX" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Shopee ↗</a>
     </div>
 
     <h2>Cuidados que valem para as duas</h2>
