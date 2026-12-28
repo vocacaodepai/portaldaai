@@ -11,7 +11,7 @@ export const article: Article = {
   category: "carreira",
   articleSubcategory: "entrevistas-e-recolocacao",
   date: "2026-10-17",
-  updated: "2026-12-20",
+  updated: "2026-12-28",
   readTime: 7,
   imageQuery: "video call interview headset home office",
   seed: 388,
@@ -55,6 +55,26 @@ export const article: Article = {
     <p>Exemplo curto, para uma vaga de atendimento: "Na loja onde trabalhei, os pedidos atrasavam nas segundas. Minha tarefa era reduzir as reclamações. Montei uma planilha de prioridades e combinei horários de separação com o estoque. Em dois meses, as reclamações da semana caíram de cerca de 12 para 4" (números ilustrativos). Substitua pelos fatos da sua história. Nunca invente resultado: a checagem de referências é comum, e o texto sobre <a href="/artigos/sindrome-do-impostor-usar-ia-nao-te-torna-menos-capaz">síndrome do impostor</a> ajuda a reconhecer o que você realmente fez.</p>
 
     <p>Cuide também da forma. Olhe para a câmera, não para a sua própria imagem na tela, fale um pouco mais devagar que na conversa do dia a dia e faça uma pausa curta antes de começar cada resposta. Se o sistema mostra um cronômetro, treine com ele: terminar uma resposta com dez segundos de sobra transmite mais segurança do que ser cortado no meio da frase. Se houver chance de regravar, use no máximo uma vez, para não perder o tom natural.</p>
+
+    <h2>Perguntas que costumam aparecer e qual história usar</h2>
+
+    <p>O roteiro muda de empresa para empresa, mas quase sempre cai em poucos temas. Ter a história certa para cada um evita improviso com o cronômetro correndo.</p>
+
+    <table>
+      <thead>
+        <tr><th>Pergunta típica</th><th>O que a empresa quer ver</th><th>Como responder</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>"Fale um pouco sobre você"</td><td>Clareza e relação com a vaga</td><td>Três frases: o que faz hoje, uma conquista, por que esta vaga. Sem recitar o currículo</td></tr>
+        <tr><td>"Por que quer trabalhar aqui?"</td><td>Que você pesquisou a empresa</td><td>Cite uma coisa concreta que viu no site ou na vaga e ligue a algo que você já fez</td></tr>
+        <tr><td>"Conte um erro que cometeu"</td><td>Responsabilidade e aprendizado</td><td>Um erro real e pequeno, o que você fez para corrigir e o que mudou depois</td></tr>
+        <tr><td>"Como lida com prazo apertado?"</td><td>Organização sob pressão</td><td>Uma situação real: o que priorizou, o que pediu de ajuda e como terminou</td></tr>
+        <tr><td>"Descreva um conflito no trabalho"</td><td>Maturidade na relação com colegas</td><td>Foque no que você fez para resolver, sem culpar a outra pessoa</td></tr>
+        <tr><td>"Onde quer estar em dois anos?"</td><td>Interesse em ficar e crescer</td><td>Uma meta de aprendizado ligada à vaga, dita com honestidade</td></tr>
+      </tbody>
+    </table>
+
+    <p>Com cinco histórias bem escolhidas, você cobre a maioria dessas perguntas, porque a mesma situação serve a mais de um tema se você mudar o ângulo. Anote em uma linha o resultado de cada história e treine só a abertura e o fecho: o meio sai natural quando você viveu aquilo.</p>
 
     <h2>Na hora de gravar: o roteiro dos últimos 10 minutos</h2>
 
