@@ -128,7 +128,7 @@ export const article: Article = {
       <a href="https://www.amazon.com.br/dp/B07XTQBDQR?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
     </div>
     <p>A PMG01PI usa refrigeração por compressor, segundo a Philco, e produz de 7 a 12 kg por dia, com 9 cubos por ciclo em dois tamanhos. O reservatório de água é o maior das duas, com 1,85 litro, e o cesto comporta 0,8 kg de gelo. A ficha lista ainda função limpeza, indicador de cesto cheio, aviso de falta de água e janela na tampa. A potência é de 100 W, um pouco abaixo da Mondial.</p>
-    <p>O ponto fraco é a variação: a própria Philco informa ciclo de 7 a 15 minutos e produção a partir de 7 kg por dia, uma faixa mais larga que a da Mondial. Nas avaliações, a versão de 127 V (link acima) tem 4,5 de 5 em cerca de 700 notas, enquanto a de 220 V (<a href="https://www.amazon.com.br/dp/B0831TLSHX?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">anúncio 220 V</a>) cai para 3,8 de 5 em cerca de 250. Para quem mora em cidade de 220 V, essa diferença pesa na escolha.</p>
+    <p>O ponto fraco é a variação: a própria Philco informa ciclo de 7 a 15 minutos e produção a partir de 7 kg por dia, uma faixa mais larga que a da Mondial. Nas avaliações, a versão de 127 V (link acima) tem 4,5 de 5 em cerca de 700 notas, enquanto a de 220 V cai para 3,8 de 5 em cerca de 250. O anúncio de 220 V está sem estoque na Amazon no momento, então, para quem mora em cidade de 220 V, a Mondial MG-12-GI (que tem versão nessa voltagem) é a opção que dá para comprar agora.</p>
 
     <h2>Qual escolher para o seu uso</h2>
     <ul class="checklist">
