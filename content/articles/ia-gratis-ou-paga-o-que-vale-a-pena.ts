@@ -101,7 +101,7 @@ Anotações: [cole aqui]</code></pre>
       <li><strong>Assinar três ferramentas ao mesmo tempo.</strong> Uma assinatura resolve; as outras entram no gratuito. Escolha a que você mais usa.</li>
       <li><strong>Pagar para "ter o melhor modelo" sem tarefa que precise dele.</strong> Para e-mail e resumo, a diferença entre o modelo gratuito e o pago não aparece.</li>
       <li><strong>Esquecer o IOF e a cotação.</strong> US$ 20 não são R$ 100. Confira o valor real na fatura do primeiro mês.</li>
-      <li><strong>Deixar a assinatura rodando sem uso.</strong> Marque uma revisão mensal no calendário: se não bateu no limite, cancele e volte ao gratuito.</li>
+      <li><strong>Deixar a assinatura rodando sem uso.</strong> Marque uma revisão mensal no calendário: se não bateu no limite, cancele e volte ao gratuito. O passo a passo para <a href="/artigos/como-cancelar-assinatura-do-chatgpt-e-pedir-reembolso">cancelar o ChatGPT, o Claude ou o Gemini e pedir reembolso</a> está em um guia próprio.</li>
       <li><strong>Escolher pelo preço e não pela tarefa.</strong> Se o seu trabalho é imagem e vídeo, o guia de <a href="/artigos/canva-capcut-e-ia-artes-e-videos-sem-saber-design">Canva, CapCut e IA</a> mostra ferramentas que fazem isso melhor que um assistente de conversa.</li>
       <li><strong>Assinar sem ler o que a ferramenta faz com seus dados.</strong> O <a href="/artigos/como-escolher-ferramenta-de-ia-com-seguranca-checklist">checklist antes de assinar uma ferramenta de IA</a> leva cinco minutos.</li>
     </ul>
