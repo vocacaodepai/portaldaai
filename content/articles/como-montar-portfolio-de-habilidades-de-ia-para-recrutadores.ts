@@ -126,7 +126,7 @@ Caso: [cole aqui]</code></pre>
 
     <h2>Como usar o portfólio depois de pronto</h2>
 
-    <p>Portfólio guardado não serve. Coloque o link no cabeçalho do currículo, na seção Destaques do LinkedIn e na assinatura do e-mail de candidatura. Na entrevista, quando surgir a pergunta sobre IA, responda com o caso e ofereça abrir a página. Dentro da empresa, o mesmo material sustenta um pedido de promoção ou o papel de <a href="/artigos/como-se-tornar-referencia-em-ia-na-empresa-sem-ser-do-ti">referência em IA sem ser do TI</a>.</p>
+    <p>Portfólio guardado não serve. Coloque o link no cabeçalho do currículo, na seção Destaques do LinkedIn e na assinatura do e-mail de candidatura. Na entrevista, quando surgir a pergunta sobre IA, responda com o caso e ofereça abrir a página. Se a vaga pedir proficiência, veja <a href="/artigos/proficiencia-em-ia-2027-como-provar-na-selecao">como provar proficiência em IA na seleção em 2027</a>. Dentro da empresa, o mesmo material sustenta um pedido de promoção ou o papel de <a href="/artigos/como-se-tornar-referencia-em-ia-na-empresa-sem-ser-do-ti">referência em IA sem ser do TI</a>.</p>
 
     <p>Reserve 30 minutos por mês para revisar: um caso novo entra, o mais fraco sai, os números se atualizam. Em seis meses você terá um material que poucos candidatos na sua área conseguem apresentar. Comece hoje com um caso e, se quiser mais ideias para a próxima etapa, a categoria <a href="/categoria/carreira">Carreira</a> reúne os outros guias sobre vaga, promoção e negociação usando IA.</p>
   `,

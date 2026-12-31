@@ -82,7 +82,7 @@ export const article: Article = {
 
     <pre><code>Este áudio é de um cliente pedindo orçamento. Extraia: o que ele quer, prazo, orçamento mencionado e dúvidas. Depois escreva uma resposta curta e educada que eu possa enviar pelo WhatsApp.</code></pre>
 
-    <p>Para pedir melhor, o guia de <a href="/artigos/prompt-engineering-como-escrever-comandos-que-funcionam">prompts que funcionam</a> traz a estrutura. E, como assistentes podem errar, confira os números no áudio original, como explica o texto sobre <a href="/artigos/alucinacao-de-ia-como-checar-se-a-resposta-esta-certa">alucinação de IA</a>. Para textos longos que viram resumo, vale também o guia de <a href="/artigos/como-usar-ia-para-resumir-pdfs-artigos-e-textos-longos">resumir PDFs e textos com IA</a>.</p>
+    <p>Para pedir melhor, o guia de <a href="/artigos/prompt-engineering-como-escrever-comandos-que-funcionam">prompts que funcionam</a> traz a estrutura. E, como assistentes podem errar, confira os números no áudio original, como explica o texto sobre <a href="/artigos/alucinacao-de-ia-como-checar-se-a-resposta-esta-certa">alucinação de IA</a>. Para textos longos que viram resumo, vale também o guia de <a href="/artigos/como-usar-ia-para-resumir-pdfs-artigos-e-textos-longos">resumir PDFs e textos com IA</a>. Se o acúmulo for de texto e não de áudio, existe o <a href="/artigos/resumo-de-mensagens-no-whatsapp-com-ia-privacidade-e-como-usar">resumo de mensagens não lidas do próprio WhatsApp</a>.</p>
 
     <h2>Um exemplo do dia a dia de um pequeno negócio</h2>
 

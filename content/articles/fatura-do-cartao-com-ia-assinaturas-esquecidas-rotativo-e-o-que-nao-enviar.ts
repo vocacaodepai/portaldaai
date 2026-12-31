@@ -112,7 +112,7 @@ export const article: Article = {
     <ul class="checklist">
       <li>Enviar a fatura inteira, com número do cartão e CPF, em vez de só a lista de lançamentos.</li>
       <li>Aceitar a classificação da IA sem conferir no app, principalmente em nomes truncados.</li>
-      <li>Cancelar a assinatura no cartão e esquecer de cancelar no aplicativo do serviço, que pode voltar a cobrar por outro meio.</li>
+      <li>Cancelar a assinatura no cartão e esquecer de cancelar no aplicativo do serviço, que pode voltar a cobrar por outro meio. Se a assinatura for de IA, veja <a href="/artigos/como-cancelar-assinatura-do-chatgpt-e-pedir-reembolso">como cancelar o ChatGPT, o Claude ou o Gemini e quando há reembolso</a>.</li>
       <li>Pagar só o mínimo por falta de comparação, sem olhar as opções que a fatura passou a mostrar.</li>
       <li>Fazer a revisão uma vez e nunca mais. Marque 15 minutos no calendário, todo mês, logo depois do fechamento.</li>
     </ul>

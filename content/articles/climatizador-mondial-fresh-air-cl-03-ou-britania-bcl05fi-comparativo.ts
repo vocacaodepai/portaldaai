@@ -108,7 +108,7 @@ export const article: Article = {
     </table>
     <p>Na Amazon Brasil, o CL-03 aparece com média perto de 4 a 4,2 de 5, e o BCL05FI fica entre 3,8 e 4 de 5, conforme a versão de voltagem. Nos dois casos, os elogios falam de aparelho leve, fácil de mudar de lugar e silencioso nas velocidades baixas; as críticas falam de pouco frio em dias muito quentes.</p>
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/dp/B07XQR2WNZ?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
+      <a href="https://www.amazon.com.br/dp/B07XQR5LR6?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
     </div>
 
     <h2>Mondial Fresh Air CL-03: o mais simples de acertar</h2>
@@ -117,11 +117,11 @@ export const article: Article = {
       <figcaption>Mondial Fresh Air CL-03. Foto: Mondial (imagem oficial do produto)</figcaption>
     </figure>
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/dp/B07XQR2WNZ?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
+      <a href="https://www.amazon.com.br/dp/B07XQR5LR6?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
     </div>
     <p>O CL-03 é o climatizador de entrada da Mondial. A ficha oficial lista 80 W, consumo de 0,080 kWh por hora de uso, reservatório de 3,2 litros com indicador de nível, três velocidades, oscilação das aletas, timer de até 7h30 e o filtro que a marca chama de Comfort Filter System. Vem com controle remoto e dois recipientes de gel, que vão ao congelador e depois entram no reservatório para deixar a água mais fria.</p>
     <p>O que pesa a favor dele é o conjunto: painel digital simples, rodinhas para levar do quarto para a sala e o preço que costuma ficar abaixo do Britânia. Para a conta de luz, 80 W ligados oito horas por noite somam cerca de 19 kWh em um mês, valor baixo perto de um ar-condicionado.</p>
-    <p>As críticas de compradores e de análises publicadas falam de duas coisas. Na velocidade mais alta, o motor faz um ruído mais agudo, e a gaveta do reservatório é traseira, o que deixa a limpeza um pouco mais chata. O link acima leva à versão de 127 V; para 220 V, a <a href="https://www.amazon.com.br/dp/B07XQR5LR6?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">versão do CL-03 em 220 V</a> tem anúncio próprio.</p>
+    <p>As críticas de compradores e de análises publicadas falam de duas coisas. Na velocidade mais alta, o motor faz um ruído mais agudo, e a gaveta do reservatório é traseira, o que deixa a limpeza um pouco mais chata. Os botões desta página levam à <a href="https://www.amazon.com.br/dp/B07XQR5LR6?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">versão do CL-03 em 220 V</a>, porque o anúncio de 127 V estava sem estoque. O aparelho não é bivolt: em casa de 127 V, não compre esta versão.</p>
 
     <h2>Britânia BCL05FI: ionizador e mais recursos de conforto</h2>
     <figure>
@@ -150,18 +150,18 @@ export const article: Article = {
     </div>
 
     <h2>Variação de preço</h2>
-    <p>O Mondial Fresh Air CL-03 costuma variar de R$ 250 a R$ 400 na faixa de mercado, com promoções frequentes quando o calor começa. O Britânia BCL05FI costuma variar de R$ 330 a R$ 500, também com bastante oscilação entre lojas e versões de voltagem.</p>
+    <p>O Mondial Fresh Air CL-03 costuma variar de R$ 250 a R$ 500 na faixa de mercado, com promoções frequentes quando o calor começa. O Britânia BCL05FI costuma variar de R$ 330 a R$ 500, também com bastante oscilação entre lojas e versões de voltagem.</p>
     <p>O CL-03 costuma sair mais em conta e entrega o melhor custo-benefício para quem quer só refrescar a cama ou a mesa de trabalho. O BCL05FI só compensa a diferença para quem valoriza ionizador, modo sleep e a autonomia um pouco maior.</p>
     <p><em>Observação: esta faixa é o preço consultado na internet como um todo (lojas, comparadores de preço e site do fabricante), não apenas na Amazon. O valor do dia aparece ao clicar no botão de compra.</em></p>
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/dp/B07XQR2WNZ?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
+      <a href="https://www.amazon.com.br/dp/B07XQR5LR6?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
     </div>
 
     <h2>Veredito: qual climatizador comprar</h2>
     <p>O Mondial Fresh Air CL-03 leva a nossa nota de 7,4 e a indicação para a maioria. Entrega o que um climatizador compacto pode entregar, com controle remoto, timer, gel para gelar a água e rodinhas, por um preço que costuma ser menor. O Britânia BCL05FI fica com 7,1: tem mais recursos de conforto, como ionizador e modo sleep, mas custa mais e a nota média entre compradores é um pouco menor.</p>
     <p>Antes de comprar qualquer um, ajuste a expectativa: para um quarto muito quente ou uma sala grande, o caminho é ar-condicionado. Para refrescar quem está perto, num ambiente pequeno e com ar seco, os dois cumprem o papel.</p>
     <div class="buy-btn">
-      <a href="https://www.amazon.com.br/dp/B07XQR2WNZ?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
+      <a href="https://www.amazon.com.br/dp/B07XQR5LR6?tag=portaldaai-20" rel="sponsored noopener noreferrer" target="_blank">Comprar agora na Amazon ↗</a>
     </div>
     <p>Para completar o kit de verão, vale ver o <a href="/artigos/frigobar-electrolux-em90-ou-midea-93l-inverter-comparativo">comparativo de frigobares</a> para o quarto ou o escritório, o de <a href="/artigos/purificador-de-agua-electrolux-pe11b-ou-pc41b-comparativo">purificadores de água Electrolux</a> e, se a ideia é proteger o aparelho de quedas de energia, o de <a href="/artigos/iclamper-energia-8-ou-intelbras-epe-1008-filtro-de-linha-comparativo">filtros de linha</a>. Para o gelo durar mais no fim de semana, a <a href="/artigos/caixa-termica-mor-26-litros-ou-soprano-tropical-32-litros-comparativo">caixa térmica certa</a> também faz diferença.</p>
   `,

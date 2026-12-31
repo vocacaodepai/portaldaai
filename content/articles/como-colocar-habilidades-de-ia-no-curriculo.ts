@@ -110,7 +110,7 @@ Minha descrição: [conte o que você fez, quanto tempo levava antes e depois]</
 
     <h2>Como sustentar na entrevista</h2>
 
-    <p>Na entrevista, a habilidade de IA se prova com um caso contado em quatro passos: o problema, o que você tentou, o que a IA errou e como você corrigiu, o resultado. O terceiro passo é o que separa candidatos, porque mostra que você revisa em vez de copiar e colar. Prepare dois casos, um de sucesso e um em que a IA não serviu e você fez de outro jeito.</p>
+    <p>Na entrevista, a habilidade de IA se prova com um caso contado em quatro passos: o problema, o que você tentou, o que a IA errou e como você corrigiu, o resultado. O terceiro passo é o que separa candidatos, porque mostra que você revisa em vez de copiar e colar. Prepare dois casos, um de sucesso e um em que a IA não serviu e você fez de outro jeito. Para seleções do ano que vem, o guia de <a href="/artigos/proficiencia-em-ia-2027-como-provar-na-selecao">como provar proficiência em IA em 2027</a> aprofunda esse ponto.</p>
 
     <pre><code>Você é o entrevistador de uma vaga de [cargo]. Faça 5 perguntas difíceis
 sobre como eu uso IA no trabalho, incluindo uma sobre privacidade de dados
